@@ -1,10 +1,10 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-151%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-151-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-423%20.scad%20Files-10e898?style=for-the-badge)](#complete-151-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-154%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-154-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-432%20.scad%20Files-10e898?style=for-the-badge)](#complete-154-set-parametric-scad-index)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **151 Non-Exclusive model sets** (**423 individual `.scad` source files**) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **154 Non-Exclusive model sets** (**432 individual `.scad` source files**) engineered by **Laabe Studio**.
 
 No bloated binary STL/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD and export watertight, manifold-ready STL/3MF meshes on demand.
 
@@ -12,7 +12,7 @@ No bloated binary STL/ZIP archives — customize dimensions, clearances, wall th
 
 - **Official Brand Portal (284+ Free Tools & 129+ Pro CLI Suites):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror:** https://himanny607-boop.github.io/laabe-studio-site/
-- **Cyber-Noir Detective Arcade (57 Offline HTML5 Games):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (58 Offline HTML5 Games):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -44,9 +44,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **151** model sets (`MW01`–`MW151`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source code). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution.
+All **154** model sets (`MW01`–`MW154`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source code). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution.
 
-## Complete 151-Set Parametric `.scad` Index
+## Complete 154-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -201,6 +201,9 @@ All **151** model sets (`MW01`–`MW151`) in this repository are published by **
 | `MW149` | [Gridfinity 3x2 Steam Deck OLED MicroSD & GaN Charger Vault](models/mw149-gridfinity-3x2-steam-deck-oled-microsd-and-gan-charger-vault/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Obsidian PLA+ / Stealth Charcoal PETG / Signal Orange Accent PLA+ / ASA |
 | `MW150` | [150th Edition Parametric Under-Desk Master Modular Studio Dock System](models/mw150-150th-edition-parametric-underdesk-master-modular-studio-dock-system/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Carbon-Fiber PETG / Matte Graphite PLA+ / Titanium Silver ASA / ABS |
 | `MW151` | [Gridfinity 2x2 Espresso Precision Basket, WDT Needle & Tamper Tray](models/mw151-gridfinity-2x2-espresso-precision-basket-wdt-needle-and-tamper-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Espresso Brown PLA+ / Warm Walnut PLA / Food-Safe PETG / Matte Black ASA |
+| `MW152` | [Gridfinity 3x2 Apple Vision Pro Spatial Dev Battery & Cable Dock](models/mw152-gridfinity-3x2-apple-vision-pro-spatial-dev-battery-and-cable-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Silver PLA+ / Space Gray PETG / Matte White PLA / Carbon Fiber PETG |
+| `MW153` | [Parametric Under-Desk Mac Studio / Mini M4 Pro Dual-Rail Thermal Mount](models/mw153-parametric-underdesk-mac-studio-mini-m4-pro-dualrail-thermal-mount/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PETG-CF / Graphite ASA / Silver Metallic PETG / Matte Slate PLA+ |
+| `MW154` | [Gridfinity 2x2 Mechanical Keyboard Switch Opener, Lube Station & Keycap Puller Caddy](models/mw154-gridfinity-2x2-mechanical-keyboard-switch-opener-lube-station-and-keycap-puller-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Terracotta PLA+ / Charcoal Matte PLA / Smoky Translucent PETG / Cream White PLA+ |
 
 ## License
 

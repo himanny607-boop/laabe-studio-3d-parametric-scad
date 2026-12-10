@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 151,
-  "totalScadFiles": 423,
+  "totalModelSets": 154,
+  "totalScadFiles": 432,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2393,6 +2393,54 @@
       ],
       "path": "models/mw151-gridfinity-2x2-espresso-precision-basket-wdt-needle-and-tamper-tray",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Espresso Brown PLA+ / Warm Walnut PLA / Food-Safe PETG / Matte Black ASA"
+    },
+    {
+      "num": 152,
+      "code": "MW152",
+      "slug": "mw152-gridfinity-3x2-apple-vision-pro-spatial-dev-battery-and-cable-dock",
+      "title": "Gridfinity 3x2 Apple Vision Pro Spatial Dev Battery & Cable Dock",
+      "category": "Tech & Gadgets -> Gridfinity Spatial Computing & Apple Workstations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_avp_battery_pack_vented_base.scad",
+        "gridfinity_3x2_avp_braided_cable_spool_insert.scad",
+        "gridfinity_3x2_avp_spatial_dev_ribbed_dust_lid.scad"
+      ],
+      "path": "models/mw152-gridfinity-3x2-apple-vision-pro-spatial-dev-battery-and-cable-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Silver PLA+ / Space Gray PETG / Matte White PLA / Carbon Fiber PETG"
+    },
+    {
+      "num": 153,
+      "code": "MW153",
+      "slug": "mw153-parametric-underdesk-mac-studio-mini-m4-pro-dualrail-thermal-mount",
+      "title": "Parametric Under-Desk Mac Studio / Mini M4 Pro Dual-Rail Thermal Mount",
+      "category": "Computer & Office -> Under-Desk Apple Silicon Thermal Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_mac_m4_pro_airflow_baffle_and_lock_bar.scad",
+        "underdesk_mac_m4_pro_dual_rail_thermal_cradle.scad",
+        "underdesk_mac_m4_pro_rear_thunderbolt_cable_comb.scad"
+      ],
+      "path": "models/mw153-parametric-underdesk-mac-studio-mini-m4-pro-dualrail-thermal-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PETG-CF / Graphite ASA / Silver Metallic PETG / Matte Slate PLA+"
+    },
+    {
+      "num": 154,
+      "code": "MW154",
+      "slug": "mw154-gridfinity-2x2-mechanical-keyboard-switch-opener-lube-station-and-keycap-puller-caddy",
+      "title": "Gridfinity 2x2 Mechanical Keyboard Switch Opener, Lube Station & Keycap Puller Caddy",
+      "category": "Tech & Gadgets -> Gridfinity Mechanical Keyboard & Switch Modding",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_keycap_puller_knurled_stack_lid.scad",
+        "gridfinity_2x2_switch_opener_and_lube_vial_base.scad",
+        "gridfinity_2x2_switch_stem_holder_and_brush_tray.scad"
+      ],
+      "path": "models/mw154-gridfinity-2x2-mechanical-keyboard-switch-opener-lube-station-and-keycap-puller-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Terracotta PLA+ / Charcoal Matte PLA / Smoky Translucent PETG / Cream White PLA+"
     }
   ]
 }
