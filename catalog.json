@@ -1,0 +1,2302 @@
+{
+  "brand": "Laabe Studio",
+  "project": "Parametric OpenSCAD 3D Hardware Model Index",
+  "licenseExclusivity": "Non-Exclusive",
+  "totalModelSets": 145,
+  "totalScadFiles": 405,
+  "officialPortal": "https://laabe-studio.pages.dev/",
+  "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
+  "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
+  "models": [
+    {
+      "num": 1,
+      "code": "MW01",
+      "slug": "mw01-parametric-deskstudio-organizer-set",
+      "title": "Parametric Desk Studio Organizer Set",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Modular_Dual_Phone_Desk_Dock.scad",
+        "02_SnapFit_UnderDesk_USBC_Cable_Comb.scad",
+        "03_Hex_SD_MicroSD_and_Pen_Holder.scad"
+      ],
+      "path": "models/mw01-parametric-deskstudio-organizer-set",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 2,
+      "code": "MW02",
+      "slug": "mw02-gridfinity-compatible-modular-deskset",
+      "title": "Gridfinity Compatible Modular Desk Set",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Gridfinity_2x1_SSD_and_FlashDrive_Tray.scad",
+        "02_Gridfinity_1x1_Magnetic_Paperclip_and_SimPin_Cup.scad",
+        "03_Modular_Vertical_Cable_and_Adapter_Tower.scad"
+      ],
+      "path": "models/mw02-gridfinity-compatible-modular-deskset",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 3,
+      "code": "MW03",
+      "slug": "mw03-macbook-and-creator-desk-accessories",
+      "title": "Mac Book and Creator Desk Accessories",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Vertical_Laptop_Clamshell_Stand_Parametric.scad",
+        "02_Under_Desk_Headphone_and_Cable_Hook.scad",
+        "03_Stream_Mic_and_Webcam_Desk_Cable_Clip_Set.scad"
+      ],
+      "path": "models/mw03-macbook-and-creator-desk-accessories",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 4,
+      "code": "MW04",
+      "slug": "mw04-smartphone-filming-and-desk-studio-rig",
+      "title": "Smartphone Filming and Desk Studio Rig",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Overhead_Desk_Phone_Recording_Stand.scad",
+        "02_Magnetic_MagSafe_Charger_Angled_Dock.scad",
+        "03_SD_MicroSD_and_USB_C_Adapter_Pocket_Case.scad"
+      ],
+      "path": "models/mw04-smartphone-filming-and-desk-studio-rig",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 5,
+      "code": "MW05",
+      "slug": "mw05-travel-tech-cable-magsafe-kit-free",
+      "title": "Travel Tech Cable Mag Safe Kit Free",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Folding_Travel_Phone_Stand.scad",
+        "02_USBC_Cable_Winder_Organizer_Box.scad",
+        "03_AirTag_SD_Pocket_Capsule_Case.scad"
+      ],
+      "path": "models/mw05-travel-tech-cable-magsafe-kit-free",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 6,
+      "code": "MW06",
+      "slug": "mw06-minimalist-executive-desk-caddy-free",
+      "title": "Minimalist Executive Desk Caddy Free",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "01_Executive_3in1_Card_Pen_MagSafe_Dock.scad",
+        "02_Under_Desk_Keyboard_Cable_Channel.scad",
+        "03_SupportFree_Desk_Edge_Headphone_Clamp.scad"
+      ],
+      "path": "models/mw06-minimalist-executive-desk-caddy-free",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 7,
+      "code": "MW07",
+      "slug": "mw07-universal-parametric-spool-desiccant-core-and-hygrometer-pod",
+      "title": "Universal Parametric Spool Desiccant Core and Hygrometer Pod",
+      "category": "3D Printing & Filament Lab",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "01_MW07_Universal_Spool_Desiccant_Core_and_Hygrometer_Pod.scad",
+        "02_MW07_Thread_Clearance_5min_TestStrip.scad"
+      ],
+      "path": "models/mw07-universal-parametric-spool-desiccant-core-and-hygrometer-pod",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 8,
+      "code": "MW08",
+      "slug": "mw08-gridfinity-modular-creator-command-dock",
+      "title": "Gridfinity Modular Creator Command Dock",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "01_MW08_Gridfinity_Creator_Command_Dock.scad",
+        "02_MW08_Plate2_5min_Tolerance_TestStrip.scad"
+      ],
+      "path": "models/mw08-gridfinity-modular-creator-command-dock",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 9,
+      "code": "MW09",
+      "slug": "mw09-snaplock-deskedge-cable-and-powerbrick-modular-system",
+      "title": "Snap Lock Desk Edge Cable and Power Brick Modular System",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "01_MW09_SnapLock_DeskEdge_Cable_and_PowerBrick_System.scad",
+        "02_MW09_SnapLock_Clearance_5min_TestChip.scad"
+      ],
+      "path": "models/mw09-snaplock-deskedge-cable-and-powerbrick-modular-system",
+      "printSummary": "0.20mm | 15-20% Gyroid | Support-Free | PLA/PETG"
+    },
+    {
+      "num": 10,
+      "code": "MW10",
+      "slug": "mw10-underdesk-macmini-ssd-dock-cablecage",
+      "title": "Under Desk Mac Mini SSD Dock Cable Cage",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "mac_mini_underdesk_dock.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw10-underdesk-macmini-ssd-dock-cablecage",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 11,
+      "code": "MW11",
+      "slug": "mw11-gridfinity-creator-sd-usb-mediavault",
+      "title": "Gridfinity Creator SD USB Media Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_media_vault.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw11-gridfinity-creator-sd-usb-mediavault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 12,
+      "code": "MW12",
+      "slug": "mw12-modular-magsafe-watch-airpods-nightstand-dock",
+      "title": "Modular Mag Safe Watch Air Pods Nightstand Dock",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "magsafe_nightstand_dock.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw12-modular-magsafe-watch-airpods-nightstand-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 13,
+      "code": "MW13",
+      "slug": "mw13-gridfinity-mechanical-keyboard-switch-lube-station",
+      "title": "Gridfinity Mechanical Keyboard Switch Lube Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_switch_lube_station.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw13-gridfinity-mechanical-keyboard-switch-lube-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 14,
+      "code": "MW14",
+      "slug": "mw14-bambu-a1-p1s-nozzle-tool-magnetic-caddy",
+      "title": "Bambu A1 P1S Nozzle Tool Magnetic Caddy",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "bambu_a1_p1s_nozzle_magnetic_caddy.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw14-bambu-a1-p1s-nozzle-tool-magnetic-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 15,
+      "code": "MW15",
+      "slug": "mw15-gridfinity-4x2-raspberrypi-nvme-minilab-tray",
+      "title": "Gridfinity 4x2 Raspberry Pi NVMe Mini Lab Tray",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_4x2_rpi_nvme_minilab_tray.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw15-gridfinity-4x2-raspberrypi-nvme-minilab-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 16,
+      "code": "MW16",
+      "slug": "mw16-bambu-ams-lite-filament-desiccant-label-kit",
+      "title": "Bambu AMS Lite Filament Desiccant Label Kit",
+      "category": "3D Printing & Filament Lab",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "bambu_ams_lite_desiccant_label_kit.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw16-bambu-ams-lite-filament-desiccant-label-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 17,
+      "code": "MW17",
+      "slug": "mw17-underdesk-powerbrick-usbhub-modular-bracket",
+      "title": "Under Desk Power Brick USBHub Modular Bracket",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "tolerance_test_strip_5min.scad",
+        "underdesk_powerbrick_usbhub_bracket.scad"
+      ],
+      "path": "models/mw17-underdesk-powerbrick-usbhub-modular-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 18,
+      "code": "MW18",
+      "slug": "mw18-parametric-desk-headphone-controller-clamp-stand",
+      "title": "Parametric Desk Headphone Controller Clamp Stand",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "desk_headphone_controller_stand.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw18-parametric-desk-headphone-controller-clamp-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 19,
+      "code": "MW19",
+      "slug": "mw19-gridfinity-3x2-sd-microsd-usb-media-vault",
+      "title": "Gridfinity 3x2 SD Micro SD USB Media Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_3x2_media_vault.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw19-gridfinity-3x2-sd-microsd-usb-media-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 20,
+      "code": "MW20",
+      "slug": "mw20-bambu-a1-mini-toolhead-spool-side-organizer",
+      "title": "Bambu A1 Mini Toolhead Spool Side Organizer",
+      "category": "3D Printing & Filament Lab",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "bambu_a1_side_tool_organizer.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw20-bambu-a1-mini-toolhead-spool-side-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 21,
+      "code": "MW21",
+      "slug": "mw21-parametric-mac-mini-m4-underdesk-airflow-mount",
+      "title": "Parametric Mac Mini M4 Under Desk Airflow Mount",
+      "category": "Under-Desk & Workstation Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "mac_mini_m4_underdesk_cradle.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw21-parametric-mac-mini-m4-underdesk-airflow-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 22,
+      "code": "MW22",
+      "slug": "mw22-gridfinity-4x3-precision-screwdriver-bit-station",
+      "title": "Gridfinity 4x3 Precision Screwdriver Bit Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_4x3_bit_station.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw22-gridfinity-4x3-precision-screwdriver-bit-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 23,
+      "code": "MW23",
+      "slug": "mw23-parametric-magsafe-applewatch-airpods-3in1-nightstand",
+      "title": "Parametric Mag Safe Apple Watch Air Pods 3in1 Nightstand",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "magsafe_3in1_nightstand.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw23-parametric-magsafe-applewatch-airpods-3in1-nightstand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 24,
+      "code": "MW24",
+      "slug": "mw24-gridfinity-3x2-sd-microsd-nvme-creator-media-vault",
+      "title": "Gridfinity 3x2 SD Micro SD NVMe Creator Media Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_3x2_creator_media_vault.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw24-gridfinity-3x2-sd-microsd-nvme-creator-media-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 25,
+      "code": "MW25",
+      "slug": "mw25-parametric-underdesk-laptop-dock-macmini-mount-kit",
+      "title": "Parametric Under Desk Laptop Dock Mac Mini Mount Kit",
+      "category": "Under-Desk & Workstation Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "tolerance_test_strip_5min.scad",
+        "underdesk_macmini_dock_mount.scad"
+      ],
+      "path": "models/mw25-parametric-underdesk-laptop-dock-macmini-mount-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 26,
+      "code": "MW26",
+      "slug": "mw26-gridfinity-4x2-mechanical-keyboard-switch-lube-station",
+      "title": "Gridfinity 4x2 Mechanical Keyboard Switch Lube Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_4x2_switch_lube_station.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw26-gridfinity-4x2-mechanical-keyboard-switch-lube-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 27,
+      "code": "MW27",
+      "slug": "mw27-parametric-monitor-riser-cable-bridge-and-phone-dock-set",
+      "title": "Parametric Monitor Riser Cable Bridge And Phone Dock Set",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "monitor_riser_cable_bridge_and_phone_dock.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw27-parametric-monitor-riser-cable-bridge-and-phone-dock-set",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 28,
+      "code": "MW28",
+      "slug": "mw28-gridfinity-4x3-usb-cable-adapter-and-powerbrick-vault",
+      "title": "Gridfinity 4x3 USB Cable Adapter And Power Brick Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_4x3_cable_powerbrick_vault.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw28-gridfinity-4x3-usb-cable-adapter-and-powerbrick-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 29,
+      "code": "MW29",
+      "slug": "mw29-parametric-headphone-stand-with-hidden-tray-and-cable-hook",
+      "title": "Parametric Headphone Stand With Hidden Tray And Cable Hook",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "parametric_headphone_stand_and_tray.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw29-parametric-headphone-stand-with-hidden-tray-and-cable-hook",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 30,
+      "code": "MW30",
+      "slug": "mw30-gridfinity-2x2-precision-calipers-and-nozzle-maintenance-kit",
+      "title": "Gridfinity 2x2 Precision Calipers And Nozzle Maintenance Kit",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_2x2_caliper_nozzle_kit.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw30-gridfinity-2x2-precision-calipers-and-nozzle-maintenance-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 31,
+      "code": "MW31",
+      "slug": "mw31-gridfinity-3x2-soldering-tip-flux-and-tweezers-station",
+      "title": "Gridfinity 3x2 Soldering Tip Flux And Tweezers Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_3x2_soldering_station.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw31-gridfinity-3x2-soldering-tip-flux-and-tweezers-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 32,
+      "code": "MW32",
+      "slug": "mw32-parametric-underdesk-laptop-and-tablet-vertical-mount-kit",
+      "title": "Parametric Under Desk Laptop And Tablet Vertical Mount Kit",
+      "category": "Under-Desk & Workstation Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "parametric_underdesk_laptop_tablet_mount.scad",
+        "underdesk_cable_comb.scad"
+      ],
+      "path": "models/mw32-parametric-underdesk-laptop-and-tablet-vertical-mount-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 33,
+      "code": "MW33",
+      "slug": "mw33-gridfinity-2x3-battery-aa-aaa-18650-tester-organizer",
+      "title": "Gridfinity 2x3 Battery AA AAA 18650 Tester Organizer",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_2x3_battery_tester_organizer.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw33-gridfinity-2x3-battery-aa-aaa-18650-tester-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 34,
+      "code": "MW34",
+      "slug": "mw34-gridfinity-3x3-precision-screwdriver-bit-and-magnetizer-dock",
+      "title": "Gridfinity 3x3 Precision Screwdriver Bit And Magnetizer Dock",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_3x3_screwdriver_bit_dock.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw34-gridfinity-3x3-precision-screwdriver-bit-and-magnetizer-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 35,
+      "code": "MW35",
+      "slug": "mw35-parametric-desk-edge-clamp-cup-and-headset-combo-holder",
+      "title": "Parametric Desk Edge Clamp Cup And Headset Combo Holder",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "desk_edge_clamp_cup_headset_body.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw35-parametric-desk-edge-clamp-cup-and-headset-combo-holder",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 36,
+      "code": "MW36",
+      "slug": "mw36-gridfinity-2x2-sd-microsd-cfexpress-card-armor-case",
+      "title": "Gridfinity 2x2 SD Micro SD CFexpress Card Armor Case",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 2,
+      "scadFiles": [
+        "gridfinity_2x2_card_armor_base.scad",
+        "tolerance_test_strip_5min.scad"
+      ],
+      "path": "models/mw36-gridfinity-2x2-sd-microsd-cfexpress-card-armor-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 37,
+      "code": "MW37",
+      "slug": "mw37-gridfinity-4x2-calipers-ruler-and-marking-gauge-station",
+      "title": "Gridfinity 4x2 Calipers Ruler And Marking Gauge Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "caliper_jaw_guard_and_battery_caddy.scad",
+        "gridfinity_4x2_caliper_ruler_station_base.scad",
+        "tolerance_test_gauge_5min.scad"
+      ],
+      "path": "models/mw37-gridfinity-4x2-calipers-ruler-and-marking-gauge-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 38,
+      "code": "MW38",
+      "slug": "mw38-parametric-modular-desk-drawer-divider-and-cable-tray-system",
+      "title": "Parametric Modular Desk Drawer Divider And Cable Tray System",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "modular_drawer_organizer_tray_main.scad",
+        "snap_in_divider_and_clip_pack.scad",
+        "under_desk_cable_comb_tray.scad"
+      ],
+      "path": "models/mw38-parametric-modular-desk-drawer-divider-and-cable-tray-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 39,
+      "code": "MW39",
+      "slug": "mw39-gridfinity-3x2-usb-hub-ssd-enclosure-and-dongle-vault",
+      "title": "Gridfinity 3x2 USB Hub SSD Enclosure And Dongle Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "dongle_and_card_vault_insert.scad",
+        "gridfinity_3x2_usb_hub_ssd_base.scad",
+        "ssd_vented_dust_lid_and_stand.scad"
+      ],
+      "path": "models/mw39-gridfinity-3x2-usb-hub-ssd-enclosure-and-dongle-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 40,
+      "code": "MW40",
+      "slug": "mw40-parametric-underdesk-power-strip-and-brick-cradle-system",
+      "title": "Parametric Under Desk Power Strip And Brick Cradle System",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "cable_anchor_and_retention_bar_pack.scad",
+        "laptop_power_brick_vented_sling.scad",
+        "underdesk_power_strip_cradle_main.scad"
+      ],
+      "path": "models/mw40-parametric-underdesk-power-strip-and-brick-cradle-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 41,
+      "code": "MW41",
+      "slug": "mw41-gridfinity-4x3-mechanical-keyboard-switch-lubing-and-keycap-tray",
+      "title": "Gridfinity 4x3 Mechanical Keyboard Switch Lubing And Keycap Tray",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_4x3_switch_lubing_station_base.scad",
+        "keycap_and_stem_sorting_tray_insert.scad",
+        "lube_brush_tweezers_and_opener_dock.scad"
+      ],
+      "path": "models/mw41-gridfinity-4x3-mechanical-keyboard-switch-lubing-and-keycap-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 42,
+      "code": "MW42",
+      "slug": "mw42-parametric-monitor-top-webcam-lightbar-and-shelf-organizer",
+      "title": "Parametric Monitor Top Webcam Lightbar And Shelf Organizer",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "adjustable_rear_counterweight_support_arm.scad",
+        "monitor_top_webcam_and_lightbar_shelf_main.scad",
+        "usb_dongle_and_sd_card_top_caddy.scad"
+      ],
+      "path": "models/mw42-parametric-monitor-top-webcam-lightbar-and-shelf-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 43,
+      "code": "MW43",
+      "slug": "mw43-gridfinity-2x2-hex-allen-wrench-vertical-quick-draw-caddy",
+      "title": "Gridfinity 2x2 Hex Allen Wrench Vertical Quick Draw Caddy",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_metric_hex_wrench_caddy.scad",
+        "gridfinity_2x2_sae_imperial_hex_wrench_caddy.scad",
+        "hex_bit_driver_and_ball_end_rest_tray.scad"
+      ],
+      "path": "models/mw43-gridfinity-2x2-hex-allen-wrench-vertical-quick-draw-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 44,
+      "code": "MW44",
+      "slug": "mw44-gridfinity-3x2-usb-drive-sd-microsd-vault-tray",
+      "title": "Gridfinity 3x2 USB Drive SD Micro SD Vault Tray",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_1x2_compact_card_caddy_insert.scad",
+        "gridfinity_3x2_travel_dust_lid_cover.scad",
+        "gridfinity_3x2_usb_sd_microsd_vault_base.scad"
+      ],
+      "path": "models/mw44-gridfinity-3x2-usb-drive-sd-microsd-vault-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 45,
+      "code": "MW45",
+      "slug": "mw45-parametric-underdesk-laptop-and-tablet-vertical-dock-bracket",
+      "title": "Parametric Under Desk Laptop And Tablet Vertical Dock Bracket",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_slot_laptop_tablet_dock_left.scad",
+        "underdesk_dual_slot_laptop_tablet_dock_right.scad",
+        "underdesk_rear_stop_and_cable_comb_bridge.scad"
+      ],
+      "path": "models/mw45-parametric-underdesk-laptop-and-tablet-vertical-dock-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 46,
+      "code": "MW46",
+      "slug": "mw46-gridfinity-2x2-precision-screwdriver-bit-carousel-stand",
+      "title": "Gridfinity 2x2 Precision Screwdriver Bit Carousel Stand",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_magnetic_screw_parts_dish.scad",
+        "gridfinity_2x2_precision_bit_carousel_base.scad",
+        "precision_bit_extension_and_driver_riser_puck.scad"
+      ],
+      "path": "models/mw46-gridfinity-2x2-precision-screwdriver-bit-carousel-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 47,
+      "code": "MW47",
+      "slug": "mw47-gridfinity-3x2-soldering-tip-flux-and-tweezers-station",
+      "title": "Gridfinity 3x2 Soldering Tip Flux And Tweezers Station",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_brass_wool_tip_cleaner_cup.scad",
+        "gridfinity_3x2_soldering_tip_flux_station_base.scad",
+        "solder_spool_and_tweezers_angled_caddy_insert.scad"
+      ],
+      "path": "models/mw47-gridfinity-3x2-soldering-tip-flux-and-tweezers-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 48,
+      "code": "MW48",
+      "slug": "mw48-parametric-desktop-headphone-and-dual-controller-stand",
+      "title": "Parametric Desktop Headphone And Dual Controller Stand",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "dual_gamepad_angled_wing_cradle_bracket.scad",
+        "ergonomic_curved_headphone_band_cradle_top.scad",
+        "weighted_hex_base_headphone_and_controller_tower.scad"
+      ],
+      "path": "models/mw48-parametric-desktop-headphone-and-dual-controller-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 49,
+      "code": "MW49",
+      "slug": "mw49-gridfinity-2x2-aa-aaa-18650-battery-dispenser-dock",
+      "title": "Gridfinity 2x2 AA AAA 18650 Battery Dispenser Dock",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "battery_status_fresh_used_divider_cap_tray.scad",
+        "gridfinity_2x1_coin_cell_cr2032_and_tester_bay.scad",
+        "gridfinity_2x2_aa_aaa_18650_battery_organizer_base.scad"
+      ],
+      "path": "models/mw49-gridfinity-2x2-aa-aaa-18650-battery-dispenser-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 50,
+      "code": "MW50",
+      "slug": "mw50-gridfinity-4x3-modular-maker-studio-master-tool-dock-50th-edition",
+      "title": "Gridfinity 4x3 Modular Maker Studio Master Tool Dock 50th Edition",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_hex_driver_and_caliper_riser.scad",
+        "gridfinity_2x1_sd_nozzle_and_fastener_vault.scad",
+        "gridfinity_4x3_master_tool_dock_50th_base.scad"
+      ],
+      "path": "models/mw50-gridfinity-4x3-modular-maker-studio-master-tool-dock-50th-edition",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 51,
+      "code": "MW51",
+      "slug": "mw51-parametric-streamdeck-and-macropad-ergonomic-15deg-desk-riser",
+      "title": "Parametric Stream Deck And Macro Pad Ergonomic 15deg Desk Riser",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "macropad_side_companion_15deg_dock.scad",
+        "streamdeck_15deg_ergonomic_desk_riser_body.scad",
+        "usb_c_rear_cable_comb_and_sd_caddy.scad"
+      ],
+      "path": "models/mw51-parametric-streamdeck-and-macropad-ergonomic-15deg-desk-riser",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 52,
+      "code": "MW52",
+      "slug": "mw52-gridfinity-2x2-calipers-ruler-and-micrometer-precision-tray",
+      "title": "Gridfinity 2x2 Calipers Ruler And Micrometer Precision Tray",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_steel_ruler_and_feeler_gauge_slot.scad",
+        "gridfinity_2x2_caliper_and_micrometer_base.scad",
+        "micrometer_calibration_rod_and_wrench_insert.scad"
+      ],
+      "path": "models/mw52-gridfinity-2x2-calipers-ruler-and-micrometer-precision-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 53,
+      "code": "MW53",
+      "slug": "mw53-gridfinity-3x2-raspberrypi-and-nvme-lab-cluster-cradle",
+      "title": "Gridfinity 3x2 Raspberry Pi And NVMe Lab Cluster Cradle",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_1x2_microsd_and_ethernet_keystone_caddy.scad",
+        "gridfinity_3x2_rpi5_and_nvme_base_cradle.scad",
+        "rpi5_nvme_active_cooler_airflow_shroud.scad"
+      ],
+      "path": "models/mw53-gridfinity-3x2-raspberrypi-and-nvme-lab-cluster-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 54,
+      "code": "MW54",
+      "slug": "mw54-parametric-underdesk-dual-powerbrick-and-surgeprotector-cage",
+      "title": "Parametric Under Desk Dual Power Brick And Surge Protector Cage",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_powerbrick_main_cage.scad",
+        "underdesk_surge_protector_clamp_saddle.scad",
+        "underdesk_velcro_cable_comb_bridge.scad"
+      ],
+      "path": "models/mw54-parametric-underdesk-dual-powerbrick-and-surgeprotector-cage",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 55,
+      "code": "MW55",
+      "slug": "mw55-gridfinity-2x2-audio-iem-dac-and-balanced-cable-vault",
+      "title": "Gridfinity 2x2 Audio IEM DAC And Balanced Cable Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_balanced_cable_spool_tray.scad",
+        "gridfinity_2x2_iem_and_usb_dac_vault_base.scad",
+        "iem_eartips_and_cleaning_tool_organizer_insert.scad"
+      ],
+      "path": "models/mw55-gridfinity-2x2-audio-iem-dac-and-balanced-cable-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 56,
+      "code": "MW56",
+      "slug": "mw56-gridfinity-3x2-actioncam-gopro-battery-and-nd-filter-vault",
+      "title": "Gridfinity 3x2 Action Cam Go Pro Battery And ND Filter Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "actioncam_thumbscrew_and_quick_mount_tray.scad",
+        "gridfinity_2x1_nd_filter_and_microsd_caddy.scad",
+        "gridfinity_3x2_actioncam_and_batteries_vault_base.scad"
+      ],
+      "path": "models/mw56-gridfinity-3x2-actioncam-gopro-battery-and-nd-filter-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 57,
+      "code": "MW57",
+      "slug": "mw57-parametric-desk-clamp-dual-headset-and-watch-charger-hook",
+      "title": "Parametric Desk Clamp Dual Headset And Watch Charger Hook",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "clamp_knurled_knob_and_cable_comb_clip.scad",
+        "desk_clamp_c_frame_dual_headset_hanger.scad",
+        "magnetic_watch_puck_charger_dock_arm.scad"
+      ],
+      "path": "models/mw57-parametric-desk-clamp-dual-headset-and-watch-charger-hook",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 58,
+      "code": "MW58",
+      "slug": "mw58-gridfinity-2x2-fountainpen-nib-ink-sample-and-converter-tray",
+      "title": "Gridfinity 2x2 Fountain Pen Nib Ink Sample And Converter Tray",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "fountain_pen_nib_tuning_and_brass_shim_insert.scad",
+        "gridfinity_2x1_converter_and_cartridge_bank.scad",
+        "gridfinity_2x2_fountain_pen_and_ink_sample_tray.scad"
+      ],
+      "path": "models/mw58-gridfinity-2x2-fountainpen-nib-ink-sample-and-converter-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 59,
+      "code": "MW59",
+      "slug": "mw59-gridfinity-3x2-usb-c-gan-charger-and-braided-cable-dock",
+      "title": "Gridfinity 3x2 USB C Ga N Charger And Braided Cable Dock",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x1_braided_cable_coil_organizer.scad",
+        "gridfinity_3x2_gan_charger_and_usb_c_port_base.scad",
+        "usb_c_adapter_and_pd_tester_insert.scad"
+      ],
+      "path": "models/mw59-gridfinity-3x2-usb-c-gan-charger-and-braided-cable-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 60,
+      "code": "MW60",
+      "slug": "mw60-parametric-mechanical-keyboard-switch-lube-station-and-puller-tray",
+      "title": "Parametric Mechanical Keyboard Switch Lube Station And Puller Tray",
+      "category": "Desk & Creator Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "switch_lube_station_28_socket_main_deck.scad",
+        "switch_opener_and_keycap_puller_dock.scad",
+        "switch_stem_spring_and_film_sorting_tray.scad"
+      ],
+      "path": "models/mw60-parametric-mechanical-keyboard-switch-lube-station-and-puller-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 61,
+      "code": "MW61",
+      "slug": "mw61-gridfinity-2x2-microsd-cfexpress-and-card-reader-vault",
+      "title": "Gridfinity 2x2 Micro SD CFexpress And Card Reader Vault",
+      "category": "Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x1_usb4_card_reader_cradle.scad",
+        "gridfinity_2x2_cfexpress_and_sd_vault_base.scad",
+        "microsd_adapter_and_sim_eject_lid_insert.scad"
+      ],
+      "path": "models/mw61-gridfinity-2x2-microsd-cfexpress-and-card-reader-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 62,
+      "code": "MW62",
+      "slug": "mw62-gridfinity-3x2-soldering-iron-tip-flux-and-solder-wick-station",
+      "title": "Gridfinity 3x2 Soldering Iron Tip Flux And Solder Wick Station",
+      "category": "Tools & Electronics -> Gridfinity Soldering & Rework",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "brass_sponge_cup_and_t12_tip_tray_insert.scad",
+        "gridfinity_2x1_flux_syringe_and_solder_wick_caddy.scad",
+        "gridfinity_3x2_pinecil_ts100_iron_and_tip_rack_base.scad"
+      ],
+      "path": "models/mw62-gridfinity-3x2-soldering-iron-tip-flux-and-solder-wick-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 63,
+      "code": "MW63",
+      "slug": "mw63-parametric-underdesk-macmini-and-ssd-enclosure-ventilated-mount",
+      "title": "Parametric Under Desk Mac Mini And SSD Enclosure Ventilated Mount",
+      "category": "Desk Organizers & Tech -> Under-Desk Computer Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "nvme_thunderbolt_ssd_side_dock_channel.scad",
+        "underdesk_mac_mini_ventilated_cradle_main_frame.scad",
+        "underdesk_rear_cable_comb_and_retention_rail.scad"
+      ],
+      "path": "models/mw63-parametric-underdesk-macmini-and-ssd-enclosure-ventilated-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 64,
+      "code": "MW64",
+      "slug": "mw64-gridfinity-2x2-watch-springbar-tool-and-strap-organizer-vault",
+      "title": "Gridfinity 2x2 Watch Spring Bar Tool And Strap Organizer Vault",
+      "category": "Household & EDC -> Gridfinity Watchmaker Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "bergeon_springbar_tool_and_loupe_tray.scad",
+        "gridfinity_2x2_watch_strap_and_case_vault_base.scad",
+        "micro_springbar_pin_and_clasp_compartment_lid.scad"
+      ],
+      "path": "models/mw64-gridfinity-2x2-watch-springbar-tool-and-strap-organizer-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 65,
+      "code": "MW65",
+      "slug": "mw65-gridfinity-3x2-precision-caliper-and-feeler-gauge-workshop-tray",
+      "title": "Gridfinity 3x2 Precision Caliper And Feeler Gauge Workshop Tray",
+      "category": "Tools & Metrology -> Gridfinity Precision Measurement",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_mitutoyo_caliper_and_feeler_gauge_base.scad",
+        "lr44_sr44_caliper_battery_and_zero_pin_caddy.scad",
+        "precision_feeler_blade_and_radius_gauge_rack_insert.scad"
+      ],
+      "path": "models/mw65-gridfinity-3x2-precision-caliper-and-feeler-gauge-workshop-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 66,
+      "code": "MW66",
+      "slug": "mw66-parametric-desk-edge-streamdeck-and-audio-interface-angled-stand",
+      "title": "Parametric Desk Edge Stream Deck And Audio Interface Angled Stand",
+      "category": "Desk & Studio -> Audio & Streaming Workstation",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "desk_edge_xlr_and_usbc_cable_comb_clip.scad",
+        "streamdeck_mk2_30deg_angled_desk_wedge_base.scad",
+        "usb_audio_interface_scarlett_2i2_under_deck_cradle.scad"
+      ],
+      "path": "models/mw66-parametric-desk-edge-streamdeck-and-audio-interface-angled-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 67,
+      "code": "MW67",
+      "slug": "mw67-gridfinity-2x2-raspberrypi-zero-gpio-jumper-and-sensor-case",
+      "title": "Gridfinity 2x2 Raspberry Pi Zero GPIO Jumper And Sensor Case",
+      "category": "Electronics & SBC -> Raspberry Pi & Gridfinity Lab",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "dupont_jumper_wire_and_i2c_sensor_divider_tray.scad",
+        "gridfinity_2x2_rpi_zero_2w_gpio_workbench_base.scad",
+        "vented_40pin_gpio_breakout_and_oled_snap_lid.scad"
+      ],
+      "path": "models/mw67-gridfinity-2x2-raspberrypi-zero-gpio-jumper-and-sensor-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 68,
+      "code": "MW68",
+      "slug": "mw68-gridfinity-3x2-soldering-hotair-nozzle-and-tweezers-organizer",
+      "title": "Gridfinity 3x2 Soldering Hot Air Nozzle And Tweezers Organizer",
+      "category": "Electronics & Bench -> Soldering & Gridfinity Workshop",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "esd_tweezers_and_solder_wick_divider_rack.scad",
+        "gridfinity_3x2_soldering_tip_and_flux_base.scad",
+        "hot_air_rework_nozzle_turret_insert.scad"
+      ],
+      "path": "models/mw68-gridfinity-3x2-soldering-hotair-nozzle-and-tweezers-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 69,
+      "code": "MW69",
+      "slug": "mw69-parametric-monitor-top-webcam-keylight-and-mic-boom-shelf",
+      "title": "Parametric Monitor Top Webcam Key Light And Mic Boom Shelf",
+      "category": "Desk & Streaming -> Monitor Top & Creator Rig",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "articulated_keylight_and_webcam_riser_mount.scad",
+        "monitor_top_adjustable_bezel_saddle_deck.scad",
+        "rear_counterweight_clamp_and_mic_cable_comb.scad"
+      ],
+      "path": "models/mw69-parametric-monitor-top-webcam-keylight-and-mic-boom-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 70,
+      "code": "MW70",
+      "slug": "mw70-70th-milestone-modular-gridfinity-4x2-creator-command-desk-dock",
+      "title": "70th Milestone Modular Gridfinity 4x2 Creator Command Desk Dock",
+      "category": "Desk & Creator -> Gridfinity Flagship Command Station",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_4x2_creator_command_main_chassis.scad",
+        "modular_sd_cfexpress_and_usb_vault_cartridge.scad",
+        "tilt_stand_apple_pencil_and_cable_bridge_cap.scad"
+      ],
+      "path": "models/mw70-70th-milestone-modular-gridfinity-4x2-creator-command-desk-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 71,
+      "code": "MW71",
+      "slug": "mw71-gridfinity-3x2-multimeter-probes-and-alligator-clips-tray",
+      "title": "Gridfinity 3x2 Multimeter Probes And Alligator Clips Tray",
+      "category": "Tools & Electronics -> Gridfinity Workbench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "banana_plug_and_smd_probe_tip_cartridge.scad",
+        "gridfinity_3x2_multimeter_probe_main_tray.scad",
+        "test_lead_wrap_spool_and_strain_saddle.scad"
+      ],
+      "path": "models/mw71-gridfinity-3x2-multimeter-probes-and-alligator-clips-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 72,
+      "code": "MW72",
+      "slug": "mw72-parametric-underdesk-dual-laptop-vertical-cooling-cradle",
+      "title": "Parametric Under Desk Dual Laptop Vertical Cooling Cradle",
+      "category": "Desk & Workspace -> Laptop Mounts & Cooling Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "anti_scratch_width_spacer_and_usbc_comb.scad",
+        "underdesk_dual_laptop_cooling_cradle_base.scad",
+        "underdesk_heavy_duty_mounting_rail_bracket.scad"
+      ],
+      "path": "models/mw72-parametric-underdesk-dual-laptop-vertical-cooling-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 73,
+      "code": "MW73",
+      "slug": "mw73-gridfinity-2x2-usb-a-to-c-dongle-and-yubikey-security-vault",
+      "title": "Gridfinity 2x2 USB A To C Dongle And Yubi Key Security Vault",
+      "category": "Tech & Security -> Gridfinity Hardware Key Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_yubikey_and_dongle_vault_chassis.scad",
+        "microsd_and_recovery_seed_capsule_insert.scad",
+        "sliding_tamper_resistant_dust_shield_lid.scad"
+      ],
+      "path": "models/mw73-gridfinity-2x2-usb-a-to-c-dongle-and-yubikey-security-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 74,
+      "code": "MW74",
+      "slug": "mw74-gridfinity-4x2-soldering-tips-and-flux-syringe-bench-organizer",
+      "title": "Gridfinity 4x2 Soldering Tips And Flux Syringe Bench Organizer",
+      "category": "Tools & Electronics -> Gridfinity Workbench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "flux_syringe_plunger_cradle_and_nozzle_dock.scad",
+        "gridfinity_4x2_soldering_station_main_tray.scad",
+        "t12_ts101_tip_insert_rack_12slot.scad"
+      ],
+      "path": "models/mw74-gridfinity-4x2-soldering-tips-and-flux-syringe-bench-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 75,
+      "code": "MW75",
+      "slug": "mw75-parametric-monitor-riser-cable-channel-and-macmini-dock-shelf",
+      "title": "Parametric Monitor Riser Cable Channel And Mac Mini Dock Shelf",
+      "category": "Desk Organization -> Monitor Risers & Apple Ecosystem Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mac_mini_vented_riser_dock_deck.scad",
+        "riser_load_bearing_leg_and_usb_hub_cradle.scad",
+        "under_riser_spine_cable_channel_trough.scad"
+      ],
+      "path": "models/mw75-parametric-monitor-riser-cable-channel-and-macmini-dock-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 76,
+      "code": "MW76",
+      "slug": "mw76-gridfinity-2x2-nvme-ssd-enclosure-and-thermal-pad-storage-case",
+      "title": "Gridfinity 2x2 NVMe SSD Enclosure And Thermal Pad Storage Case",
+      "category": "Computer Hardware -> Gridfinity Storage Cases",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_nvme_enclosure_main_case.scad",
+        "m2_2280_2242_drive_divider_sled.scad",
+        "nvme_thermal_pad_and_m2_screw_lid_tray.scad"
+      ],
+      "path": "models/mw76-gridfinity-2x2-nvme-ssd-enclosure-and-thermal-pad-storage-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 77,
+      "code": "MW77",
+      "slug": "mw77-gridfinity-3x3-oscilloscope-logic-analyzer-and-jumper-wire-tray",
+      "title": "Gridfinity 3x3 Oscilloscope Logic Analyzer And Jumper Wire Tray",
+      "category": "Electronics & Lab -> Gridfinity Instrumentation Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "bnc_adapter_and_ic_grabber_clip_insert.scad",
+        "dupont_jumper_wire_comb_and_probe_divider.scad",
+        "gridfinity_3x3_oscilloscope_logic_analyzer_main_tray.scad"
+      ],
+      "path": "models/mw77-gridfinity-3x3-oscilloscope-logic-analyzer-and-jumper-wire-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 78,
+      "code": "MW78",
+      "slug": "mw78-parametric-underdesk-headphone-dac-amp-and-xlr-interface-mount",
+      "title": "Parametric Under Desk Headphone DAC Amp And XLR Interface Mount",
+      "category": "Audio & Desk Organization -> Under-Desk Studio Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dac_amp_xlr_main_cradle.scad",
+        "ventilated_side_clamp_and_cable_guide_rail.scad",
+        "xlr_trs_headphone_hanger_front_bezel.scad"
+      ],
+      "path": "models/mw78-parametric-underdesk-headphone-dac-amp-and-xlr-interface-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 79,
+      "code": "MW79",
+      "slug": "mw79-gridfinity-2x3-camera-lens-filter-cfexpress-and-battery-vault",
+      "title": "Gridfinity 2x3 Camera Lens Filter CFexpress And Battery Vault",
+      "category": "Photography & Camera Gear -> Gridfinity Protective Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "cfexpress_sd_card_and_micro_sd_sled_insert.scad",
+        "gridfinity_2x3_camera_filter_battery_main_vault.scad",
+        "nd_cpl_filter_cushion_spacer_lid_tray.scad"
+      ],
+      "path": "models/mw79-gridfinity-2x3-camera-lens-filter-cfexpress-and-battery-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 80,
+      "code": "MW80",
+      "slug": "mw80-80th-milestone-gridfinity-4x3-modular-studio-flagship-command-dock",
+      "title": "80th Milestone Gridfinity 4x3 Modular Studio Flagship Command Dock",
+      "category": "Desk Organization -> Gridfinity Flagship Command Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "front_stylus_yubikey_adapter_drawer_insert.scad",
+        "gridfinity_4x3_flagship_command_dock_base.scad",
+        "modular_nvme_sd_cable_comb_bridge_tray.scad"
+      ],
+      "path": "models/mw80-80th-milestone-gridfinity-4x3-modular-studio-flagship-command-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 81,
+      "code": "MW81",
+      "slug": "mw81-parametric-streamdeck-and-macro-pad-ergonomic-tilt-stand",
+      "title": "Parametric Stream Deck And Macro Pad Ergonomic Tilt Stand",
+      "category": "Streaming & Creator Gear -> Ergonomic Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "detachable_side_keycap_puller_caddy.scad",
+        "streamdeck_macropad_ergonomic_tilt_cradle.scad",
+        "understand_usbc_cable_lock_ballast_tray.scad"
+      ],
+      "path": "models/mw81-parametric-streamdeck-and-macro-pad-ergonomic-tilt-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 82,
+      "code": "MW82",
+      "slug": "mw82-gridfinity-2x2-watch-tool-springbar-and-microscrewdriver-station",
+      "title": "Gridfinity 2x2 Watch Tool Spring Bar And Micro Screwdriver Station",
+      "category": "Tools & Precision Workbench -> Horology & Micro-Tool Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_watch_tool_station_main_base.scad",
+        "springbar_18_24mm_size_sorter_insert.scad",
+        "watch_case_service_cradle_dust_tray.scad"
+      ],
+      "path": "models/mw82-gridfinity-2x2-watch-tool-springbar-and-microscrewdriver-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 83,
+      "code": "MW83",
+      "slug": "mw83-gridfinity-3x2-precision-caliper-and-feeler-gauge-tray",
+      "title": "Gridfinity 3x2 Precision Caliper And Feeler Gauge Tray",
+      "category": "Tools & Precision Workbench -> Metrology & Measuring Tool Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "caliper_zero_block_and_dust_cover_lid.scad",
+        "feeler_gauge_and_pitch_comb_organizer_insert.scad",
+        "gridfinity_3x2_precision_caliper_main_tray.scad"
+      ],
+      "path": "models/mw83-gridfinity-3x2-precision-caliper-and-feeler-gauge-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 84,
+      "code": "MW84",
+      "slug": "mw84-parametric-underdesk-usb-hub-and-power-brick-cooling-bracket",
+      "title": "Parametric Under Desk USB Hub And Power Brick Cooling Bracket",
+      "category": "Workspace & Desk Setup -> Under-Desk Mounts & Cable Cooling Brackets",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "power_brick_airflow_saddle_clamp.scad",
+        "underdesk_cable_comb_strain_relief_bar.scad",
+        "underdesk_usb_hub_vented_cooling_cradle.scad"
+      ],
+      "path": "models/mw84-parametric-underdesk-usb-hub-and-power-brick-cooling-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 85,
+      "code": "MW85",
+      "slug": "mw85-gridfinity-2x2-audio-iem-earphone-cable-and-dac-dongle-vault",
+      "title": "Gridfinity 2x2 Audio IEM Earphone Cable And DAC Dongle Vault",
+      "category": "Audio & Hi-Fi Accessories -> IEM Earphone & DAC Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_iem_earphone_shell_vault_base.scad",
+        "iem_vault_stackable_acoustic_dust_lid.scad",
+        "usb_c_dac_dongle_and_44mm_adapter_deck.scad"
+      ],
+      "path": "models/mw85-gridfinity-2x2-audio-iem-earphone-cable-and-dac-dongle-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 86,
+      "code": "MW86",
+      "slug": "mw86-gridfinity-3x2-raspberrypi5-nvme-hat-and-microhdmi-lab-dock",
+      "title": "Gridfinity 3x2 Raspberry Pi5 NVMe Hat And Micro HDMI Lab Dock",
+      "category": "Electronics & Homelab -> Single-Board Computer & Gridfinity Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_rpi5_nvme_lab_dock_base.scad",
+        "microhdmi_usb_c_strain_relief_cable_deck.scad",
+        "rpi5_nvme_heatsink_airflow_shroud_frame.scad"
+      ],
+      "path": "models/mw86-gridfinity-3x2-raspberrypi5-nvme-hat-and-microhdmi-lab-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 87,
+      "code": "MW87",
+      "slug": "mw87-parametric-underdesk-dual-external-ssd-raid-cooling-cage",
+      "title": "Parametric Under Desk Dual External SSD RAID Cooling Cage",
+      "category": "Workspace & Desk Organization -> Under-Desk SSD & Storage Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "dual_usb4_cable_retention_and_airflow_baffle.scad",
+        "underdesk_4bolt_mounting_flange_rail.scad",
+        "underdesk_dual_ssd_raid_cooling_cage_body.scad"
+      ],
+      "path": "models/mw87-parametric-underdesk-dual-external-ssd-raid-cooling-cage",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 88,
+      "code": "MW88",
+      "slug": "mw88-gridfinity-2x2-fountain-pen-ink-vial-and-nib-tuning-tray",
+      "title": "Gridfinity 2x2 Fountain Pen Ink Vial And Nib Tuning Tray",
+      "category": "Stationery & Fine Desk Accessories -> Fountain Pen & Ink Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "fountain_pen_tray_stackable_dust_lid.scad",
+        "gridfinity_2x2_ink_vial_6slot_base_tray.scad",
+        "nib_tuning_loupe_and_brass_shim_deck.scad"
+      ],
+      "path": "models/mw88-gridfinity-2x2-fountain-pen-ink-vial-and-nib-tuning-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 89,
+      "code": "MW89",
+      "slug": "mw89-gridfinity-3x2-microsd-cfcard-and-cardreader-pro-vault",
+      "title": "Gridfinity 3x2 Micro SD CFcard And Card Reader Pro Vault",
+      "category": "Photography & Media Storage -> Memory Card & Reader Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_microsd_cfcard_pro_base_vault.scad",
+        "microsd_vault_stackable_locking_lid.scad",
+        "usb_card_reader_and_adapter_insert_tray.scad"
+      ],
+      "path": "models/mw89-gridfinity-3x2-microsd-cfcard-and-cardreader-pro-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 90,
+      "code": "MW90",
+      "slug": "mw90-90th-milestone-parametric-modular-creator-desk-cable-and-dock-command-rail",
+      "title": "90th Milestone Parametric Modular Creator Desk Cable And Dock Command Rail",
+      "category": "Desk Organization & Workstation -> Cable Management & Thunderbolt Dock Rails",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw90_flagship_modular_command_rail_main_chassis.scad",
+        "mw90_heavy_duty_desk_edge_clamp_bracket_pair.scad",
+        "mw90_snap_in_cable_comb_and_ssd_bay_module.scad"
+      ],
+      "path": "models/mw90-90th-milestone-parametric-modular-creator-desk-cable-and-dock-command-rail",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 91,
+      "code": "MW91",
+      "slug": "mw91-gridfinity-2x2-airtag-coincell-cr2032-and-battery-tester-tray",
+      "title": "Gridfinity 2x2 Air Tag Coin Cell CR2032 And Battery Tester Tray",
+      "category": "Electronics & Smart Home EDC -> AirTag & Coin-Cell Battery Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "airtag_battery_tray_stackable_lid.scad",
+        "coin_cell_tester_and_pry_tool_caddy.scad",
+        "gridfinity_2x2_airtag_and_cr2032_base_tray.scad"
+      ],
+      "path": "models/mw91-gridfinity-2x2-airtag-coincell-cr2032-and-battery-tester-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA / PETG"
+    },
+    {
+      "num": 92,
+      "code": "MW92",
+      "slug": "mw92-gridfinity-3x2-applewatch-airpods-and-magsafe-puck-travel-dock",
+      "title": "Gridfinity 3x2 Apple Watch, AirPods & MagSafe Puck Travel Dock",
+      "category": "Tech & Desk Organizers -> Gridfinity Charging Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_applewatch_airpods_magsafe_base.scad",
+        "gridfinity_3x2_travel_dock_protective_lid.scad",
+        "travel_dock_cable_spool_insert_tray.scad"
+      ],
+      "path": "models/mw92-gridfinity-3x2-applewatch-airpods-and-magsafe-puck-travel-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 93,
+      "code": "MW93",
+      "slug": "mw93-parametric-underdesk-ethernet-switch-8port-and-patchcable-mount",
+      "title": "Parametric Under-Desk 8-Port Ethernet Switch & Patch-Cable Mount",
+      "category": "Home Lab & Networking -> Under-Desk Switch Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "patch_cable_8port_strain_relief_comb.scad",
+        "underdesk_8port_ethernet_switch_cradle.scad",
+        "underdesk_switch_power_brick_bracket.scad"
+      ],
+      "path": "models/mw93-parametric-underdesk-ethernet-switch-8port-and-patchcable-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 94,
+      "code": "MW94",
+      "slug": "mw94-gridfinity-2x3-electronic-resistor-capacitor-smd-book-holder",
+      "title": "Gridfinity 2x3 Electronic Resistor & Capacitor SMD Sample Book Holder",
+      "category": "Electronics & Workbench -> Gridfinity SMD Component Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "angled_smd_tape_strip_cutting_jig.scad",
+        "esd_tweezers_and_smd_probe_caddy.scad",
+        "gridfinity_2x3_smd_sample_book_holder_base.scad"
+      ],
+      "path": "models/mw94-gridfinity-2x3-electronic-resistor-capacitor-smd-book-holder",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 95,
+      "code": "MW95",
+      "slug": "mw95-gridfinity-3x2-keycap-switches-lube-brush-and-stem-holder-tray",
+      "title": "Gridfinity 3x2 Keycap, Switches, Lube Brush & Stem Holder Tray",
+      "category": "Tech & Desk Organizers -> Mechanical Keyboard & Gridfinity",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_keycap_switch_lube_station_base.scad",
+        "gridfinity_3x2_lube_station_dust_lid.scad",
+        "switch_stem_holder_and_spring_tray_insert.scad"
+      ],
+      "path": "models/mw95-gridfinity-3x2-keycap-switches-lube-brush-and-stem-holder-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 96,
+      "code": "MW96",
+      "slug": "mw96-parametric-underdesk-audio-interface-focusrite-and-cable-cradle",
+      "title": "Parametric Under-Desk Audio Interface (Focusrite) & Cable Cradle",
+      "category": "Studio & Audio Hardware -> Under-Desk Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_focusrite_audio_interface_main_cradle.scad",
+        "underdesk_headphone_and_adapter_side_tray.scad",
+        "underdesk_xlr_trs_rear_cable_comb.scad"
+      ],
+      "path": "models/mw96-parametric-underdesk-audio-interface-focusrite-and-cable-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 97,
+      "code": "MW97",
+      "slug": "mw97-gridfinity-2x2-laser-measure-bit-driver-and-hexkey-organizer",
+      "title": "Gridfinity 2x2 Laser Measure, Bit Driver & Hex Key Organizer",
+      "category": "Workshop & Tools -> Gridfinity Tool Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_hexkey_and_microbit_rack_insert.scad",
+        "gridfinity_2x2_laser_measure_and_driver_base.scad",
+        "gridfinity_2x2_tool_caddy_stack_cap.scad"
+      ],
+      "path": "models/mw97-gridfinity-2x2-laser-measure-bit-driver-and-hexkey-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA / PETG"
+    },
+    {
+      "num": 98,
+      "code": "MW98",
+      "slug": "mw98-gridfinity-3x2-soldering-tip-flux-and-solder-spool-station",
+      "title": "Gridfinity 3x2 Soldering Tip, Flux & Solder Spool Station",
+      "category": "Workshop & Tools -> Electronics & Soldering Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_solder_feed_guide_and_cap.scad",
+        "gridfinity_3x2_solder_spool_and_flux_base.scad",
+        "gridfinity_3x2_ts100_pinecil_tip_rack_insert.scad"
+      ],
+      "path": "models/mw98-gridfinity-3x2-soldering-tip-flux-and-solder-spool-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ASA"
+    },
+    {
+      "num": 99,
+      "code": "MW99",
+      "slug": "mw99-parametric-monitor-riser-cable-channel-and-ssd-bay-modular-clip",
+      "title": "Parametric Monitor Riser Cable Channel & Dual SSD Bay Modular Clip",
+      "category": "Desk & Workspace -> Monitor Riser & Cable Management",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "monitor_riser_dual_nvme_ssd_bay_cradle.scad",
+        "monitor_riser_modular_clamp_bracket_clip.scad",
+        "monitor_riser_rear_cable_channel_comb.scad"
+      ],
+      "path": "models/mw99-parametric-monitor-riser-cable-channel-and-ssd-bay-modular-clip",
+      "printSummary": "0.20mm | 25% Gyroid | Support-Free | PETG / PLA+ / ASA"
+    },
+    {
+      "num": 100,
+      "code": "MW100",
+      "slug": "mw100-100th-centennial-gridfinity-4x3-master-maker-command-dock",
+      "title": "100th Centennial Gridfinity 4x3 Master Maker Command Dock",
+      "category": "Workshop & Tools -> Centennial Flagship Gridfinity Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "centennial_gridfinity_4x3_master_command_base.scad",
+        "centennial_gridfinity_4x3_monolith_stack_lid.scad",
+        "centennial_gridfinity_4x3_precision_tray_and_sd_insert.scad"
+      ],
+      "path": "models/mw100-100th-centennial-gridfinity-4x3-master-maker-command-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 101,
+      "code": "MW101",
+      "slug": "mw101-gridfinity-3x2-microsd-cfexpress-and-card-reader-vault-tray",
+      "title": "Gridfinity 3x2 MicroSD, CFexpress & Card Reader Vault Tray",
+      "category": "Workshop & Tools -> Gridfinity Camera & Media Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_cfexpress_adapter_cradle_insert.scad",
+        "gridfinity_3x2_microsd_cfexpress_vault_base.scad",
+        "gridfinity_3x2_vault_stackable_dust_lid.scad"
+      ],
+      "path": "models/mw101-gridfinity-3x2-microsd-cfexpress-and-card-reader-vault-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 102,
+      "code": "MW102",
+      "slug": "mw102-parametric-underdesk-mac-mini-m4-ventilated-slide-mount",
+      "title": "Parametric Under-Desk Mac Mini M4 Ventilated Slide Mount",
+      "category": "Desk Organization -> Under-Desk Workstation Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mac_mini_m4_rear_cable_lock_retention_clip.scad",
+        "mac_mini_m4_slide_rail_screw_bracket_pair.scad",
+        "mac_mini_m4_underdesk_ventilated_chassis_tray.scad"
+      ],
+      "path": "models/mw102-parametric-underdesk-mac-mini-m4-ventilated-slide-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 103,
+      "code": "MW103",
+      "slug": "mw103-gridfinity-2x2-caliper-micrometer-and-feeler-gauge-dock",
+      "title": "Gridfinity 2x2 Caliper, Micrometer & Feeler Gauge Dock",
+      "category": "Workshop & Tools -> Gridfinity Metrology & Precision Tools",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_caliper_micrometer_main_dock.scad",
+        "gridfinity_2x2_feeler_gauge_and_battery_tray.scad",
+        "gridfinity_2x2_metrology_protective_cap.scad"
+      ],
+      "path": "models/mw103-gridfinity-2x2-caliper-micrometer-and-feeler-gauge-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 104,
+      "code": "MW104",
+      "slug": "mw104-gridfinity-3x2-usb-c-dongle-nvme-enclosure-and-adapter-dock",
+      "title": "Gridfinity 3x2 USB-C Dongle, NVMe Enclosure & Adapter Dock",
+      "category": "Desk & Tech -> Gridfinity Storage & USB-C Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_dust_cover_and_stacking_lid.scad",
+        "gridfinity_3x2_nvme_enclosure_and_usb_c_hub_dock.scad",
+        "gridfinity_3x2_thunderbolt_adapter_and_sd_divider_tray.scad"
+      ],
+      "path": "models/mw104-gridfinity-3x2-usb-c-dongle-nvme-enclosure-and-adapter-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 105,
+      "code": "MW105",
+      "slug": "mw105-parametric-pegboard-multiboard-dewalt-impact-bit-and-socket-rack",
+      "title": "Parametric Pegboard & Multiboard DeWalt Impact Bit & Socket Rack",
+      "category": "Workshop & Tools -> Pegboard & Multiboard Tool Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "dewalt_magnetic_fastener_and_nut_driver_catch_tray.scad",
+        "pegboard_multiboard_dewalt_impact_bit_main_rack.scad",
+        "pegboard_multiboard_quick_lock_mounting_cleat_pair.scad"
+      ],
+      "path": "models/mw105-parametric-pegboard-multiboard-dewalt-impact-bit-and-socket-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 106,
+      "code": "MW106",
+      "slug": "mw106-gridfinity-2x2-watchmaker-springbar-loupe-and-screwdriver-tray",
+      "title": "Gridfinity 2x2 Watchmaker Spring-Bar, Loupe & Screwdriver Tray",
+      "category": "Workshop & Tools -> Gridfinity Horology & Precision Bench",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_horology_dust_bell_cap.scad",
+        "gridfinity_2x2_spring_bar_and_crown_parts_dish.scad",
+        "gridfinity_2x2_watchmaker_loupe_and_screwdriver_base.scad"
+      ],
+      "path": "models/mw106-gridfinity-2x2-watchmaker-springbar-loupe-and-screwdriver-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 107,
+      "code": "MW107",
+      "slug": "mw107-gridfinity-3x2-soldering-fume-filter-and-desolder-wick-caddy",
+      "title": "Gridfinity 3x2 Soldering Fume Filter & Desolder Wick Caddy",
+      "category": "Workshop & Tools -> Gridfinity Electronics & Soldering Bench",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_activated_carbon_grille_cover.scad",
+        "gridfinity_3x2_carbon_fume_filter_and_wick_base.scad",
+        "gridfinity_3x2_solder_sucker_and_brass_wool_insert.scad"
+      ],
+      "path": "models/mw107-gridfinity-3x2-soldering-fume-filter-and-desolder-wick-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 108,
+      "code": "MW108",
+      "slug": "mw108-parametric-underdesk-steamdeck-and-handheld-charging-cradle",
+      "title": "Parametric Under-Desk Steam Deck & Handheld Charging Cradle",
+      "category": "Desk & Gaming -> Under-Desk Handheld Mounting Systems",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_screw_locking_top_clamp_bracket.scad",
+        "underdesk_handheld_usbc_90deg_cable_dock_insert.scad",
+        "underdesk_steamdeck_main_ventilated_cradle.scad"
+      ],
+      "path": "models/mw108-parametric-underdesk-steamdeck-and-handheld-charging-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 109,
+      "code": "MW109",
+      "slug": "mw109-gridfinity-2x2-airpods-applewatch-and-usb-c-travel-dock",
+      "title": "Gridfinity 2x2 AirPods, Apple Watch & USB-C Travel Dock",
+      "category": "Tech & EDC -> Gridfinity Apple Ecosystem & Travel Charging",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_travel_protective_snap_lid.scad",
+        "gridfinity_2x2_usbc_cable_spool_and_sd_tray.scad",
+        "gridfinity_2x2_watch_puck_and_airpods_dock_base.scad"
+      ],
+      "path": "models/mw109-gridfinity-2x2-airpods-applewatch-and-usb-c-travel-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 110,
+      "code": "MW110",
+      "slug": "mw110-110th-gridfinity-3x2-precision-tweezers-flux-syringe-and-bga-tray",
+      "title": "110th Milestone Gridfinity 3x2 Precision Tweezers, Flux Syringe & BGA Rework Tray",
+      "category": "Electronics & SMD Rework -> Gridfinity Precision Bench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_bga_stencil_and_solder_ball_insert.scad",
+        "gridfinity_3x2_esd_magnetic_parts_catch_lid.scad",
+        "gridfinity_3x2_tweezers_and_flux_syringe_base.scad"
+      ],
+      "path": "models/mw110-110th-gridfinity-3x2-precision-tweezers-flux-syringe-and-bga-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 111,
+      "code": "MW111",
+      "slug": "mw111-parametric-underdesk-dual-laptop-and-ipad-pro-vertical-cooling-dock",
+      "title": "Parametric Under-Desk Dual Laptop & iPad Pro Vertical Cooling Dock",
+      "category": "Workspace & Desk Organization -> Under-Desk Laptop & Tablet Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_airflow_spacer_and_usbc_cable_comb.scad",
+        "underdesk_dual_laptop_ipad_left_cooling_bracket.scad",
+        "underdesk_dual_laptop_ipad_right_cooling_bracket.scad"
+      ],
+      "path": "models/mw111-parametric-underdesk-dual-laptop-and-ipad-pro-vertical-cooling-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 112,
+      "code": "MW112",
+      "slug": "mw112-gridfinity-2x2-aa-aaa-18650-and-cr2032-battery-tester-vault",
+      "title": "Gridfinity 2x2 AA, AAA, 18650 & CR2032 Battery Tester Vault",
+      "category": "Tech & EDC -> Gridfinity Battery Storage & Power Diagnostics",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_aa_aaa_18650_cell_vault_base.scad",
+        "gridfinity_2x2_cr2032_coin_and_tester_probe_tray.scad",
+        "gridfinity_2x2_polarity_indexed_locking_lid.scad"
+      ],
+      "path": "models/mw112-gridfinity-2x2-aa-aaa-18650-and-cr2032-battery-tester-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 113,
+      "code": "MW113",
+      "slug": "mw113-gridfinity-3x2-raspberrypi5-nvme-hat-and-gpio-lab-tray",
+      "title": "Gridfinity 3x2 Raspberry Pi 5 NVMe HAT & GPIO Lab Tray",
+      "category": "Tech & EDC -> Gridfinity Single-Board Computer & Electronics Lab",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_gpio_jumper_and_heatsink_caddy.scad",
+        "gridfinity_3x2_rpi5_nvme_hat_main_chassis.scad",
+        "gridfinity_3x2_vented_nvme_airflow_shroud.scad"
+      ],
+      "path": "models/mw113-gridfinity-3x2-raspberrypi5-nvme-hat-and-gpio-lab-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 114,
+      "code": "MW114",
+      "slug": "mw114-parametric-underdesk-dual-xbox-ps5-controller-and-headset-hook",
+      "title": "Parametric Under-Desk Dual Xbox/PS5 Controller & Headset Hook",
+      "category": "Desk Organization -> Gaming Setup & Under-Desk Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_cable_routing_clamp_bracket.scad",
+        "underdesk_curved_headset_hanger_arm.scad",
+        "underdesk_dual_xbox_ps5_controller_cradle.scad"
+      ],
+      "path": "models/mw114-parametric-underdesk-dual-xbox-ps5-controller-and-headset-hook",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 115,
+      "code": "MW115",
+      "slug": "mw115-gridfinity-2x2-fountain-pen-ink-vial-and-nib-maintenance-station",
+      "title": "Gridfinity 2x2 Fountain Pen, Ink Vial & Nib Maintenance Station",
+      "category": "Stationery & Desk -> Gridfinity Fountain Pen & Calligraphy Care",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_converter_drying_stand_cap.scad",
+        "gridfinity_2x2_fountain_pen_and_ink_vial_base.scad",
+        "gridfinity_2x2_nib_loupe_and_brass_shim_tray.scad"
+      ],
+      "path": "models/mw115-gridfinity-2x2-fountain-pen-ink-vial-and-nib-maintenance-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 116,
+      "code": "MW116",
+      "slug": "mw116-gridfinity-3x2-oscilloscope-probe-logic-analyzer-and-clip-tray",
+      "title": "Gridfinity 3x2 Oscilloscope Probe, Logic Analyzer & Clip Tray",
+      "category": "Electronics & Bench -> Gridfinity Oscilloscope & Logic Analyzer Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_logic_analyzer_and_dupont_tray.scad",
+        "gridfinity_3x2_micrograbber_hook_and_clip_lid.scad",
+        "gridfinity_3x2_oscilloscope_probe_and_bnc_bay.scad"
+      ],
+      "path": "models/mw116-gridfinity-3x2-oscilloscope-probe-logic-analyzer-and-clip-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 117,
+      "code": "MW117",
+      "slug": "mw117-parametric-underdesk-elgato-streamdeck-and-audio-mixer-tilt-mount",
+      "title": "Parametric Under-Desk Elgato Stream Deck & Audio Mixer Tilt Mount",
+      "category": "Desk & Creator Studio -> Under-Desk Stream Deck & Audio Interface Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_compact_audio_mixer_side_bay.scad",
+        "underdesk_sliding_rail_and_cable_comb_bracket.scad",
+        "underdesk_streamdeck_tilt_cradle_main.scad"
+      ],
+      "path": "models/mw117-parametric-underdesk-elgato-streamdeck-and-audio-mixer-tilt-mount",
+      "printSummary": "0.20mm | 25% Gyroid | Support-Free | PETG / CF-PETG / ASA"
+    },
+    {
+      "num": 118,
+      "code": "MW118",
+      "slug": "mw118-gridfinity-2x2-espresso-wdt-tamper-and-puck-screen-barista-dock",
+      "title": "Gridfinity 2x2 Espresso WDT, Tamper & Puck Screen Barista Dock",
+      "category": "Kitchen & Coffee Bar -> Gridfinity 58mm Espresso Barista Station",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_dosing_funnel_and_rtd_spray_cap.scad",
+        "gridfinity_2x2_espresso_tamper_and_wdt_base.scad",
+        "gridfinity_2x2_puck_screen_and_basket_slot_insert.scad"
+      ],
+      "path": "models/mw118-gridfinity-2x2-espresso-wdt-tamper-and-puck-screen-barista-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 119,
+      "code": "MW119",
+      "slug": "mw119-gridfinity-3x2-dslr-lens-filter-stepup-ring-and-cap-tray",
+      "title": "Gridfinity 3x2 DSLR Lens Filter, Step-Up Ring & Cap Tray",
+      "category": "Photography & Camera Gear -> Gridfinity 3x2 Lens Filter & Optical Organizer",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_dslr_filter_67_77_82mm_base_tray.scad",
+        "gridfinity_3x2_lens_cap_and_microfiber_divider_lid.scad",
+        "gridfinity_3x2_stepup_ring_tier_rack_insert.scad"
+      ],
+      "path": "models/mw119-gridfinity-3x2-dslr-lens-filter-stepup-ring-and-cap-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 120,
+      "code": "MW120",
+      "slug": "mw120-120th-gridfinity-4x2-pro-modular-desktop-audio-and-usb-command-hub",
+      "title": "120th Milestone Gridfinity 4x2 Pro Modular Desktop Audio & USB Command Hub",
+      "category": "Audio & Creator Desk -> 120th Milestone Gridfinity 4x2 Desktop Audio & USB Command Hub",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_4x2_iem_headphone_and_adapter_command_bridge.scad",
+        "gridfinity_4x2_pro_audio_interface_and_dac_dock_base.scad",
+        "gridfinity_4x2_usb_c_hub_and_xlr_cable_channel_insert.scad"
+      ],
+      "path": "models/mw120-120th-gridfinity-4x2-pro-modular-desktop-audio-and-usb-command-hub",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 121,
+      "code": "MW121",
+      "slug": "mw121-parametric-underdesk-dual-keychron-mechanical-keyboard-slide-shelf",
+      "title": "Parametric Under-Desk Dual Keychron Mechanical Keyboard Slide Shelf",
+      "category": "Desk Organization -> Parametric Under-Desk Mechanical Keyboard Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_keychron_keyboard_left_slide_rail.scad",
+        "underdesk_dual_keychron_keyboard_right_slide_rail.scad",
+        "underdesk_dual_keychron_wrist_rest_and_usb_cable_stop.scad"
+      ],
+      "path": "models/mw121-parametric-underdesk-dual-keychron-mechanical-keyboard-slide-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 122,
+      "code": "MW122",
+      "slug": "mw122-gridfinity-3x2-mini-itx-m2-screw-standoff-and-thermal-paste-tray",
+      "title": "Gridfinity 3x2 Mini ITX M2 Screw Standoff And Thermal Paste Tray",
+      "category": "PC Hardware & Workshop -> Gridfinity SFF PC Build Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_mini_itx_m2_screw_and_standoff_tray.scad",
+        "gridfinity_3x2_mini_itx_magnetic_parts_catch_plate.scad",
+        "gridfinity_3x2_thermal_paste_applicator_and_driver_lid.scad"
+      ],
+      "path": "models/mw122-gridfinity-3x2-mini-itx-m2-screw-standoff-and-thermal-paste-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 123,
+      "code": "MW123",
+      "slug": "mw123-parametric-underdesk-dual-caldigit-ts4-thunderbolt-dock-mount",
+      "title": "Parametric Under Desk Dual Cal Digit TS4 Thunderbolt Dock Mount",
+      "category": "Desk Organization -> Parametric Under-Desk Thunderbolt Dock Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_caldigit_ts4_left_mounting_bracket.scad",
+        "underdesk_dual_caldigit_ts4_rear_power_brick_and_tb4_cable_comb.scad",
+        "underdesk_dual_caldigit_ts4_right_mounting_bracket.scad"
+      ],
+      "path": "models/mw123-parametric-underdesk-dual-caldigit-ts4-thunderbolt-dock-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 124,
+      "code": "MW124",
+      "slug": "mw124-gridfinity-2x2-audio-iem-eartip-dac-dongle-and-cable-vault",
+      "title": "Gridfinity 2x2 Audio IEM Ear Tip DAC Dongle And Cable Vault",
+      "category": "Audio & Desk Organization -> Gridfinity Audiophile IEM & DAC Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_audio_vault_dust_cover_with_cable_notch.scad",
+        "gridfinity_2x2_iem_eartip_sizing_peg_insert_tray.scad",
+        "gridfinity_2x2_iem_shell_and_dac_dongle_vault_base.scad"
+      ],
+      "path": "models/mw124-gridfinity-2x2-audio-iem-eartip-dac-dongle-and-cable-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 125,
+      "code": "MW125",
+      "slug": "mw125-gridfinity-3x2-apple-watch-ultra-bands-and-magsafe-puck-tray",
+      "title": "Gridfinity 3x2 Apple Watch Ultra Bands And Mag Safe Puck Tray",
+      "category": "Wearables & Desk Organization -> Gridfinity Apple Watch Ultra Dock & Band Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_apple_watch_ultra_magsafe_puck_dock_base.scad",
+        "gridfinity_3x2_watch_ultra_49mm_band_organizer_insert.scad",
+        "gridfinity_3x2_watch_ultra_puck_retainer_and_travel_lid.scad"
+      ],
+      "path": "models/mw125-gridfinity-3x2-apple-watch-ultra-bands-and-magsafe-puck-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 126,
+      "code": "MW126",
+      "slug": "mw126-parametric-underdesk-dual-mac-mini-m4-pro-vented-rack-mount",
+      "title": "Parametric Under Desk Dual Mac Mini M4 Pro Vented Rack Mount",
+      "category": "Homelab & Desk Hardware -> Under-Desk Dual Mac Mini M4 Pro Mount",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_mac_mini_m4_pro_center_bridge_divider.scad",
+        "underdesk_dual_mac_mini_m4_pro_left_vented_chassis_bracket.scad",
+        "underdesk_dual_mac_mini_m4_pro_right_vented_chassis_bracket.scad"
+      ],
+      "path": "models/mw126-parametric-underdesk-dual-mac-mini-m4-pro-vented-rack-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 127,
+      "code": "MW127",
+      "slug": "mw127-gridfinity-2x2-precision-torque-driver-and-micro-socket-vault",
+      "title": "Gridfinity 2x2 Precision Torque Driver And Micro Socket Vault",
+      "category": "Workshop & Precision Tools -> Gridfinity Torque Driver & Micro-Socket Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_micro_hex_bit_16slot_rail_insert.scad",
+        "gridfinity_2x2_precision_torque_driver_and_socket_vault_base.scad",
+        "gridfinity_2x2_torque_vault_stackable_knurled_lid.scad"
+      ],
+      "path": "models/mw127-gridfinity-2x2-precision-torque-driver-and-micro-socket-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 128,
+      "code": "MW128",
+      "slug": "mw128-gridfinity-3x2-sony-np-fz100-camera-battery-and-cfexpress-vault",
+      "title": "Gridfinity 3x2 Sony NP FZ100 Camera Battery And CFexpress Vault",
+      "category": "Photography & Studio Gear -> Gridfinity Camera Battery & Media Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_camera_vault_dustproof_stacking_lid.scad",
+        "gridfinity_3x2_cfexpress_type_a_sd_card_insert_tray.scad",
+        "gridfinity_3x2_sony_np_fz100_4battery_vault_base.scad"
+      ],
+      "path": "models/mw128-gridfinity-3x2-sony-np-fz100-camera-battery-and-cfexpress-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / Matte PLA / PLA+"
+    },
+    {
+      "num": 129,
+      "code": "MW129",
+      "slug": "mw129-parametric-underdesk-elgato-stream-deck-xl-and-wave-xlr-mount",
+      "title": "Parametric Under Desk Elgato Stream Deck XL And Wave XLR Mount",
+      "category": "Creator Desk & Streaming -> Under-Desk Controller & Audio Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_rail_mounting_cleat_and_cable_comb.scad",
+        "underdesk_stream_deck_xl_ergo_20deg_sliding_cradle.scad",
+        "underdesk_wave_xlr_audio_interface_side_holster.scad"
+      ],
+      "path": "models/mw129-parametric-underdesk-elgato-stream-deck-xl-and-wave-xlr-mount",
+      "printSummary": "0.20mm | 25% Gyroid | Support-Free | PETG / ASA / ABS"
+    },
+    {
+      "num": 130,
+      "code": "MW130",
+      "slug": "mw130-130th-edition-gridfinity-4x2-master-workbench-caliper-and-hex-bit-station",
+      "title": "130th Edition Gridfinity 4x2 Master Workbench Caliper And Hex Bit Station",
+      "category": "Workshop & Precision Tools -> 130th Edition Master Workbench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_4x2_130th_edition_caliper_and_driver_master_base.scad",
+        "gridfinity_4x2_130th_milestone_ribbed_stacking_cover.scad",
+        "gridfinity_4x2_32bit_hex_array_and_nozzle_organizer_deck.scad"
+      ],
+      "path": "models/mw130-130th-edition-gridfinity-4x2-master-workbench-caliper-and-hex-bit-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Gold Silk PLA / PETG"
+    },
+    {
+      "num": 131,
+      "code": "MW131",
+      "slug": "mw131-gridfinity-3x2-dji-osmo-pocket-3-creator-combo-vault",
+      "title": "Gridfinity 3x2 DJI Osmo Pocket 3 Creator Combo Vault",
+      "category": "Camera & Creator Gear -> Gridfinity Gimbal & Audio Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_dji_mic2_transmitter_and_nd_filter_deck.scad",
+        "gridfinity_3x2_osmo_creator_combo_ribbed_lid.scad",
+        "gridfinity_3x2_osmo_pocket3_gimbal_and_battery_vault_base.scad"
+      ],
+      "path": "models/mw131-gridfinity-3x2-dji-osmo-pocket-3-creator-combo-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / ASA"
+    },
+    {
+      "num": 132,
+      "code": "MW132",
+      "slug": "mw132-parametric-underdesk-unifi-cloud-gateway-ultra-and-switch-rack",
+      "title": "Parametric Under Desk Uni Fi Cloud Gateway Ultra And Switch Rack",
+      "category": "Homelab & Networking -> Under-Desk UniFi Rack Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "unifi_dual_psu_cable_comb_and_lock_bar.scad",
+        "unifi_flex_mini_switch_sidecar_underdesk_bay.scad",
+        "unifi_ucg_ultra_underdesk_vented_main_cradle.scad"
+      ],
+      "path": "models/mw132-parametric-underdesk-unifi-cloud-gateway-ultra-and-switch-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG / ASA / ABS"
+    },
+    {
+      "num": 133,
+      "code": "MW133",
+      "slug": "mw133-gridfinity-2x2-watchmaker-springbar-and-precision-tweezer-tray",
+      "title": "Gridfinity 2x2 Watchmaker Spring Bar And Precision Tweezer Tray",
+      "category": "Horology & Precision Bench -> Gridfinity Watchmaking Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_micro_springbar_and_crown_parts_deck.scad",
+        "gridfinity_2x2_watchmaker_dustproof_stacking_cover.scad",
+        "gridfinity_2x2_watchmaker_springbar_and_tweezer_base.scad"
+      ],
+      "path": "models/mw133-gridfinity-2x2-watchmaker-springbar-and-precision-tweezer-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Navy Blue PLA+ / PETG"
+    },
+    {
+      "num": 134,
+      "code": "MW134",
+      "slug": "mw134-gridfinity-3x2-keychron-mechanical-keycap-and-switch-lube-station",
+      "title": "Gridfinity 3x2 Keychron Mechanical Keycap And Switch Lube Station",
+      "category": "Desk & Keyboard -> Gridfinity Mechanical Keyboard Workstations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_keycap_sorting_and_spring_tray_deck.scad",
+        "gridfinity_3x2_keychron_dustproof_ribbed_stack_lid.scad",
+        "gridfinity_3x2_keychron_switch_lube_and_stem_base.scad"
+      ],
+      "path": "models/mw134-gridfinity-3x2-keychron-mechanical-keycap-and-switch-lube-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / ASA"
+    },
+    {
+      "num": 135,
+      "code": "MW135",
+      "slug": "mw135-parametric-underdesk-focusrite-scarlett-4i4-audio-interface-mount",
+      "title": "Parametric Under Desk Focusrite Scarlett 4i4 Audio Interface Mount",
+      "category": "Audio & Studio Gear -> Parametric Under-Desk Interface Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "scarlett_4i4_rear_xlr_trs_cable_comb_and_lock_bar.scad",
+        "scarlett_4i4_underdesk_vented_left_cradle_bracket.scad",
+        "scarlett_4i4_underdesk_vented_right_cradle_bracket.scad"
+      ],
+      "path": "models/mw135-parametric-underdesk-focusrite-scarlett-4i4-audio-interface-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / ASA"
+    },
+    {
+      "num": 136,
+      "code": "MW136",
+      "slug": "mw136-gridfinity-2x2-fpv-drone-lipo-connector-and-prop-nut-vault",
+      "title": "Gridfinity 2x2 FPV Drone Li Po Connector And Prop Nut Vault",
+      "category": "RC & Drones -> Gridfinity FPV Field Repair Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_fpv_field_ribbed_stacking_cover.scad",
+        "gridfinity_2x2_fpv_prop_driver_and_telemetry_deck.scad",
+        "gridfinity_2x2_fpv_xt60_xt30_and_m5_nut_vault_base.scad"
+      ],
+      "path": "models/mw136-gridfinity-2x2-fpv-drone-lipo-connector-and-prop-nut-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / ASA"
+    },
+    {
+      "num": 137,
+      "code": "MW137",
+      "slug": "mw137-gridfinity-3x2-bambu-lab-hotend-nozzle-and-ptfe-cutter-vault",
+      "title": "Gridfinity 3x2 Bambu Lab Hotend Nozzle & PTFE Cutter Vault",
+      "category": "3D Printing -> Gridfinity Bambu Lab Maintenance Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_bambu_hotend_and_nozzle_vault_base.scad",
+        "gridfinity_3x2_bambu_service_ribbed_lid.scad",
+        "gridfinity_3x2_ptfe_tube_cutter_and_sock_deck.scad"
+      ],
+      "path": "models/mw137-gridfinity-3x2-bambu-lab-hotend-nozzle-and-ptfe-cutter-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu Matte Black PLA / PETG-HF"
+    },
+    {
+      "num": 138,
+      "code": "MW138",
+      "slug": "mw138-parametric-underdesk-synology-ds224-mini-nas-and-ups-shelf",
+      "title": "Parametric Under-Desk Synology DS224+ Mini NAS & UPS Shelf",
+      "category": "Home Lab & Networking -> Under-Desk NAS & UPS Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_dual_gbe_cable_comb_and_lock_bar.scad",
+        "underdesk_nas_dc_ups_and_psu_side_bay.scad",
+        "underdesk_synology_ds224_main_ventilated_cradle.scad"
+      ],
+      "path": "models/mw138-parametric-underdesk-synology-ds224-mini-nas-and-ups-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG-CF / Charcoal PETG / ASA"
+    },
+    {
+      "num": 139,
+      "code": "MW139",
+      "slug": "mw139-gridfinity-2x2-ifixit-mako-driver-and-esd-spudger-tray",
+      "title": "Gridfinity 2x2 iFixit Mako Driver & ESD Spudger Tray",
+      "category": "Electronics Workbench -> Gridfinity Precision Repair Trays",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_electronics_bench_ribbed_cover.scad",
+        "gridfinity_2x2_esd_spudger_tweezer_and_pry_deck.scad",
+        "gridfinity_2x2_ifixit_mako_driver_and_bit_base.scad"
+      ],
+      "path": "models/mw139-gridfinity-2x2-ifixit-mako-driver-and-esd-spudger-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black PLA+ / Charcoal PETG"
+    },
+    {
+      "num": 140,
+      "code": "MW140",
+      "slug": "mw140-140th-edition-gridfinity-4x2-master-soldering-pinecil-and-tip-station",
+      "title": "140th Edition Gridfinity 4x2 Master Soldering Pinecil & Tip Station",
+      "category": "Electronics Workbench -> Gridfinity Master Soldering Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_4x2_140th_edition_vented_bench_lid.scad",
+        "gridfinity_4x2_pinecil_iron_and_tip_vault_base.scad",
+        "gridfinity_4x2_solder_spool_flux_and_wick_deck.scad"
+      ],
+      "path": "models/mw140-140th-edition-gridfinity-4x2-master-soldering-pinecil-and-tip-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black ASA / Charcoal PETG"
+    },
+    {
+      "num": 141,
+      "code": "MW141",
+      "slug": "mw141-parametric-underdesk-apple-mac-studio-m2-ultra-vented-cradle",
+      "title": "Parametric Under-Desk Apple Mac Studio M2 Ultra Vented Cradle",
+      "category": "Desk Setup -> Under-Desk Workstation Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mac_studio_cable_anchor_and_desk_spacer_bar.scad",
+        "mac_studio_rear_airflow_exhaust_shroud.scad",
+        "mac_studio_underdesk_main_vented_cradle.scad"
+      ],
+      "path": "models/mw141-parametric-underdesk-apple-mac-studio-m2-ultra-vented-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG-CF / ASA / Matte Space-Gray PETG"
+    },
+    {
+      "num": 142,
+      "code": "MW142",
+      "slug": "mw142-gridfinity-2x2-leica-m-lens-cap-filter-and-sd-vault",
+      "title": "Gridfinity 2x2 Leica M Lens Cap, Filter & SD Vault",
+      "category": "Photography Gear -> Gridfinity Camera Optics Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_leica_m_lens_cap_and_filter_base.scad",
+        "gridfinity_2x2_leica_vault_knurled_dust_cover.scad",
+        "gridfinity_2x2_uhs2_sd_and_battery_insert_tray.scad"
+      ],
+      "path": "models/mw142-gridfinity-2x2-leica-m-lens-cap-filter-and-sd-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / Carbon-Fiber PLA"
+    },
+    {
+      "num": 143,
+      "code": "MW143",
+      "slug": "mw143-gridfinity-3x2-apple-airpods-max-and-magsafe-charging-dock-tray",
+      "title": "Gridfinity 3x2 Apple AirPods Max & MagSafe Charging Dock Tray",
+      "category": "Desk Organization -> Gridfinity Apple Ecosystem Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_airpods_max_cradle_base.scad",
+        "gridfinity_3x2_magsafe_puck_angled_riser.scad",
+        "gridfinity_3x2_usbc_cable_channel_cover.scad"
+      ],
+      "path": "models/mw143-gridfinity-3x2-apple-airpods-max-and-magsafe-charging-dock-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / Carbon-Fiber PLA"
+    },
+    {
+      "num": 144,
+      "code": "MW144",
+      "slug": "mw144-parametric-underdesk-dual-sonos-amp-or-hifi-dac-vented-shelf",
+      "title": "Parametric Under-Desk Dual Sonos Amp / HiFi DAC Vented Shelf",
+      "category": "Audio & HiFi -> Under-Desk Amplifier & DAC Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_hifi_dac_center_vented_bridge.scad",
+        "underdesk_sonos_amp_left_vented_bracket.scad",
+        "underdesk_sonos_amp_right_vented_bracket.scad"
+      ],
+      "path": "models/mw144-parametric-underdesk-dual-sonos-amp-or-hifi-dac-vented-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / Carbon-Fiber PLA"
+    },
+    {
+      "num": 145,
+      "code": "MW145",
+      "slug": "mw145-gridfinity-2x2-wera-kraftform-micro-precision-bit-and-handle-vault",
+      "title": "Gridfinity 2x2 Wera Kraftform Micro Precision Bit & Handle Vault",
+      "category": "Workshop & Tools -> Gridfinity Precision Screwdriver Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_wera_halfmoon_bit_insert_tray.scad",
+        "gridfinity_2x2_wera_micro_handle_base.scad",
+        "gridfinity_2x2_wera_vault_knurled_lid.scad"
+      ],
+      "path": "models/mw145-gridfinity-2x2-wera-kraftform-micro-precision-bit-and-handle-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / Carbon-Fiber PLA"
+    }
+  ]
+}
