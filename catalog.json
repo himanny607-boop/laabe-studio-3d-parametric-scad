@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 145,
-  "totalScadFiles": 405,
+  "totalModelSets": 148,
+  "totalScadFiles": 414,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2297,6 +2297,54 @@
       ],
       "path": "models/mw145-gridfinity-2x2-wera-kraftform-micro-precision-bit-and-handle-vault",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Charcoal PETG / Carbon-Fiber PLA"
+    },
+    {
+      "num": 146,
+      "code": "MW146",
+      "slug": "mw146-gridfinity-3x2-meta-quest-3-controllers-and-battery-dock-tray",
+      "title": "Gridfinity 3x2 Meta Quest 3 Controllers & Battery Dock Tray",
+      "category": "VR & Gaming -> Gridfinity Meta Quest 3 Desk Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_aa_battery_and_usbc_dock_insert.scad",
+        "gridfinity_3x2_quest3_controllers_cradle_base.scad",
+        "gridfinity_3x2_quest3_stacking_dust_lid.scad"
+      ],
+      "path": "models/mw146-gridfinity-3x2-meta-quest-3-controllers-and-battery-dock-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PLA+ / Charcoal PETG / Matte Black PLA / ASA"
+    },
+    {
+      "num": 147,
+      "code": "MW147",
+      "slug": "mw147-parametric-underdesk-ubiquiti-dream-router-and-modem-vented-rack",
+      "title": "Parametric Under-Desk Ubiquiti Dream Router & Modem Vented Rack",
+      "category": "Homelab & Networking -> Under-Desk Router & Modem Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_modem_airflow_riser_insert.scad",
+        "underdesk_screw_mount_cable_retention_brace.scad",
+        "underdesk_ubiquiti_udr_vented_cradle_tray.scad"
+      ],
+      "path": "models/mw147-parametric-underdesk-ubiquiti-dream-router-and-modem-vented-rack",
+      "printSummary": "0.20mm | 25% Gyroid | Support-Free | PETG Matte Black / ASA Charcoal / Carbon-Fiber PETG / PLA+"
+    },
+    {
+      "num": 148,
+      "code": "MW148",
+      "slug": "mw148-gridfinity-2x2-fountain-pen-nib-ink-sample-and-converter-vault",
+      "title": "Gridfinity 2x2 Fountain Pen Nib, Ink Sample & Converter Vault",
+      "category": "Stationery & Desk -> Gridfinity Fountain Pen Maintenance Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_converter_and_cartridge_insert.scad",
+        "gridfinity_2x2_fountain_pen_nib_and_vial_base.scad",
+        "gridfinity_2x2_fountain_vault_knurled_lid.scad"
+      ],
+      "path": "models/mw148-gridfinity-2x2-fountain-pen-nib-ink-sample-and-converter-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Navy PLA+ / British Racing Green PLA+ / Charcoal PETG / ASA"
     }
   ]
 }
