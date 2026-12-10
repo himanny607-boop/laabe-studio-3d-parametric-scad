@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 148,
-  "totalScadFiles": 414,
+  "totalModelSets": 151,
+  "totalScadFiles": 423,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2345,6 +2345,54 @@
       ],
       "path": "models/mw148-gridfinity-2x2-fountain-pen-nib-ink-sample-and-converter-vault",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Navy PLA+ / British Racing Green PLA+ / Charcoal PETG / ASA"
+    },
+    {
+      "num": 149,
+      "code": "MW149",
+      "slug": "mw149-gridfinity-3x2-steam-deck-oled-microsd-and-gan-charger-vault",
+      "title": "Gridfinity 3x2 Steam Deck OLED MicroSD & GaN Charger Vault",
+      "category": "Gaming & Tech -> Gridfinity Handheld Console Accessory Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_microsd_12slot_and_thumbstick_tray.scad",
+        "gridfinity_3x2_steam_deck_gan_charger_base.scad",
+        "gridfinity_3x2_steam_deck_vault_vented_lid.scad"
+      ],
+      "path": "models/mw149-gridfinity-3x2-steam-deck-oled-microsd-and-gan-charger-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Obsidian PLA+ / Stealth Charcoal PETG / Signal Orange Accent PLA+ / ASA"
+    },
+    {
+      "num": 150,
+      "code": "MW150",
+      "slug": "mw150-150th-edition-parametric-underdesk-master-modular-studio-dock-system",
+      "title": "150th Edition Parametric Under-Desk Master Modular Studio Dock System",
+      "category": "Studio & Desk -> Under-Desk Modular Thunderbolt & NVMe Dock Systems",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_150th_cable_spine_and_locking_bracket.scad",
+        "underdesk_150th_master_thunderbolt_dock_cradle.scad",
+        "underdesk_150th_modular_nvme_and_sd_bay_sled.scad"
+      ],
+      "path": "models/mw150-150th-edition-parametric-underdesk-master-modular-studio-dock-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Carbon-Fiber PETG / Matte Graphite PLA+ / Titanium Silver ASA / ABS"
+    },
+    {
+      "num": 151,
+      "code": "MW151",
+      "slug": "mw151-gridfinity-2x2-espresso-precision-basket-wdt-needle-and-tamper-tray",
+      "title": "Gridfinity 2x2 Espresso Precision Basket, WDT Needle & Tamper Tray",
+      "category": "Kitchen & Coffee -> Gridfinity Espresso Barista Workstations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_espresso_58mm_tamper_and_basket_base.scad",
+        "gridfinity_2x2_espresso_barista_knurled_lid.scad",
+        "gridfinity_2x2_wdt_needle_and_dosing_ring_insert.scad"
+      ],
+      "path": "models/mw151-gridfinity-2x2-espresso-precision-basket-wdt-needle-and-tamper-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Espresso Brown PLA+ / Warm Walnut PLA / Food-Safe PETG / Matte Black ASA"
     }
   ]
 }
