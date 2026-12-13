@@ -8,10 +8,24 @@ An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-sou
 
 No bloated binary STL/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD and export watertight, manifold-ready STL/3MF meshes on demand.
 
+## Instant Pro Upgrade & Direct Checkout
+
+Building a homelab or engineering workstation? Explore **Laabe Studio's** flagship zero-dependency DevSecOps & infrastructure Pro Editions — instant download via **Stripe Direct Checkout** or **Whop**:
+
+| Edition | Scope & Commercial License | Direct Checkout |
+|---|---|---|
+| **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
+| **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
+| **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
+| **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
+| **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+
 ## Official Laabe Studio Ecosystem
 
-- **Official Brand Portal (284+ Free Tools & 129+ Pro CLI Suites):** https://laabe-studio.pages.dev/
-- **GitHub Pages Site Mirror:** https://himanny607-boop.github.io/laabe-studio-site/
+- **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
+- **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
+- **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
 - **Cyber-Noir Detective Arcade (58 Offline HTML5 Games):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
