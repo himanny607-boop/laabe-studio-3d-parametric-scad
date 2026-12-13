@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 154,
-  "totalScadFiles": 432,
+  "totalModelSets": 157,
+  "totalScadFiles": 441,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2441,6 +2441,54 @@
       ],
       "path": "models/mw154-gridfinity-2x2-mechanical-keyboard-switch-opener-lube-station-and-keycap-puller-caddy",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Terracotta PLA+ / Charcoal Matte PLA / Smoky Translucent PETG / Cream White PLA+"
+    },
+    {
+      "num": 155,
+      "code": "MW155",
+      "slug": "mw155-gridfinity-3x2-bambu-lab-a1-p1s-nozzle-silicone-sock-and-ptfe-cutter-maintenance-vault",
+      "title": "Gridfinity 3x2 Bambu Lab A1 / P1S Nozzle, Silicone Sock & PTFE Cutter Maintenance Vault",
+      "category": "3D Printer Accessories -> Gridfinity Bambu Lab Nozzle & Hotend Maintenance",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_3x2_bambu_maintenance_knurled_lid.scad",
+        "gridfinity_3x2_bambu_nozzle_and_silicone_sock_base.scad",
+        "gridfinity_3x2_ptfe_cutter_and_hex_key_insert.scad"
+      ],
+      "path": "models/mw155-gridfinity-3x2-bambu-lab-a1-p1s-nozzle-silicone-sock-and-ptfe-cutter-maintenance-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Bambu Matte Charcoal PLA / Emerald Matte PLA+ / Dark Gray PETG / Carbon Fiber PETG"
+    },
+    {
+      "num": 156,
+      "code": "MW156",
+      "slug": "mw156-parametric-underdesk-caldigit-ts4-thunderbolt-5-dock-and-dual-nvme-enclosure-rack",
+      "title": "Parametric Under-Desk CalDigit TS4 / Thunderbolt 5 Dock & Dual NVMe Enclosure Rack",
+      "category": "Computer & Office -> Under-Desk Thunderbolt Dock & NVMe Storage Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "underdesk_caldigit_ts4_tb5_dual_rail_cradle.scad",
+        "underdesk_dual_nvme_heatsink_bay_insert.scad",
+        "underdesk_tb5_power_brick_cable_comb_retainer.scad"
+      ],
+      "path": "models/mw156-parametric-underdesk-caldigit-ts4-thunderbolt-5-dock-and-dual-nvme-enclosure-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PETG-CF / Space Gray ASA / Titanium Silver PETG / Matte Slate PLA+"
+    },
+    {
+      "num": 157,
+      "code": "MW157",
+      "slug": "mw157-gridfinity-2x2-audio-engineer-xlr-adapter-35mm-635mm-jack-and-iem-case-organizer",
+      "title": "Gridfinity 2x2 Audio Engineer XLR Adapter, 3.5mm/6.35mm Jack & IEM Case Organizer",
+      "category": "Audio & Studio -> Gridfinity Pro Audio Adapters & IEM Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_audio_field_knurled_dust_lid.scad",
+        "gridfinity_2x2_iem_earpiece_and_eartip_tray.scad",
+        "gridfinity_2x2_xlr_adapter_and_trs_jack_base.scad"
+      ],
+      "path": "models/mw157-gridfinity-2x2-audio-engineer-xlr-adapter-35mm-635mm-jack-and-iem-case-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Studio Obsidian Matte PLA / Warm Brass Silk PLA+ / Smoky Translucent PETG / Deep Burgundy PLA+"
     }
   ]
 }
