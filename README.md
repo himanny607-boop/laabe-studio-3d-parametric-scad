@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-187%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-187-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-531%20.scad%20Files-10e898?style=for-the-badge)](#complete-187-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-190%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-190-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-540%20.scad%20Files-10e898?style=for-the-badge)](#complete-190-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **187 Non-Exclusive model sets** (**531 individual `.scad` source files** — expanding beyond the **500+ `.scad` milestone**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **190 Non-Exclusive model sets** (**540 individual `.scad` source files** — crossing the **190 sets / 540 `.scad` milestone**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — 187 Sets / 531 `.scad`: Under-Desk Hidden Cable Spine & USB-C Clamp, Coffee Bar 58mm Espresso Tamper & Knock-Box Station & Modular SMD Electronics Lab Tray (`MW185`–`MW187`)
+## Featured 2027 Pro Maker Drops — 190 Sets / 540 `.scad` Milestone: IKEA Skadis Creator Suite, 10-Inch HomeLab Mini-Rack Kit & Bambu Lab Magnetic Poop Chute + PEI Plate Dock (`MW188`–`MW190`)
 
-Cleaning up your workstation with an **under-desk hidden cable spine, vented power-brick sling & desk-edge USB-C hub clamp**, dialing in a **58mm espresso tamper/distributor station, compact knock-box & portafilter dock**, or organizing an **ESD-safe 12-cell SMD component bin, 830-pt ESP32 breadboard lab tray & soldering caddy**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Organizing your studio wall with an **IKEA Skadis SD/CFexpress card rack, headphone cradle & driver/caliper caddy**, scaling a **10-inch HomeLab mini-rack with a 1U 8-port keystone patch panel, 2.5GbE switch shelf & quad SSD bay**, or upgrading a **Bambu Lab A1/P1S/X1C with a magnetic poop chute deflector, slide-out purge catch bin & 3-slot PEI build-plate dock**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW188`** | [IKEA Skadis Pegboard Modular Creator Suite — SD/CFexpress Rack, Studio Headphone Cradle & Tool Caddy](models/mw188-ikea-skadis-pegboard-modular-creator-tool-sd-and-headphone-suite/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW189`** | [10-Inch HomeLab Mini-Rack Kit — 1U 8-Port Keystone Patch Panel, 2.5GbE Switch Tray & Quad SSD Bay](models/mw189-10inch-homelab-minirack-switch-keystone-patch-and-ssd-tray-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW190`** | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector, Slide-Out Purge Bin & 3-Slot PEI Plate Dock](models/mw190-bambulab-a1-p1s-x1c-magnetic-poop-chute-deflector-and-plate-bin/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW185`** | [Under-Desk Hidden Cable Spine, Vented Power-Brick Sling & USB-C Hub Clamp](models/mw185-underdesk-hidden-cable-spine-powerbrick-sling-and-usbc-hub-clamp/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW186`** | [Coffee Bar 58mm Espresso Tamper Station, Compact Knock-Box & Portafilter Dock](models/mw186-coffee-bar-espresso-tamper-station-knockbox-and-portafilter-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW187`** | [Modular Electronics 12-Cell SMD Component Bins, 830-Pt Breadboard Lab Tray & Soldering Caddy](models/mw187-modular-electronics-smd-component-bins-and-breadboard-lab-tray/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -96,9 +99,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **187** model sets (`MW01`–`MW187`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **190** model sets (`MW01`–`MW190`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 187-Set Parametric `.scad` Index
+## Complete 190-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -289,6 +292,9 @@ All **187** model sets (`MW01`–`MW187`) in this repository are published by **
 | `MW185` | [Under-Desk Hidden Cable Spine, Vented Power-Brick Sling & USB-C Hub Clamp](models/mw185-underdesk-hidden-cable-spine-powerbrick-sling-and-usbc-hub-clamp/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG Matte Black / PLA+ / ABS+ / PETG-CF |
 | `MW186` | [Coffee Bar 58mm Espresso Tamper Station, Compact Knock-Box & Portafilter Dock](models/mw186-coffee-bar-espresso-tamper-station-knockbox-and-portafilter-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Food-Safe/Washable) / Matte Espresso Brown PLA+ / ASA / Wood-Fill PLA |
 | `MW187` | [Modular Electronics 12-Cell SMD Component Bins, 830-Pt Breadboard Lab Tray & Soldering Caddy](models/mw187-modular-electronics-smd-component-bins-and-breadboard-lab-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / ESD-Safe PETG / Matte Black PLA+ / PETG-CF / ASA |
+| `MW188` | [IKEA Skadis Pegboard Modular Creator Suite — SD/CFexpress Rack, Studio Headphone Cradle & Tool Caddy](models/mw188-ikea-skadis-pegboard-modular-creator-tool-sd-and-headphone-suite/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PLA+ / Matte Black PETG / PETG-CF / ASA |
+| `MW189` | [10-Inch HomeLab Mini-Rack Kit — 1U 8-Port Keystone Patch Panel, 2.5GbE Switch Tray & Quad SSD Bay](models/mw189-10inch-homelab-minirack-switch-keystone-patch-and-ssd-tray-kit/) | 3 | 0.20mm / 25% Gyroid / Support-Free / PETG-CF / Matte Black PETG / ASA / ABS+ |
+| `MW190` | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector, Slide-Out Purge Bin & 3-Slot PEI Plate Dock](models/mw190-bambulab-a1-p1s-x1c-magnetic-poop-chute-deflector-and-plate-bin/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
 
 ## License
 

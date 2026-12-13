@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 187,
-  "totalScadFiles": 531,
+  "totalModelSets": 190,
+  "totalScadFiles": 540,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2969,6 +2969,54 @@
       ],
       "path": "models/mw187-modular-electronics-smd-component-bins-and-breadboard-lab-tray",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black PLA+ / PETG-CF / ASA"
+    },
+    {
+      "num": 188,
+      "code": "MW188",
+      "slug": "mw188-ikea-skadis-pegboard-modular-creator-tool-sd-and-headphone-suite",
+      "title": "IKEA Skadis Pegboard Modular Creator Suite — SD/CFexpress Rack, Studio Headphone Cradle & Tool Caddy",
+      "category": "Pegboard & Studio Organization -> IKEA Skadis SD/CFexpress Racks, Headphone Cradles & Tool Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw188_skadis_modular_driver_caliper_and_hex_tool_caddy.scad",
+        "mw188_skadis_sd_microsd_cfexpress_creator_card_rack.scad",
+        "mw188_skadis_studio_headphone_and_cable_cradle_bracket.scad"
+      ],
+      "path": "models/mw188-ikea-skadis-pegboard-modular-creator-tool-sd-and-headphone-suite",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PLA+ / Matte Black PETG / PETG-CF / ASA"
+    },
+    {
+      "num": 189,
+      "code": "MW189",
+      "slug": "mw189-10inch-homelab-minirack-switch-keystone-patch-and-ssd-tray-kit",
+      "title": "10-Inch HomeLab Mini-Rack Kit — 1U 8-Port Keystone Patch Panel, 2.5GbE Switch Tray & Quad SSD Bay",
+      "category": "HomeLab & Networking -> 10-Inch Mini-Rack Keystone Patch Panels, 2.5GbE Switch Trays & SSD Bays",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw189_10inch_1u_8port_keystone_patch_faceplate_panel.scad",
+        "mw189_10inch_rack_8port_2p5g_switch_vented_shelf_tray.scad",
+        "mw189_10inch_rack_quad_2p5_ssd_and_nvme_enclosure_bay.scad"
+      ],
+      "path": "models/mw189-10inch-homelab-minirack-switch-keystone-patch-and-ssd-tray-kit",
+      "printSummary": "0.20mm | 25% Gyroid | Support-Free | PETG-CF / Matte Black PETG / ASA / ABS+"
+    },
+    {
+      "num": 190,
+      "code": "MW190",
+      "slug": "mw190-bambulab-a1-p1s-x1c-magnetic-poop-chute-deflector-and-plate-bin",
+      "title": "Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector, Slide-Out Purge Bin & 3-Slot PEI Plate Dock",
+      "category": "3D Printer Upgrades -> Bambu Lab Magnetic Poop Chutes, Slide-Out Purge Bins & PEI Plate Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw190_bambu_magnetic_rear_poop_chute_deflector_funnel.scad",
+        "mw190_bambu_pei_build_plate_and_nozzle_wiper_desk_dock.scad",
+        "mw190_bambu_side_slide_purge_collection_catch_bin.scad"
+      ],
+      "path": "models/mw190-bambulab-a1-p1s-x1c-magnetic-poop-chute-deflector-and-plate-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
     }
   ]
 }
