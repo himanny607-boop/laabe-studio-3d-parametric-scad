@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-163%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-163-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-459%20.scad%20Files-10e898?style=for-the-badge)](#complete-163-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-166%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-166-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-468%20.scad%20Files-10e898?style=for-the-badge)](#complete-166-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **163 Non-Exclusive model sets** (**459 individual `.scad` source files**) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **166 Non-Exclusive model sets** (**468 individual `.scad` source files**) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — Bambu P1S/X1C AMS Riser, Gridfinity 4×3 Desk Kit & Commercial Print-Farm License (`MW161`–`MW163`)
+## Featured 2027 Pro Maker Drops — Mac Studio/Mini M4 Dual-Stack Cooling Tower, Bambu Magnetic Poop Chute & MagSafe EDC Wallet (`MW164`–`MW166`)
 
-Upgrading a **Bambu Lab P1S / X1C** with an **AMS Glass Riser**, building a **Gridfinity 4×3 Apple/Creator Desk**, or launching an **Etsy / Shopify 3D Print Farm**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Stacking a **Mac Studio + Mac Mini M4** with dual NVMe bays, taming **Bambu Lab A1 / P1S / X1C** purge waste magnetically, or printing a **Mechanical MagSafe Wallet & 12-Bit EDC Driver Case**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW164`** | [Mac Studio & Mac Mini M4 Dual-Stack Vertical Cooling Tower + Dual NVMe Side Dock](models/mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW165`** | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector & Slide-Out Filament Waste Bin](models/mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW166`** | [Minimalist Mechanical MagSafe Card Wallet & 12-Bit EDC Precision Driver Case](models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW161`** | [Bambu Lab P1S/X1C Vented AMS Glass Riser with 45-Deg LED Channel & Dual Build Plate Slots](models/mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW162`** | [Gridfinity 4×3 Creator Desk Kit: Apple Watch & MagSafe Dock, SD/CFexpress Vault & Hex Bit Driver Caddy](models/mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW163`** | [Laabe 2027 Desk & Maker Commercial Print Farm Starter License Pack (3 High-Margin Bestsellers)](models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack/) | [**Get Commercial Print-Farm License PDF + `.3MF` Pack on Cults3D (`$29.00`) →**](https://cults3d.com/@laabestudio) |
@@ -75,9 +78,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **163** model sets (`MW01`–`MW163`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **166** model sets (`MW01`–`MW166`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 163-Set Parametric `.scad` Index
+## Complete 166-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -244,6 +247,9 @@ All **163** model sets (`MW01`–`MW163`) in this repository are published by **
 | `MW161` | [Bambu Lab P1S/X1C Vented AMS Glass Riser with 45-Deg LED Channel & Dual Build Plate Slots](models/mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Bambu Matte Charcoal PLA / PETG-HF Black / ASA Dark Grey / PLA+ Titanium |
 | `MW162` | [Gridfinity 4x3 Creator Desk Kit: Apple Watch & MagSafe Dock, SD/CFexpress Vault & Hex Bit Driver Caddy](models/mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PLA+ / Space Grey PLA+ / Sage Green Matte PLA / PETG Slate |
 | `MW163` | [Laabe 2027 Desk & Maker Commercial Print Farm Starter License Pack (3 High-Margin Bestsellers)](models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Silk Titanium PLA+ / Carbon-Look PETG-CF / Warm Walnut Matte PLA |
+| `MW164` | [Mac Studio & Mac Mini M4 Dual-Stack Vertical Cooling Tower + Dual NVMe Side Dock](models/mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
+| `MW165` | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector & Slide-Out Filament Waste Bin](models/mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
+| `MW166` | [Minimalist Mechanical MagSafe Card Wallet & 12-Bit EDC Precision Driver Case](models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
 
 ## License
 

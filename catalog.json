@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 163,
-  "totalScadFiles": 459,
+  "totalModelSets": 166,
+  "totalScadFiles": 468,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2585,6 +2585,54 @@
       ],
       "path": "models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Silk Titanium PLA+ / Carbon-Look PETG-CF / Warm Walnut Matte PLA"
+    },
+    {
+      "num": 164,
+      "code": "MW164",
+      "slug": "mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme",
+      "title": "Mac Studio & Mac Mini M4 Dual-Stack Vertical Cooling Tower + Dual NVMe Side Dock",
+      "category": "Apple Mac Desk Hardware -> Dual-Stack Thermal Cooling Towers & NVMe Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw164_mac_mini_m4_upper_dualstack_bridge_deck.scad",
+        "mw164_mac_studio_m4_vertical_airflow_base_cradle.scad",
+        "mw164_nvme_enclosure_side_dock_and_cable_comb.scad"
+      ],
+      "path": "models/mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA"
+    },
+    {
+      "num": 165,
+      "code": "MW165",
+      "slug": "mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin",
+      "title": "Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector & Slide-Out Filament Waste Bin",
+      "category": "3D Printer Upgrades -> Bambu Lab A1 / P1S / X1C Purge Chutes & Waste Bins",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw165_bambu_a1_side_purge_deflector_hood.scad",
+        "mw165_bambu_p1s_x1c_magnetic_chute_deflector_funnel.scad",
+        "mw165_slideout_magnetic_filament_waste_bin_tray.scad"
+      ],
+      "path": "models/mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA"
+    },
+    {
+      "num": 166,
+      "code": "MW166",
+      "slug": "mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case",
+      "title": "Minimalist Mechanical MagSafe Card Wallet & 12-Bit EDC Precision Driver Case",
+      "category": "EDC & Desk Hardware -> Mechanical MagSafe Wallets & Precision Bit Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw166_edc_4mm_hex_bit_driver_organizer_case.scad",
+        "mw166_magsafe_mechanical_slide_card_wallet_body.scad",
+        "mw166_sliding_lid_and_5min_tolerance_gauge.scad"
+      ],
+      "path": "models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA"
     }
   ]
 }
