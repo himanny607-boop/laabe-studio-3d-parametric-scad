@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 157,
-  "totalScadFiles": 441,
+  "totalModelSets": 160,
+  "totalScadFiles": 450,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2489,6 +2489,54 @@
       ],
       "path": "models/mw157-gridfinity-2x2-audio-engineer-xlr-adapter-35mm-635mm-jack-and-iem-case-organizer",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Studio Obsidian Matte PLA / Warm Brass Silk PLA+ / Smoky Translucent PETG / Deep Burgundy PLA+"
+    },
+    {
+      "num": 158,
+      "code": "MW158",
+      "slug": "mw158-mac-mini-m4-under-desk-cooling-mount-with-power-button-lever",
+      "title": "Mac Mini M4 / M4 Pro Under-Desk Cooling Mount with Easy-Reach Power Button Lever",
+      "category": "Tech & Desk Setup -> Apple Mac Mini M4 Accessories & Under-Desk Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mac_mini_m4_front_reach_power_button_lever.scad",
+        "mac_mini_m4_rear_cable_comb_and_ssd_clip.scad",
+        "mac_mini_m4_under_desk_vented_chassis_cradle.scad"
+      ],
+      "path": "models/mw158-mac-mini-m4-under-desk-cooling-mount-with-power-button-lever",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Space Black Matte PLA+ / Silver Metallic PLA / Carbon Fiber PETG (CF-PETG) / Dark Grey ASA"
+    },
+    {
+      "num": 159,
+      "code": "MW159",
+      "slug": "mw159-bambu-lab-a1-mini-quick-swap-hotend-nozzle-and-ptfe-tool-case",
+      "title": "Bambu Lab A1 / A1 Mini Quick-Swap Hotend, Nozzle & PTFE Tool Case",
+      "category": "3D Printing -> Bambu Lab A1 / A1 Mini Tool Storage & Nozzle Cases",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "bambu_a1_ptfe_tube_and_hex_key_insert_tray.scad",
+        "bambu_a1_quick_swap_hotend_and_nozzle_base.scad",
+        "bambu_a1_snap_fit_ribbed_protective_lid.scad"
+      ],
+      "path": "models/mw159-bambu-lab-a1-mini-quick-swap-hotend-nozzle-and-ptfe-tool-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Bambu Green Matte PLA / Charcoal Matte PLA / Cool White PETG / Signal Orange PLA+"
+    },
+    {
+      "num": 160,
+      "code": "MW160",
+      "slug": "mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet",
+      "title": "All-in-One Gaming Desk Tower: Headphone Hook, Dual PS5/Xbox Cradle, MagSafe Dock & EDC Valet Tray",
+      "category": "Gaming & Desk Organization -> Controller Stands, Headphone Hooks & MagSafe Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gaming_desk_tower_curved_headphone_hook_crown.scad",
+        "gaming_desk_tower_dual_ps5_xbox_cradle_column.scad",
+        "gaming_desk_tower_magsafe_and_edc_valet_base.scad"
+      ],
+      "path": "models/mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Obsidian Matte PLA / Titanium Grey Silk PLA+ / Cyber Purple PETG / Matte White PLA+"
     }
   ]
 }
