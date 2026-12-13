@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-172%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-172-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-486%20.scad%20Files-10e898?style=for-the-badge)](#complete-172-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-175%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-175-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-495%20.scad%20Files-10e898?style=for-the-badge)](#complete-175-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **172 Non-Exclusive model sets** (**486 individual `.scad` source files**) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **175 Non-Exclusive model sets** (**495 individual `.scad` source files**) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — Under-Desk 140W GaN Cable Kit, Mechanical Keyboard Display Stand & IKEA Skadis Creator Studio Bundle (`MW170`–`MW172`)
+## Featured 2027 Pro Maker Drops — Modular Espresso Tamping Station, GoPro/DJI Osmo Magnetic Tripod & Gridfinity 4x4 Home Office Hub (`MW173`–`MW175`)
 
-Taming an **under-desk power strip & MacBook 140W GaN charger**, showcasing **mechanical keyboards, 3x3 artisan keycaps & 4x4 MX switches**, or organizing an **IKEA Skadis pegboard creator studio** with mic, SD/CFexpress & mirrorless camera racks? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Dialing in a **58mm espresso portafilter, tamper & WDT coffee bar**, mounting a **GoPro / DJI Osmo Action** with a magnetic desk tripod & 4-slot ND filter vault, or organizing a **Gridfinity 4x4 home office stationery, USB cable & battery hub**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW173`** | [Modular Coffee Espresso Portafilter, Tamper & WDT Tamping Station](models/mw173-modular-coffee-espresso-portafilter-tamper-wdt-tamping-station/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW174`** | [GoPro & DJI Osmo Action Magnetic Desk Tripod & ND Filter Vault](models/mw174-gopro-dji-osmo-action-magnetic-desk-tripod-and-filter-vault/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW175`** | [Gridfinity 4x4 Home Office Stationery, USB Cable & Battery Hub](models/mw175-gridfinity-4x4-home-office-stationery-usb-cable-and-battery-hub/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW170`** | [Under-Desk Power Strip, MacBook 140W GaN Charger & Cable Spine Kit](models/mw170-underdesk-powerstrip-macbook-140w-gan-charger-cable-spine-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW171`** | [Modular Mechanical Keyboard, Artisan Keycap & 4x4 Switch Display Stand](models/mw171-modular-mechanical-keyboard-artisan-keycap-4x4-switch-display-stand/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW172`** | [IKEA Skadis Pegboard Creator Studio Mic, SD Card & Camera Hook Bundle](models/mw172-ikea-skadis-pegboard-creator-studio-mic-sd-camera-hook-bundle/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -52,7 +55,7 @@ Building a homelab or engineering workstation? Explore **Laabe Studio's** flagsh
 - **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
 - **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
-- **Cyber-Noir Detective Arcade (63 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (65 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -84,9 +87,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **172** model sets (`MW01`–`MW172`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **175** model sets (`MW01`–`MW175`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 172-Set Parametric `.scad` Index
+## Complete 175-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -262,6 +265,9 @@ All **172** model sets (`MW01`–`MW172`) in this repository are published by **
 | `MW170` | [Under-Desk Power Strip, MacBook 140W GaN Charger & Cable Spine Kit](models/mw170-underdesk-powerstrip-macbook-140w-gan-charger-cable-spine-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
 | `MW171` | [Modular Mechanical Keyboard, Artisan Keycap & 4x4 Switch Display Stand](models/mw171-modular-mechanical-keyboard-artisan-keycap-4x4-switch-display-stand/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
 | `MW172` | [IKEA Skadis Pegboard Creator Studio Mic, SD Card & Camera Hook Bundle](models/mw172-ikea-skadis-pegboard-creator-studio-mic-sd-camera-hook-bundle/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
+| `MW173` | [Modular Coffee Espresso Portafilter, Tamper & WDT Tamping Station](models/mw173-modular-coffee-espresso-portafilter-tamper-wdt-tamping-station/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
+| `MW174` | [GoPro & DJI Osmo Action Magnetic Desk Tripod & ND Filter Vault](models/mw174-gopro-dji-osmo-action-magnetic-desk-tripod-and-filter-vault/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
+| `MW175` | [Gridfinity 4x4 Home Office Stationery, USB Cable & Battery Hub](models/mw175-gridfinity-4x4-home-office-stationery-usb-cable-and-battery-hub/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
 
 ## License
 

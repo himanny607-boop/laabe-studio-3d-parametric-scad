@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 172,
-  "totalScadFiles": 486,
+  "totalModelSets": 175,
+  "totalScadFiles": 495,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2728,6 +2728,54 @@
         "mw172_skadis_studio_mic_arm_and_xlr_cradle.scad"
       ],
       "path": "models/mw172-ikea-skadis-pegboard-creator-studio-mic-sd-camera-hook-bundle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 173,
+      "code": "MW173",
+      "slug": "mw173-modular-coffee-espresso-portafilter-tamper-wdt-tamping-station",
+      "title": "Modular Coffee Espresso Portafilter, Tamper & WDT Tamping Station",
+      "category": "Kitchen & Coffee Bar -> 58mm Espresso Portafilter, Tamper & WDT Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw173_espresso_58mm_portafilter_tamping_cradle_base.scad",
+        "mw173_tamper_distributor_and_puck_screen_deck.scad",
+        "mw173_wdt_needle_stand_and_dosing_funnel_dock.scad"
+      ],
+      "path": "models/mw173-modular-coffee-espresso-portafilter-tamper-wdt-tamping-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 174,
+      "code": "MW174",
+      "slug": "mw174-gopro-dji-osmo-action-magnetic-desk-tripod-and-filter-vault",
+      "title": "GoPro & DJI Osmo Action Magnetic Desk Tripod & ND Filter Vault",
+      "category": "Creator Gear & Action Cameras -> GoPro / DJI Osmo Action Tripods & ND Filter Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw174_action_cam_magnetic_desk_tripod_base.scad",
+        "mw174_nd_cpl_filter_4slot_slide_vault.scad",
+        "mw174_osmo_gopro_battery_microsd_travel_caddy.scad"
+      ],
+      "path": "models/mw174-gopro-dji-osmo-action-magnetic-desk-tripod-and-filter-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 175,
+      "code": "MW175",
+      "slug": "mw175-gridfinity-4x4-home-office-stationery-usb-cable-and-battery-hub",
+      "title": "Gridfinity 4x4 Home Office Stationery, USB Cable & Battery Hub",
+      "category": "Gridfinity Desk Organization -> 4x4 Home Office Stationery, USB & Battery Vaults",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw175_gridfinity_2x2_aa_aaa_coin_battery_vault.scad",
+        "mw175_gridfinity_2x2_usb_cable_dongle_sorter_bin.scad",
+        "mw175_gridfinity_4x2_stationery_pen_and_ruler_deck.scad"
+      ],
+      "path": "models/mw175-gridfinity-4x4-home-office-stationery-usb-cable-and-battery-hub",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
     }
   ]
