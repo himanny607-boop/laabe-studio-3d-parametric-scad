@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-193%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-193-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-549%20.scad%20Files-10e898?style=for-the-badge)](#complete-193-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-196%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-196-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-558%20.scad%20Files-10e898?style=for-the-badge)](#complete-196-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **193 Non-Exclusive model sets** (**549 individual `.scad` source files** — crossing **193 sets / 549 `.scad` sources**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **196 Non-Exclusive model sets** (**558 individual `.scad` source files** — crossing **196 sets / 558 `.scad` sources**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — 193 Sets / 549 `.scad` Sources: Under-Desk Sliding Keyboard/Gamepad Drawer, Camera Creator Lens/CFexpress Dock & Kitchen Coffee Pod/Tea Wall Dispenser (`MW191`–`MW193`)
+## Featured 2027 Pro Maker Drops — 196 Sets / 558 `.scad` Sources: Workbench Hex Bit/Caliper/Glue Suite, Bathroom Vanity Toothbrush/Razor Caddy & Mac Mini M4 / NVMe Vertical Tower (`MW194`–`MW196`)
 
-Upgrading your desk with an **under-desk sliding mechanical keyboard tray, mouse deck & dual-rail gamepad cradle**, organizing your camera rig with a **lens cap/ND filter dock, CFexpress/SD vault & GoPro/Osmo battery caddy**, or clearing kitchen counters with a **gravity coffee-pod wall dispenser, 4-bay tea bag caddy & reusable straw cabinet rack**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Upgrading your workshop with a **magnetic 1/4-inch hex bit rail, 150mm digital caliper dock & CA glue station**, decluttering your bathroom vanity with an **electric toothbrush stand, safety razor tray & charger cable caddy**, or maximizing desk airflow with a **Mac Mini M4 / Mini-PC & dual external NVMe vertical tower**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW194`** | [Workbench Magnetic 1/4-Inch Hex Bit Rail, Digital Caliper Dock & CA Glue Station Suite](models/mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW195`** | [Bathroom Vanity Electric Toothbrush Stand, Safety Razor Tray & Charger Cable Caddy](models/mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW196`** | [Modular Desktop Mac Mini M4 / Mini-PC & Dual External NVMe SSD Vertical Airflow Tower](models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW191`** | [Under-Desk Sliding Mechanical Keyboard, Mouse Deck & Dual-Rail Gamepad Drawer Kit](models/mw191-underdesk-sliding-mechanical-keyboard-mouse-and-gamepad-drawer-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW192`** | [Camera Creator Lens Cap, ND Filter, CFexpress/SD Vault & ActionCam Battery Dock System](models/mw192-camera-creator-lenscap-cfexpress-sd-and-actioncam-dock-system/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW193`** | [Kitchen Coffee Pod Gravity Dispenser, 4-Bay Tea Bag Caddy & Reusable Straw Wall-Mount Kit](models/mw193-kitchen-coffeepod-teabag-and-reusable-straw-wallmount-dispenser/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
@@ -104,7 +107,7 @@ done
 
 All **193** model sets (`MW01`–`MW193`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 193-Set Parametric `.scad` Index
+## Complete 196-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -301,6 +304,9 @@ All **193** model sets (`MW01`–`MW193`) in this repository are published by **
 | `MW191` | [Under-Desk Sliding Mechanical Keyboard, Mouse Deck & Dual-Rail Gamepad Drawer Kit](models/mw191-underdesk-sliding-mechanical-keyboard-mouse-and-gamepad-drawer-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
 | `MW192` | [Camera Creator Lens Cap, ND Filter, CFexpress/SD Vault & ActionCam Battery Dock System](models/mw192-camera-creator-lenscap-cfexpress-sd-and-actioncam-dock-system/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
 | `MW193` | [Kitchen Coffee Pod Gravity Dispenser, 4-Bay Tea Bag Caddy & Reusable Straw Wall-Mount Kit](models/mw193-kitchen-coffeepod-teabag-and-reusable-straw-wallmount-dispenser/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
+| `MW194` | [Workbench Magnetic 1/4-Inch Hex Bit Rail, Digital Caliper Dock & CA Glue Station Suite](models/mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
+| `MW195` | [Bathroom Vanity Electric Toothbrush Stand, Safety Razor Tray & Charger Cable Caddy](models/mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PETG-HF / Matte Stone PLA+ / Bambu PETG-HF / ASA |
+| `MW196` | [Modular Desktop Mac Mini M4 / Mini-PC & Dual External NVMe SSD Vertical Airflow Tower](models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA |
 
 ## License
 

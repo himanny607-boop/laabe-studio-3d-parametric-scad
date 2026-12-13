@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 193,
-  "totalScadFiles": 549,
+  "totalModelSets": 196,
+  "totalScadFiles": 558,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3065,6 +3065,54 @@
       ],
       "path": "models/mw193-kitchen-coffeepod-teabag-and-reusable-straw-wallmount-dispenser",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
+    },
+    {
+      "num": 194,
+      "code": "MW194",
+      "slug": "mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite",
+      "title": "Workbench Magnetic 1/4-Inch Hex Bit Rail, Digital Caliper Dock & CA Glue Station Suite",
+      "category": "Workshop & Tools -> Workbench Tool Organizers, Hex Bit Rails & Glue Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw194_workbench_ca_glue_and_activator_holder.scad",
+        "mw194_workbench_digital_caliper_dock.scad",
+        "mw194_workbench_magnetic_hexbit_rail.scad"
+      ],
+      "path": "models/mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
+    },
+    {
+      "num": 195,
+      "code": "MW195",
+      "slug": "mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy",
+      "title": "Bathroom Vanity Electric Toothbrush Stand, Safety Razor Tray & Charger Cable Caddy",
+      "category": "Home & Bathroom Organization -> Vanity Countertop Toothbrush, Razor & Cable Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw195_bathroom_vanity_charger_cable_organizer.scad",
+        "mw195_bathroom_vanity_electric_toothbrush_stand.scad",
+        "mw195_bathroom_vanity_safety_razor_tray.scad"
+      ],
+      "path": "models/mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PETG-HF / Matte Stone PLA+ / Bambu PETG-HF / ASA"
+    },
+    {
+      "num": 196,
+      "code": "MW196",
+      "slug": "mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower",
+      "title": "Modular Desktop Mac Mini M4 / Mini-PC & Dual External NVMe SSD Vertical Airflow Tower",
+      "category": "Desk & Computer Accessories -> Mac Mini M4 Vertical Stands & External SSD Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw196_modular_dual_nvme_enclosure_side_dock.scad",
+        "mw196_modular_macmini_m4_vertical_airflow_cradle.scad",
+        "mw196_modular_minipc_rear_cable_comb_riser.scad"
+      ],
+      "path": "models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA"
     }
   ]
 }
