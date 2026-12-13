@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 190,
-  "totalScadFiles": 540,
+  "totalModelSets": 193,
+  "totalScadFiles": 549,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3016,6 +3016,54 @@
         "mw190_bambu_side_slide_purge_collection_catch_bin.scad"
       ],
       "path": "models/mw190-bambulab-a1-p1s-x1c-magnetic-poop-chute-deflector-and-plate-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
+    },
+    {
+      "num": 191,
+      "code": "MW191",
+      "slug": "mw191-underdesk-sliding-mechanical-keyboard-mouse-and-gamepad-drawer-kit",
+      "title": "Under-Desk Sliding Mechanical Keyboard, Mouse Deck & Dual-Rail Gamepad Drawer Kit",
+      "category": "Desk Ergonomics & Peripherals -> Under-Desk Sliding Keyboard Trays, Mouse Decks & Gamepad Cradles",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw191_underdesk_dual_rail_bracket_and_gamepad_cradle.scad",
+        "mw191_underdesk_mechanical_keyboard_modular_tray.scad",
+        "mw191_underdesk_mouse_deck_and_dongle_dock.scad"
+      ],
+      "path": "models/mw191-underdesk-sliding-mechanical-keyboard-mouse-and-gamepad-drawer-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
+    },
+    {
+      "num": 192,
+      "code": "MW192",
+      "slug": "mw192-camera-creator-lenscap-cfexpress-sd-and-actioncam-dock-system",
+      "title": "Camera Creator Lens Cap, ND Filter, CFexpress/SD Vault & ActionCam Battery Dock System",
+      "category": "Photo & Video Studio -> Lens Cap & ND Filter Docks, CFexpress/SD Vaults & ActionCam Battery Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw192_actioncam_gopro_osmo_battery_and_mount_dock.scad",
+        "mw192_camera_lenscap_and_nd_filter_stepped_dock.scad",
+        "mw192_cfexpress_typeb_typea_and_sd_card_vault.scad"
+      ],
+      "path": "models/mw192-camera-creator-lenscap-cfexpress-sd-and-actioncam-dock-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
+    },
+    {
+      "num": 193,
+      "code": "MW193",
+      "slug": "mw193-kitchen-coffeepod-teabag-and-reusable-straw-wallmount-dispenser",
+      "title": "Kitchen Coffee Pod Gravity Dispenser, 4-Bay Tea Bag Caddy & Reusable Straw Wall-Mount Kit",
+      "category": "Kitchen & Pantry Organization -> Coffee Pod Gravity Dispensers, Tea Bag Caddies & Reusable Straw Racks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw193_kitchen_coffeepod_gravity_wallmount_dispenser.scad",
+        "mw193_kitchen_reusable_straw_and_brush_cabinet_rack.scad",
+        "mw193_kitchen_teabag_4bay_wall_caddy.scad"
+      ],
+      "path": "models/mw193-kitchen-coffeepod-teabag-and-reusable-straw-wallmount-dispenser",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA"
     }
   ]
