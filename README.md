@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-166%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-166-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-468%20.scad%20Files-10e898?style=for-the-badge)](#complete-166-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-169%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-169-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-477%20.scad%20Files-10e898?style=for-the-badge)](#complete-169-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **166 Non-Exclusive model sets** (**468 individual `.scad` source files**) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **169 Non-Exclusive model sets** (**477 individual `.scad` source files**) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — Mac Studio/Mini M4 Dual-Stack Cooling Tower, Bambu Magnetic Poop Chute & MagSafe EDC Wallet (`MW164`–`MW166`)
+## Featured 2027 Pro Maker Drops — iPad Under-Cabinet MagSafe Stand, Switch 2/Steam Deck Cooling Dock & Bambu AMS Desiccant DryCore (`MW167`–`MW169`)
 
-Stacking a **Mac Studio + Mac Mini M4** with dual NVMe bays, taming **Bambu Lab A1 / P1S / X1C** purge waste magnetically, or printing a **Mechanical MagSafe Wallet & 12-Bit EDC Driver Case**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Mounting an **iPad/Tablet** under a kitchen cabinet with MagSafe charging, docking a **Switch 2 / Steam Deck / ROG Ally** vertically with 12 game cards, or keeping your **Bambu Lab AMS** bone-dry with a 4-Pack Desiccant DryCore & Hygrometer Caddy? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW167`** | [iPad & Tablet Under-Cabinet Kitchen + Desk MagSafe Dual-Mode Stand](models/mw167-ipad-tablet-undercabinet-kitchen-desk-magsafe-stand/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW168`** | [Switch 2 / Steam Deck / ROG Ally Vertical Cooling Dock & 12-Card Holder](models/mw168-switch2-steamdeck-rog-ally-vertical-cooling-dock-12card-holder/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW169`** | [Bambu Lab AMS Spool Desiccant DryCore & Digital Hygrometer Caddy 4-Pack Kit](models/mw169-bambu-lab-ams-spool-desiccant-drycore-hygrometer-caddy-4pack/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW164`** | [Mac Studio & Mac Mini M4 Dual-Stack Vertical Cooling Tower + Dual NVMe Side Dock](models/mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW165`** | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector & Slide-Out Filament Waste Bin](models/mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW166`** | [Minimalist Mechanical MagSafe Card Wallet & 12-Bit EDC Precision Driver Case](models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
@@ -46,7 +49,7 @@ Building a homelab or engineering workstation? Explore **Laabe Studio's** flagsh
 - **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
 - **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
-- **Cyber-Noir Detective Arcade (61 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (63 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -78,9 +81,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **166** model sets (`MW01`–`MW166`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **169** model sets (`MW01`–`MW169`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 166-Set Parametric `.scad` Index
+## Complete 169-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -250,6 +253,9 @@ All **166** model sets (`MW01`–`MW166`) in this repository are published by **
 | `MW164` | [Mac Studio & Mac Mini M4 Dual-Stack Vertical Cooling Tower + Dual NVMe Side Dock](models/mw164-mac-studio-and-mac-mini-m4-dualstack-vertical-cooling-tower-nvme/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
 | `MW165` | [Bambu Lab A1 / P1S / X1C Magnetic Poop Chute Deflector & Slide-Out Filament Waste Bin](models/mw165-bambu-lab-a1-p1s-magnetic-poop-chute-deflector-and-waste-bin/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
 | `MW166` | [Minimalist Mechanical MagSafe Card Wallet & 12-Bit EDC Precision Driver Case](models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA |
+| `MW167` | [iPad & Tablet Under-Cabinet Kitchen + Desk MagSafe Dual-Mode Stand](models/mw167-ipad-tablet-undercabinet-kitchen-desk-magsafe-stand/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
+| `MW168` | [Switch 2 / Steam Deck / ROG Ally Vertical Cooling Dock & 12-Card Holder](models/mw168-switch2-steamdeck-rog-ally-vertical-cooling-dock-12card-holder/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
+| `MW169` | [Bambu Lab AMS Spool Desiccant DryCore & Digital Hygrometer Caddy 4-Pack Kit](models/mw169-bambu-lab-ams-spool-desiccant-drycore-hygrometer-caddy-4pack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+ |
 
 ## License
 

@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 166,
-  "totalScadFiles": 468,
+  "totalModelSets": 169,
+  "totalScadFiles": 477,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2633,6 +2633,54 @@
       ],
       "path": "models/mw166-minimalist-mechanical-magsafe-card-wallet-and-edc-bit-driver-case",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Titanium Silk PLA+ / PETG-CF / ASA"
+    },
+    {
+      "num": 167,
+      "code": "MW167",
+      "slug": "mw167-ipad-tablet-undercabinet-kitchen-desk-magsafe-stand",
+      "title": "iPad & Tablet Under-Cabinet Kitchen + Desk MagSafe Dual-Mode Stand",
+      "category": "Apple iPad & Desk Hardware -> Under-Cabinet Kitchen & MagSafe Dual-Mode Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw167_ipad_tablet_dual_mode_cradle_base.scad",
+        "mw167_magsafe_puck_dock_and_cable_arm.scad",
+        "mw167_undercabinet_slide_rail_and_gauge.scad"
+      ],
+      "path": "models/mw167-ipad-tablet-undercabinet-kitchen-desk-magsafe-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 168,
+      "code": "MW168",
+      "slug": "mw168-switch2-steamdeck-rog-ally-vertical-cooling-dock-12card-holder",
+      "title": "Switch 2 / Steam Deck / ROG Ally Vertical Cooling Dock & 12-Card Holder",
+      "category": "Handheld Gaming Hardware -> Switch 2 / Steam Deck / ROG Ally Cooling Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw168_12_game_card_modular_cartridge_tray.scad",
+        "mw168_handheld_vertical_cooling_dock_chassis.scad",
+        "mw168_rear_usbc_cable_clip_and_riser_bar.scad"
+      ],
+      "path": "models/mw168-switch2-steamdeck-rog-ally-vertical-cooling-dock-12card-holder",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 169,
+      "code": "MW169",
+      "slug": "mw169-bambu-lab-ams-spool-desiccant-drycore-hygrometer-caddy-4pack",
+      "title": "Bambu Lab AMS Spool Desiccant DryCore & Digital Hygrometer Caddy 4-Pack Kit",
+      "category": "3D Printer Upgrades -> Bambu Lab AMS Desiccant DryCore & Hygrometer Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw169_4pack_bayonet_lid_and_funnel_cap.scad",
+        "mw169_ams_hygrometer_bezel_and_front_caddy.scad",
+        "mw169_ams_spool_desiccant_drycore_pod.scad"
+      ],
+      "path": "models/mw169-bambu-lab-ams-spool-desiccant-drycore-hygrometer-caddy-4pack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
     }
   ]
 }
