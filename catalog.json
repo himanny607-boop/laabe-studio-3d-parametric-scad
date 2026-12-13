@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 178,
-  "totalScadFiles": 504,
+  "totalModelSets": 181,
+  "totalScadFiles": 513,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2825,6 +2825,54 @@
       ],
       "path": "models/mw178-garage-workshop-battery-wall-mount-drill-holster-and-bit-rack",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 179,
+      "code": "MW179",
+      "slug": "mw179-dual-monitor-laptop-vertical-clamshell-dock-thunderbolt-lock",
+      "title": "Dual Monitor Laptop Vertical Clamshell Dock & Thunderbolt 4 Lock Kit",
+      "category": "Desk & Dual-Monitor Ergonomics -> Vertical Clamshell Docks & Thunderbolt Cable Locks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw179_dual_slot_vertical_clamshell_dock_chassis.scad",
+        "mw179_thunderbolt4_usb_c_strain_relief_lock_block.scad",
+        "mw179_under_monitor_sd_hub_and_cable_comb_tray.scad"
+      ],
+      "path": "models/mw179-dual-monitor-laptop-vertical-clamshell-dock-thunderbolt-lock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / PETG-CF / Space Gray PLA+"
+    },
+    {
+      "num": 180,
+      "code": "MW180",
+      "slug": "mw180-kitchen-spice-jar-magnetic-drawer-tiered-organizer-scoop-clip",
+      "title": "Kitchen Spice Jar 3-Tier Drawer Tray, Magnetic Fridge Caddy & Scoop Clip Dock",
+      "category": "Kitchen & Home Organization -> Spice Jar Drawer Trays & Magnetic Fridge Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw180_3tier_angled_drawer_spice_jar_tray.scad",
+        "mw180_magnetic_fridge_side_4jar_spice_caddy.scad",
+        "mw180_measuring_scoop_and_bag_sealer_clip_dock.scad"
+      ],
+      "path": "models/mw180-kitchen-spice-jar-magnetic-drawer-tiered-organizer-scoop-clip",
+      "printSummary": "0.20mm | 15% Gyroid | Support-Free | Food-Safe PETG / Matte Ivory PLA+ / Sage Green PLA+"
+    },
+    {
+      "num": 181,
+      "code": "MW181",
+      "slug": "mw181-gridfinity-4x3-electronics-lab-multimeter-oscilloscope-probe-station",
+      "title": "Gridfinity 4x3 Electronics Lab Multimeter, Oscilloscope Probe & SMD Tweezer Station",
+      "category": "Gridfinity & Electronics Workbench -> Multimeter Cradles & Oscilloscope Probe Racks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw181_gridfinity_2x2_smd_tweezers_solder_wick_bin.scad",
+        "mw181_gridfinity_4x3_multimeter_cradle_base.scad",
+        "mw181_oscilloscope_probe_and_bnc_lead_rack.scad"
+      ],
+      "path": "models/mw181-gridfinity-4x3-electronics-lab-multimeter-oscilloscope-probe-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black PLA+ / Bambu Yellow PLA+"
     }
   ]
 }
