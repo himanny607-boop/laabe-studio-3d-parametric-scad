@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 181,
-  "totalScadFiles": 513,
+  "totalModelSets": 184,
+  "totalScadFiles": 522,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2873,6 +2873,54 @@
       ],
       "path": "models/mw181-gridfinity-4x3-electronics-lab-multimeter-oscilloscope-probe-station",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black PLA+ / Bambu Yellow PLA+"
+    },
+    {
+      "num": 182,
+      "code": "MW182",
+      "slug": "mw182-car-cupholder-expander-magsafe-phone-mount-and-coin-card-tray",
+      "title": "Car Cupholder Expander, MagSafe Angled Phone Mount & Coin/Card Tray",
+      "category": "Automotive & Commuter Organization -> Cupholder Expanders & MagSafe Cabin Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw182_car_coin_card_and_key_organizer_tray.scad",
+        "mw182_cupholder_expander_base_adapter.scad",
+        "mw182_magsafe_angled_phone_cradle_dock.scad"
+      ],
+      "path": "models/mw182-car-cupholder-expander-magsafe-phone-mount-and-coin-card-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Heat-Resistant) / ASA Matte Black / ABS+ / HT-PLA"
+    },
+    {
+      "num": 183,
+      "code": "MW183",
+      "slug": "mw183-board-game-modular-hex-token-trays-dice-tower-and-card-deck-box",
+      "title": "Board Game Modular Hex Token Trays, Support-Free Dice Tower & Sleeved Card Deck Box",
+      "category": "Tabletop & Board Gaming -> Magnetic Hex Token Trays, Dice Towers & Card Boxes",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw183_compact_baffle_dice_tower_tray.scad",
+        "mw183_modular_hex_token_tray_magnetic.scad",
+        "mw183_sleeved_card_deck_box_divider.scad"
+      ],
+      "path": "models/mw183-board-game-modular-hex-token-trays-dice-tower-and-card-deck-box",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA+ / Silk Bronze PLA / Wood-Fill PLA / PETG"
+    },
+    {
+      "num": 184,
+      "code": "MW184",
+      "slug": "mw184-smart-home-raspberrypi5-nvme-minirack-and-poe-wall-bracket",
+      "title": "Smart Home Raspberry Pi 5 NVMe MiniRack 2U Sled, Guide Frame & PoE Wall Bracket",
+      "category": "Homelab & Smart Home -> 10-Inch MiniRack Sleds & PoE Wall Brackets",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw184_mini_10inch_2u_rack_frame_rails.scad",
+        "mw184_poe_splitter_and_wall_mount_bracket.scad",
+        "mw184_rpi5_nvme_hat_vented_rack_sled.scad"
+      ],
+      "path": "models/mw184-smart-home-raspberrypi5-nvme-minirack-and-poe-wall-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG-CF / Matte Black PETG / ASA / PLA+"
     }
   ]
 }

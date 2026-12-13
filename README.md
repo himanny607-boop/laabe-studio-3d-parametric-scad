@@ -1,20 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-181%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-181-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-513%20.scad%20Files-10e898?style=for-the-badge)](#complete-181-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-184%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-184-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-522%20.scad%20Files-10e898?style=for-the-badge)](#complete-184-set-parametric-scad-index)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **181 Non-Exclusive model sets** (**513 individual `.scad` source files** — expanding beyond the **500+ `.scad` milestone**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **184 Non-Exclusive model sets** (**522 individual `.scad` source files** — expanding beyond the **500+ `.scad` milestone**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — 181 Sets / 513 `.scad`: Dual-Monitor Laptop Vertical Clamshell Dock, Kitchen Spice Jar Magnetic Drawer Organizer & Gridfinity 4x3 Electronics Lab Probe Station (`MW179`–`MW181`)
+## Featured 2027 Pro Maker Drops — 184 Sets / 522 `.scad`: Car Cupholder MagSafe Expander, Modular Board Game Hex Dice Tower & Raspberry Pi 5 NVMe MiniRack (`MW182`–`MW184`)
 
-Dialing in a **dual-monitor laptop vertical clamshell dock & Thunderbolt 4 strain-relief lock**, organizing a **3-tier kitchen spice drawer & magnetic fridge caddy**, or upgrading a **Gridfinity 4x3 electronics lab multimeter, oscilloscope probe & SMD tweezer station**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Upgrading your vehicle cabin with a **heat-resistant car cupholder expander, angled MagSafe phone mount & coin/card tray**, elevating game night with **magnetic modular hex token trays, a support-free baffle dice tower & sleeved card deck box**, or deploying a **Raspberry Pi 5 NVMe HAT vented 10-inch 2U MiniRack sled & PoE wall bracket**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW182`** | [Car Cupholder Expander, MagSafe Angled Phone Mount & Coin/Card Tray](models/mw182-car-cupholder-expander-magsafe-phone-mount-and-coin-card-tray/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW183`** | [Board Game Modular Hex Token Trays, Support-Free Dice Tower & Sleeved Card Deck Box](models/mw183-board-game-modular-hex-token-trays-dice-tower-and-card-deck-box/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW184`** | [Smart Home Raspberry Pi 5 NVMe MiniRack 2U Sled, Guide Frame & PoE Wall Bracket](models/mw184-smart-home-raspberrypi5-nvme-minirack-and-poe-wall-bracket/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW179`** | [Dual Monitor Laptop Vertical Clamshell Dock & Thunderbolt 4 Lock Kit](models/mw179-dual-monitor-laptop-vertical-clamshell-dock-thunderbolt-lock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW180`** | [Kitchen Spice Jar 3-Tier Drawer Tray, Magnetic Fridge Caddy & Scoop Clip Dock](models/mw180-kitchen-spice-jar-magnetic-drawer-tiered-organizer-scoop-clip/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW181`** | [Gridfinity 4x3 Electronics Lab Multimeter, Oscilloscope Probe & SMD Tweezer Station](models/mw181-gridfinity-4x3-electronics-lab-multimeter-oscilloscope-probe-station/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -58,7 +61,7 @@ Building a homelab or engineering workstation? Explore **Laabe Studio's** flagsh
 - **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
 - **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
-- **Cyber-Noir Detective Arcade (66 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (68 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -90,9 +93,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **181** model sets (`MW01`–`MW181`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **184** model sets (`MW01`–`MW184`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 181-Set Parametric `.scad` Index
+## Complete 184-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -277,6 +280,9 @@ All **181** model sets (`MW01`–`MW181`) in this repository are published by **
 | `MW179` | [Dual Monitor Laptop Vertical Clamshell Dock & Thunderbolt 4 Lock Kit](models/mw179-dual-monitor-laptop-vertical-clamshell-dock-thunderbolt-lock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / PETG-CF / Space Gray PLA+ |
 | `MW180` | [Kitchen Spice Jar 3-Tier Drawer Tray, Magnetic Fridge Caddy & Scoop Clip Dock](models/mw180-kitchen-spice-jar-magnetic-drawer-tiered-organizer-scoop-clip/) | 3 | 0.20mm / 15% Gyroid / Support-Free / Food-Safe PETG / Matte Ivory PLA+ / Sage Green PLA+ |
 | `MW181` | [Gridfinity 4x3 Electronics Lab Multimeter, Oscilloscope Probe & SMD Tweezer Station](models/mw181-gridfinity-4x3-electronics-lab-multimeter-oscilloscope-probe-station/) | 3 | 0.20mm / 20% Gyroid / Support-Free / ESD-Safe PETG / Matte Black PLA+ / Bambu Yellow PLA+ |
+| `MW182` | [Car Cupholder Expander, MagSafe Angled Phone Mount & Coin/Card Tray](models/mw182-car-cupholder-expander-magsafe-phone-mount-and-coin-card-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Heat-Resistant) / ASA Matte Black / ABS+ / HT-PLA |
+| `MW183` | [Board Game Modular Hex Token Trays, Support-Free Dice Tower & Sleeved Card Deck Box](models/mw183-board-game-modular-hex-token-trays-dice-tower-and-card-deck-box/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte PLA+ / Silk Bronze PLA / Wood-Fill PLA / PETG |
+| `MW184` | [Smart Home Raspberry Pi 5 NVMe MiniRack 2U Sled, Guide Frame & PoE Wall Bracket](models/mw184-smart-home-raspberrypi5-nvme-minirack-and-poe-wall-bracket/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG-CF / Matte Black PETG / ASA / PLA+ |
 
 ## License
 
