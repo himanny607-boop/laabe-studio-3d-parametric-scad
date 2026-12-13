@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 169,
-  "totalScadFiles": 477,
+  "totalModelSets": 172,
+  "totalScadFiles": 486,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2680,6 +2680,54 @@
         "mw169_ams_spool_desiccant_drycore_pod.scad"
       ],
       "path": "models/mw169-bambu-lab-ams-spool-desiccant-drycore-hygrometer-caddy-4pack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 170,
+      "code": "MW170",
+      "slug": "mw170-underdesk-powerstrip-macbook-140w-gan-charger-cable-spine-kit",
+      "title": "Under-Desk Power Strip, MacBook 140W GaN Charger & Cable Spine Kit",
+      "category": "Desk Cable Management -> Under-Desk Power Strip & 140W GaN Charger Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw170_macbook_140w_gan_brick_holster.scad",
+        "mw170_modular_cable_spine_clip_4pack.scad",
+        "mw170_underdesk_powerstrip_rail_cradle.scad"
+      ],
+      "path": "models/mw170-underdesk-powerstrip-macbook-140w-gan-charger-cable-spine-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 171,
+      "code": "MW171",
+      "slug": "mw171-modular-mechanical-keyboard-artisan-keycap-4x4-switch-display-stand",
+      "title": "Modular Mechanical Keyboard, Artisan Keycap & 4x4 Switch Display Stand",
+      "category": "Mechanical Keyboards & Desk Hardware -> Display Stands & Artisan Keycap Trays",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw171_3tier_mechanical_keyboard_riser_stand.scad",
+        "mw171_artisan_keycap_3x3_mx_plinth_tray.scad",
+        "mw171_switch_tester_4x4_modular_tile.scad"
+      ],
+      "path": "models/mw171-modular-mechanical-keyboard-artisan-keycap-4x4-switch-display-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 172,
+      "code": "MW172",
+      "slug": "mw172-ikea-skadis-pegboard-creator-studio-mic-sd-camera-hook-bundle",
+      "title": "IKEA Skadis Pegboard Creator Studio Mic, SD Card & Camera Hook Bundle",
+      "category": "IKEA Skadis Pegboard & Creator Studio -> Mic Arm, SD/CFexpress & Camera Racks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw172_skadis_mirrorless_camera_lens_cap_hook_rack.scad",
+        "mw172_skadis_sd_cfexpress_and_battery_caddy.scad",
+        "mw172_skadis_studio_mic_arm_and_xlr_cradle.scad"
+      ],
+      "path": "models/mw172-ikea-skadis-pegboard-creator-studio-mic-sd-camera-hook-bundle",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
     }
   ]
