@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 184,
-  "totalScadFiles": 522,
+  "totalModelSets": 187,
+  "totalScadFiles": 531,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2921,6 +2921,54 @@
       ],
       "path": "models/mw184-smart-home-raspberrypi5-nvme-minirack-and-poe-wall-bracket",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG-CF / Matte Black PETG / ASA / PLA+"
+    },
+    {
+      "num": 185,
+      "code": "MW185",
+      "slug": "mw185-underdesk-hidden-cable-spine-powerbrick-sling-and-usbc-hub-clamp",
+      "title": "Under-Desk Hidden Cable Spine, Vented Power-Brick Sling & USB-C Hub Clamp",
+      "category": "Desk Setup & Cable Management -> Under-Desk Cable Spines, Power-Brick Slings & USB-C Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw185_power_brick_vented_underdesk_sling.scad",
+        "mw185_underdesk_hidden_cable_spine_tray.scad",
+        "mw185_usbc_hub_desk_edge_clamp_dock.scad"
+      ],
+      "path": "models/mw185-underdesk-hidden-cable-spine-powerbrick-sling-and-usbc-hub-clamp",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG Matte Black / PLA+ / ABS+ / PETG-CF"
+    },
+    {
+      "num": 186,
+      "code": "MW186",
+      "slug": "mw186-coffee-bar-espresso-tamper-station-knockbox-and-portafilter-dock",
+      "title": "Coffee Bar 58mm Espresso Tamper Station, Compact Knock-Box & Portafilter Dock",
+      "category": "Kitchen & Coffee Bar -> 58mm Espresso Tamper Stations, Knock-Boxes & Portafilter Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw186_compact_espresso_knockbox_with_bar_rest.scad",
+        "mw186_espresso_58mm_tamper_and_distributor_station.scad",
+        "mw186_portafilter_tamping_cradle_and_puck_screen_dock.scad"
+      ],
+      "path": "models/mw186-coffee-bar-espresso-tamper-station-knockbox-and-portafilter-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Food-Safe/Washable) / Matte Espresso Brown PLA+ / ASA / Wood-Fill PLA"
+    },
+    {
+      "num": 187,
+      "code": "MW187",
+      "slug": "mw187-modular-electronics-smd-component-bins-and-breadboard-lab-tray",
+      "title": "Modular Electronics 12-Cell SMD Component Bins, 830-Pt Breadboard Lab Tray & Soldering Caddy",
+      "category": "Electronics Workbench -> SMD Component Organizers, Breadboard Trays & Soldering Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw187_830pt_breadboard_and_esp32_lab_workstation_tray.scad",
+        "mw187_modular_smd_12cell_component_organizer_bin.scad",
+        "mw187_soldering_tweezers_solder_wire_and_flux_caddy.scad"
+      ],
+      "path": "models/mw187-modular-electronics-smd-component-bins-and-breadboard-lab-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | ESD-Safe PETG / Matte Black PLA+ / PETG-CF / ASA"
     }
   ]
 }
