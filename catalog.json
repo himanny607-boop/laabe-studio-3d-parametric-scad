@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 175,
-  "totalScadFiles": 495,
+  "totalModelSets": 178,
+  "totalScadFiles": 504,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2776,6 +2776,54 @@
         "mw175_gridfinity_4x2_stationery_pen_and_ruler_deck.scad"
       ],
       "path": "models/mw175-gridfinity-4x4-home-office-stationery-usb-cable-and-battery-hub",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 176,
+      "code": "MW176",
+      "slug": "mw176-podcast-mic-shockmount-desktop-boom-cable-and-xlr-organizer-kit",
+      "title": "Podcast Mic Shock-Mount Base, Desktop Boom Cable Rail & XLR Organizer Kit",
+      "category": "Creator Studio & Audio -> Podcast Mic Shock-Mount, Boom Cable & XLR Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw176_boom_arm_xlr_usbc_cable_routing_rail.scad",
+        "mw176_dual_xlr_connector_and_adapter_desk_caddy.scad",
+        "mw176_podcast_mic_shockmount_isolation_base.scad"
+      ],
+      "path": "models/mw176-podcast-mic-shockmount-desktop-boom-cable-and-xlr-organizer-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 177,
+      "code": "MW177",
+      "slug": "mw177-smartwatch-airpods-iphone-3in1-foldable-travel-magsafe-dock",
+      "title": "Smartwatch, AirPods & iPhone 3-in-1 Foldable Travel MagSafe Dock",
+      "category": "Desk & Travel Charging -> 3-in-1 Foldable Travel MagSafe Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw177_airpods_pad_and_usbc_travel_cable_vault.scad",
+        "mw177_foldable_magsafe_iphone_puck_base.scad",
+        "mw177_smartwatch_nightstand_charging_arm.scad"
+      ],
+      "path": "models/mw177-smartwatch-airpods-iphone-3in1-foldable-travel-magsafe-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
+    },
+    {
+      "num": 178,
+      "code": "MW178",
+      "slug": "mw178-garage-workshop-battery-wall-mount-drill-holster-and-bit-rack",
+      "title": "Garage Workshop 18V/20V Battery Wall Mount, Drill Holster & 24-Bit Rack",
+      "category": "Garage & Workshop Organization -> 18V/20V Power-Tool Battery & Drill Mounts",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw178_24slot_quarter_inch_hex_bit_rack.scad",
+        "mw178_heavy_duty_cordless_drill_wall_holster.scad",
+        "mw178_twin_18v_20v_battery_wall_mount_rail.scad"
+      ],
+      "path": "models/mw178-garage-workshop-battery-wall-mount-drill-holster-and-bit-rack",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / PETG-CF / ASA / Titanium Silk PLA+"
     }
   ]
