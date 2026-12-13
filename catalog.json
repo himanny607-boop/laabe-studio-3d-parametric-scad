@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 160,
-  "totalScadFiles": 450,
+  "totalModelSets": 163,
+  "totalScadFiles": 459,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -2537,6 +2537,54 @@
       ],
       "path": "models/mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Obsidian Matte PLA / Titanium Grey Silk PLA+ / Cyber Purple PETG / Matte White PLA+"
+    },
+    {
+      "num": 161,
+      "code": "MW161",
+      "slug": "mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots",
+      "title": "Bambu Lab P1S/X1C Vented AMS Glass Riser with 45-Deg LED Channel & Dual Build Plate Slots",
+      "category": "3D Printer Upgrades -> Bambu Lab P1S / X1C Risers, AMS Mounts & Plate Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "bambu_p1s_x1c_ams_glass_riser_corner_lock_frame.scad",
+        "bambu_p1s_x1c_dual_build_plate_side_slot_caddy.scad",
+        "bambu_p1s_x1c_vented_riser_front_led_channel_rail.scad"
+      ],
+      "path": "models/mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Bambu Matte Charcoal PLA / PETG-HF Black / ASA Dark Grey / PLA+ Titanium"
+    },
+    {
+      "num": 162,
+      "code": "MW162",
+      "slug": "mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver",
+      "title": "Gridfinity 4x3 Creator Desk Kit: Apple Watch & MagSafe Dock, SD/CFexpress Vault & Hex Bit Driver Caddy",
+      "category": "Desk Organization -> Gridfinity 42mm Modular Bins & Apple Charging Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "gridfinity_2x2_hex_bit_driver_and_caliper_caddy.scad",
+        "gridfinity_2x2_sd_microsd_cfexpress_vault_bin.scad",
+        "gridfinity_4x3_magsafe_applewatch_charger_dock.scad"
+      ],
+      "path": "models/mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PLA+ / Space Grey PLA+ / Sage Green Matte PLA / PETG Slate"
+    },
+    {
+      "num": 163,
+      "code": "MW163",
+      "slug": "mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack",
+      "title": "Laabe 2027 Desk & Maker Commercial Print Farm Starter License Pack (3 High-Margin Bestsellers)",
+      "category": "Commercial Print Farm Packs -> Authorized Physical Resale Starter Kits",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "farm_bestseller_01_magsafe_angled_desk_stand_v2.scad",
+        "farm_bestseller_02_stackable_cable_and_ssd_tray.scad",
+        "farm_bestseller_03_maker_caliper_nozzle_bench_organizer.scad"
+      ],
+      "path": "models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA+ / Silk Titanium PLA+ / Carbon-Look PETG-CF / Warm Walnut Matte PLA"
     }
   ]
 }

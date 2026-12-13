@@ -1,24 +1,28 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-160%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-160-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-450%20.scad%20Files-10e898?style=for-the-badge)](#complete-160-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-163%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-163-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-459%20.scad%20Files-10e898?style=for-the-badge)](#complete-163-set-parametric-scad-index)
+[![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **160 Non-Exclusive model sets** (**450 individual `.scad` source files**) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **163 Non-Exclusive model sets** (**459 individual `.scad` source files**) engineered by **Laabe Studio**.
 
-No bloated binary STL/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD and export watertight, manifold-ready STL/3MF meshes on demand.
+No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## 2026 Holiday Mac Mini M4 & Bambu Lab A1 Must-Have Prints
+## Featured 2027 Pro Maker Drops — Bambu P1S/X1C AMS Riser, Gridfinity 4×3 Desk Kit & Commercial Print-Farm License (`MW161`–`MW163`)
 
-Unboxed a new **Apple Mac Mini M4 / M4 Pro**, **Bambu Lab A1 / A1 Mini**, or upgraded your holiday gaming desk? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free `.3MF` Bambu Studio plates & multi-size STL packs** directly from our official **Cults3D** storefront:
+Upgrading a **Bambu Lab P1S / X1C** with an **AMS Glass Riser**, building a **Gridfinity 4×3 Apple/Creator Desk**, or launching an **Etsy / Shopify 3D Print Farm**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
-| Holiday Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Multi-Size Pack (Cults3D) |
+| Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
-| **`MW158`** | [Mac Mini M4 / M4 Pro Under-Desk Cooling Mount + Power Button Lever](models/mw158-mac-mini-m4-under-desk-cooling-mount-with-power-button-lever/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$4.99`) →**](https://cults3d.com/en/users/laabestudio) |
-| **`MW159`** | [Bambu Lab A1 / A1 Mini Quick-Swap Hotend, Nozzle & PTFE Tool Case](models/mw159-bambu-lab-a1-mini-quick-swap-hotend-nozzle-and-ptfe-tool-case/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$2.99`) →**](https://cults3d.com/en/users/laabestudio) |
-| **`MW160`** | [All-in-One Gaming Desk Tower: Headphone, Dual PS5/Xbox & MagSafe Valet](models/mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$5.49`) →**](https://cults3d.com/en/users/laabestudio) |
+| **`MW161`** | [Bambu Lab P1S/X1C Vented AMS Glass Riser with 45-Deg LED Channel & Dual Build Plate Slots](models/mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW162`** | [Gridfinity 4×3 Creator Desk Kit: Apple Watch & MagSafe Dock, SD/CFexpress Vault & Hex Bit Driver Caddy](models/mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$3.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW163`** | [Laabe 2027 Desk & Maker Commercial Print Farm Starter License Pack (3 High-Margin Bestsellers)](models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack/) | [**Get Commercial Print-Farm License PDF + `.3MF` Pack on Cults3D (`$29.00`) →**](https://cults3d.com/@laabestudio) |
+| **`MW158`** | [Mac Mini M4 / M4 Pro Under-Desk Cooling Mount + Power Button Lever](models/mw158-mac-mini-m4-under-desk-cooling-mount-with-power-button-lever/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW159`** | [Bambu Lab A1 / A1 Mini Quick-Swap Hotend, Nozzle & PTFE Tool Case](models/mw159-bambu-lab-a1-mini-quick-swap-hotend-nozzle-and-ptfe-tool-case/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$2.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW160`** | [All-in-One Gaming Desk Tower: Headphone, Dual PS5/Xbox & MagSafe Valet](models/mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet/) | [**Get Support-Free `.3MF` + Multi-Size Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 
-> **Why buy the Cults3D `.3MF` Pack?** Pre-oriented on a 256×256 mm Bambu Studio / OrcaSlicer build plate (`min_z = 0.00 mm`), verified watertight manifold STLs, 4-wall/20% Gyroid print profiles, high-res isometric assembly blueprints, and commercial/workshop multi-size clearances — **zero OpenSCAD rendering required**.
+> **Why buy the Cults3D `.3MF` & Commercial Print-Farm Pack?** Pre-oriented on a 256×256 mm Bambu Studio / OrcaSlicer build plate (`min_z = 0.00 mm`), verified watertight 2-manifold STLs (`euler=2, bnd=0, nm=0`), 4-wall/20% Gyroid print profiles, high-res isometric assembly blueprints, and for **`MW163`** an official **Commercial Print-Farm License Certificate PDF** granting unlimited physical 3D print resale rights across Etsy, Shopify, Amazon Handmade & local markets — **zero OpenSCAD rendering required**.
 
 ## Instant Pro Upgrade & Direct Checkout
 
@@ -35,11 +39,11 @@ Building a homelab or engineering workstation? Explore **Laabe Studio's** flagsh
 
 ## Official Laabe Studio Ecosystem
 
-- **Cults3D Official Storefront (Paid Support-Free `.3MF` Plates & Multi-Size Packs):** https://cults3d.com/en/users/laabestudio
+- **Cults3D Official Storefront (Paid Support-Free `.3MF` Plates & Commercial Print-Farm License Packs):** https://cults3d.com/@laabestudio
 - **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
 - **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
-- **Cyber-Noir Detective Arcade (60 Offline HTML5 Games):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (61 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -71,9 +75,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **160** model sets (`MW01`–`MW160`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source code). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution.
+All **163** model sets (`MW01`–`MW163`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 160-Set Parametric `.scad` Index
+## Complete 163-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -237,6 +241,9 @@ All **160** model sets (`MW01`–`MW160`) in this repository are published by **
 | `MW158` | [Mac Mini M4 / M4 Pro Under-Desk Cooling Mount with Easy-Reach Power Button Lever](models/mw158-mac-mini-m4-under-desk-cooling-mount-with-power-button-lever/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Space Black Matte PLA+ / Silver Metallic PLA / Carbon Fiber PETG (CF-PETG) / Dark Grey ASA |
 | `MW159` | [Bambu Lab A1 / A1 Mini Quick-Swap Hotend, Nozzle & PTFE Tool Case](models/mw159-bambu-lab-a1-mini-quick-swap-hotend-nozzle-and-ptfe-tool-case/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Bambu Green Matte PLA / Charcoal Matte PLA / Cool White PETG / Signal Orange PLA+ |
 | `MW160` | [All-in-One Gaming Desk Tower: Headphone Hook, Dual PS5/Xbox Cradle, MagSafe Dock & EDC Valet Tray](models/mw160-all-in-one-gaming-desk-tower-headphone-controller-magsafe-valet/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Obsidian Matte PLA / Titanium Grey Silk PLA+ / Cyber Purple PETG / Matte White PLA+ |
+| `MW161` | [Bambu Lab P1S/X1C Vented AMS Glass Riser with 45-Deg LED Channel & Dual Build Plate Slots](models/mw161-bambu-lab-p1s-x1c-vented-ams-glass-riser-led-buildplate-slots/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Bambu Matte Charcoal PLA / PETG-HF Black / ASA Dark Grey / PLA+ Titanium |
+| `MW162` | [Gridfinity 4x3 Creator Desk Kit: Apple Watch & MagSafe Dock, SD/CFexpress Vault & Hex Bit Driver Caddy](models/mw162-gridfinity-4x3-creator-desk-kit-applewatch-magsafe-sd-bitdriver/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PLA+ / Space Grey PLA+ / Sage Green Matte PLA / PETG Slate |
+| `MW163` | [Laabe 2027 Desk & Maker Commercial Print Farm Starter License Pack (3 High-Margin Bestsellers)](models/mw163-laabe-2027-desk-and-maker-commercial-print-farm-starter-license-pack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA+ / Silk Titanium PLA+ / Carbon-Look PETG-CF / Warm Walnut Matte PLA |
 
 ## License
 
