@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 220,
-  "totalScadFiles": 630,
+  "totalModelSets": 223,
+  "totalScadFiles": 639,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3497,6 +3497,54 @@
       ],
       "path": "models/mw220-220th-edition-modular-smarthome-router-modem-and-ups-wall-shelf-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Warm Networking Gear) / ABS / ASA / PLA+"
+    },
+    {
+      "num": 221,
+      "code": "MW221",
+      "slug": "mw221-boardgame-card-deck-dice-tower-and-token-tray-modular-kit",
+      "title": "Board Game Card Deck, Dice Tower & Token Tray Modular Kit",
+      "category": "Toys & Games -> Board Games, Tabletop RPG & Card Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW221_01_Dual_Sleeved_Card_Deck_Dispenser.scad",
+        "MW221_02_Stepped_Baffle_Dice_Rolling_Arena.scad",
+        "MW221_03_Curved_Scoop_Token_And_Coin_Tray.scad"
+      ],
+      "path": "models/mw221-boardgame-card-deck-dice-tower-and-token-tray-modular-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA (Tabletop Feel) / PETG / Silk PLA"
+    },
+    {
+      "num": 222,
+      "code": "MW222",
+      "slug": "mw222-workshop-sandpaper-grit-organizer-glue-bottle-and-clamp-rack",
+      "title": "Workshop Sandpaper Grit Organizer, Glue Bottle & Clamp Rack",
+      "category": "Tools & Workshop -> Woodworking, Garage Wall & Bench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW222_01_6Grit_Sandpaper_And_Orbital_Disc_Rack.scad",
+        "MW222_02_Wood_Glue_CA_Bottle_And_Brush_Dock.scad",
+        "MW222_03_Spring_Clamp_And_FClamp_Edge_Spine.scad"
+      ],
+      "path": "models/mw222-workshop-sandpaper-grit-organizer-glue-bottle-and-clamp-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Workshop Durability) / PLA+ / ABS / ASA"
+    },
+    {
+      "num": 223,
+      "code": "MW223",
+      "slug": "mw223-travel-luggage-tech-cable-adapter-sim-pin-and-airtag-case",
+      "title": "Travel Luggage Tech Cable, Adapter, SIM Pin & AirTag Case",
+      "category": "Gadgets & Travel -> EDC Tech Organizers, Luggage & Cable Cases",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW223_01_GaN_Charger_And_Braided_Cable_Vault.scad",
+        "MW223_02_Universal_Adapter_And_SD_Card_Module.scad",
+        "MW223_03_AirTag_Cradle_SIM_Pin_And_NanoSIM_Tray.scad"
+      ],
+      "path": "models/mw223-travel-luggage-tech-cable-adapter-sim-pin-and-airtag-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Travel Impact) / PLA+ / ABS"
     }
   ]
 }
