@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 292,
-  "totalScadFiles": 846,
+  "totalModelSets": 295,
+  "totalScadFiles": 855,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4648,6 +4648,54 @@
         "MW292_03_Pro_Camera_Battery_Vault_And_Locking_Top_Lid.scad"
       ],
       "path": "models/mw292-stackable-camera-lens-filter-sd-cfexpress-card-and-pro-battery-vault-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 293,
+      "code": "MW293",
+      "slug": "mw293-modular-gridfinity-3d-printer-nozzle-brass-brush-and-bed-scraper-tool-dock",
+      "title": "Modular Gridfinity 3D-Printer Nozzle, Brass Brush & Bed-Scraper Tool Dock (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW293_01_Gridfinity_4x2_Nozzle_Rack_M6_Hex_Base.scad",
+        "MW293_02_Brass_Wire_Brush_And_Bed_Scraper_Holster.scad",
+        "MW293_03_PTFE_Cutter_Calipers_And_Tweezers_Side_Caddy.scad"
+      ],
+      "path": "models/mw293-modular-gridfinity-3d-printer-nozzle-brass-brush-and-bed-scraper-tool-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 294,
+      "code": "MW294",
+      "slug": "mw294-desk-edge-headphone-dual-controller-and-usb-c-hub-clamping-rack-system",
+      "title": "Desk-Edge Headphone, Dual-Controller & USB-C Hub Clamping Rack System (Zero-Support)",
+      "category": "Gaming & Desk Accessories -> Under-Desk Headphone & Dual Controller Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW294_01_Reinforced_Desk_Edge_C_Clamp_Main_Spine.scad",
+        "MW294_02_Dual_Controller_Cradle_And_Headphone_Hook_Arm.scad",
+        "MW294_03_USBC_Hub_And_Cable_Routing_Clip_Bracket.scad"
+      ],
+      "path": "models/mw294-desk-edge-headphone-dual-controller-and-usb-c-hub-clamping-rack-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 295,
+      "code": "MW295",
+      "slug": "mw295-interlocking-watch-sunglasses-and-everyday-carry-valet-tray-organizer-set",
+      "title": "Interlocking Watch, Sunglasses & Everyday Carry Valet Tray Organizer Set (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW295_01_Interlocking_Watch_Cushion_And_Ring_Base_Tray.scad",
+        "MW295_02_Felt_Lined_Sunglasses_And_Key_Valet_Module.scad",
+        "MW295_03_MagSafe_Wallet_And_Coin_Pocket_Divider_Insert.scad"
+      ],
+      "path": "models/mw295-interlocking-watch-sunglasses-and-everyday-carry-valet-tray-organizer-set",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
