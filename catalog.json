@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 280,
-  "totalScadFiles": 810,
+  "totalModelSets": 283,
+  "totalScadFiles": 819,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4456,6 +4456,54 @@
         "MW280_03_Desktop_DAC_Audio_Interface_Ventilated_Riser_Stand.scad"
       ],
       "path": "models/mw280-280th-edition-desktop-studio-monitor-acoustic-isolation-wedge-and-dac-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 281,
+      "code": "MW281",
+      "slug": "mw281-gridfinity-mechanical-watch-winder-cradle-spring-bar-tool-and-strap-organizer",
+      "title": "Gridfinity Mechanical Watch Winder Cradle, Spring-Bar Tool & Strap Organizer (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW281_01_Gridfinity_2x2_Watch_Cradle_Base_Bin.scad",
+        "MW281_02_Spring_Bar_Tool_And_Loupe_Slot_Tray.scad",
+        "MW281_03_Watch_Strap_And_Link_Pin_Organizer_Module.scad"
+      ],
+      "path": "models/mw281-gridfinity-mechanical-watch-winder-cradle-spring-bar-tool-and-strap-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 282,
+      "code": "MW282",
+      "slug": "mw282-modular-desk-clamp-dual-usbc-power-brick-and-macbook-magsafe-cable-holster",
+      "title": "Modular Desk Clamp Dual-USB-C Power Brick & MacBook MagSafe Cable Holster",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW282_01_Modular_Desk_C_Clamp_Bracket_Frame.scad",
+        "MW282_02_Dual_USBC_GaN_Power_Brick_Cradle.scad",
+        "MW282_03_MacBook_MagSafe_Cable_Spool_Holster.scad"
+      ],
+      "path": "models/mw282-modular-desk-clamp-dual-usbc-power-brick-and-macbook-magsafe-cable-holster",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 283,
+      "code": "MW283",
+      "slug": "mw283-minimalist-pour-over-coffee-dripper-v60-paper-filter-and-digital-scale-stand",
+      "title": "Minimalist Pour-Over Coffee Dripper (V60), Paper Filter & Digital Scale Counter Stand (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW283_01_V60_Pour_Over_Dripper_Counter_Bridge.scad",
+        "MW283_02_V60_02_Paper_Filter_Vertical_Dispenser.scad",
+        "MW283_03_Digital_Coffee_Scale_Riser_Tray.scad"
+      ],
+      "path": "models/mw283-minimalist-pour-over-coffee-dripper-v60-paper-filter-and-digital-scale-stand",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
