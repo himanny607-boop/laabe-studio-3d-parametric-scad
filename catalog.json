@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 238,
-  "totalScadFiles": 684,
+  "totalModelSets": 241,
+  "totalScadFiles": 693,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3784,6 +3784,54 @@
         "MW238_03_Bottomless_Portafilter_Rest_And_WDT_Tool_Cradle.scad"
       ],
       "path": "models/mw238-minimalist-espresso-nespresso-vertuo-coffee-bar-pod-tamper-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 239,
+      "code": "MW239",
+      "slug": "mw239-steam-deck-oled-switch2-dual-slot-cooling-dock-cartridge-vault",
+      "title": "Steam Deck OLED & Switch 2 Dual-Slot Cooling Dock Stand + 8-Game Cartridge Vault (Zero-Support)",
+      "category": "Gaming Accessories -> Steam Deck OLED & Switch 2 Desk Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW239_01_DualSlot_Ventilated_Console_Cooling_Dock_Base.scad",
+        "MW239_02_8Game_Cartridge_And_MicroSD_Locking_Vault.scad",
+        "MW239_03_USBC_Hub_And_GaN_Charger_Rear_Cable_Cradle.scad"
+      ],
+      "path": "models/mw239-steam-deck-oled-switch2-dual-slot-cooling-dock-cartridge-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 240,
+      "code": "MW240",
+      "slug": "mw240-creator-desk-vlogging-rig-dji-osmo-pocket3-magnetic-dock",
+      "title": "Creator Desk Vlogging Rig: DJI Osmo Pocket 3, SD Card & Battery Magnetic Dock",
+      "category": "Photography & Video -> DJI Osmo Pocket 3 & Creator Desk Accessories",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW240_01_DJI_Osmo_Pocket3_Weighted_Desk_Charging_Dock.scad",
+        "MW240_02_MicroSD_NDFilter_And_Dual_Battery_Magnetic_Tray.scad",
+        "MW240_03_DJI_Mic2_Transmitter_And_Tripod_Accessory_Caddy.scad"
+      ],
+      "path": "models/mw240-creator-desk-vlogging-rig-dji-osmo-pocket3-magnetic-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 241,
+      "code": "MW241",
+      "slug": "mw241-ikea-alex-drawer-gridfinity-cable-usbc-adapter-desk-tool-kit",
+      "title": "IKEA Alex Drawer Gridfinity Modular Cable, USB-C Adapter & Desk Tool Organizer Kit",
+      "category": "Desk Organization -> IKEA Alex Drawer & Gridfinity Modular Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW241_01_IKEA_Alex_Gridfinity_4x2_USBC_Cable_Coil_Bin.scad",
+        "MW241_02_Gridfinity_3x2_Dongle_SSD_And_USBC_Adapter_Tray.scad",
+        "MW241_03_Gridfinity_3x2_Precision_Screwdriver_And_Desk_Tool_Bin.scad"
+      ],
+      "path": "models/mw241-ikea-alex-drawer-gridfinity-cable-usbc-adapter-desk-tool-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
