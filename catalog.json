@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 298,
-  "totalScadFiles": 864,
+  "totalModelSets": 301,
+  "totalScadFiles": 873,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4744,6 +4744,54 @@
         "MW298_03_AirTag_Recess_And_Magnetic_Snap_Lid_Frame.scad"
       ],
       "path": "models/mw298-compact-travel-tech-cable-gan-charger-and-airtag-magnetic-organizer-box",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 299,
+      "code": "MW299",
+      "slug": "mw299-modular-gridfinity-caliper-micrometer-and-precision-machinist-gauge-dock",
+      "title": "Modular Gridfinity Caliper, Micrometer & Precision Machinist Gauge Dock (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW299_01_Digital_Caliper_Angled_Cradle_And_Jaw_Slot.scad",
+        "MW299_02_Outside_Micrometer_Stand_And_Anvil_Rest.scad",
+        "MW299_03_Dial_Indicator_And_Feeler_Gauge_Gridfinity_Tray.scad"
+      ],
+      "path": "models/mw299-modular-gridfinity-caliper-micrometer-and-precision-machinist-gauge-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 300,
+      "code": "MW300",
+      "slug": "mw300-ultimate-all-in-one-creator-studio-desk-command-tower",
+      "title": "Ultimate All-in-One Creator Studio Desk Command Tower (Mic Boom, Stream Deck, SSD & Cable Hub)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW300_01_Command_Tower_Base_Dual_NVMe_SSD_And_Cable_Hub.scad",
+        "MW300_02_Angled_Stream_Deck_And_Audio_Mixer_Console_Bay.scad",
+        "MW300_03_Mic_Boom_Clamp_Collar_And_SD_Card_Utility_Deck.scad"
+      ],
+      "path": "models/mw300-ultimate-all-in-one-creator-studio-desk-command-tower",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 301,
+      "code": "MW301",
+      "slug": "mw301-snap-fit-garage-pegboard-cordless-drill-battery-and-bit-rail-heavy-duty-holder",
+      "title": "Snap-Fit Garage Pegboard Cordless Drill, Battery & Bit-Rail Heavy Duty Holder (Zero-Support)",
+      "category": "Desk Organization -> IKEA Skadis Pegboard Modular Holders",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW301_01_Reinforced_Cordless_Drill_Holster_And_Peg_Hook.scad",
+        "MW301_02_Dual_20V_Battery_Slide_Lock_Cradle_Module.scad",
+        "MW301_03_Hex_Bit_Rail_And_Magnetic_Fastener_Shelf.scad"
+      ],
+      "path": "models/mw301-snap-fit-garage-pegboard-cordless-drill-battery-and-bit-rail-heavy-duty-holder",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
