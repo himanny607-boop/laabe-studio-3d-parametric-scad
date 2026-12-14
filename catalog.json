@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 196,
-  "totalScadFiles": 558,
+  "totalModelSets": 200,
+  "totalScadFiles": 570,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3113,6 +3113,70 @@
       ],
       "path": "models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA"
+    },
+    {
+      "num": 197,
+      "code": "MW197",
+      "slug": "mw197-desktop-audio-interface-underdesk-mount-and-xlr-cable-dock",
+      "title": "Desktop Audio Interface Under-Desk Mount & XLR/TRS Patch Cable Dock Suite",
+      "category": "Audio & Desk Organization -> Under-Desk Audio Interface Mounts & XLR Cable Combs",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw197_audio_interface_underdesk_bracket_cradle.scad",
+        "mw197_headphone_amp_underdesk_strain_relief_clip.scad",
+        "mw197_xlr_trs_front_patch_cable_comb_dock.scad"
+      ],
+      "path": "models/mw197-desktop-audio-interface-underdesk-mount-and-xlr-cable-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA"
+    },
+    {
+      "num": 198,
+      "code": "MW198",
+      "slug": "mw198-travel-tech-pouch-cable-winder-usbc-vault-and-airtag-tag-kit",
+      "title": "Travel Tech Pouch USB-C Dual Cable Winder, Adapter Vault & Stealth AirTag Kit",
+      "category": "EDC & Travel Tech -> Cable Winders, SD/USB-C Vaults & Stealth AirTag Shells",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw198_airtag_luggage_stealth_latch_tag_shell.scad",
+        "mw198_travel_sd_microsd_usbc_adapter_vault.scad",
+        "mw198_travel_usbc_cable_dual_spool_winder.scad"
+      ],
+      "path": "models/mw198-travel-tech-pouch-cable-winder-usbc-vault-and-airtag-tag-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Bambu PETG-HF / Matte Black PLA+ / TPU-95A/PETG Hybrid / ASA"
+    },
+    {
+      "num": 199,
+      "code": "MW199",
+      "slug": "mw199-craft-sewing-desk-thread-spool-rack-scissors-and-cutter-dock",
+      "title": "Craft & Sewing Desk Tiered Thread Spool Rack, Scissors & Rotary Cutter Dock Suite",
+      "category": "Craft & Studio Organization -> Sewing Thread Spool Racks, Scissors & Cutter Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw199_bobbin_clip_seam_ripper_organizer_tray.scad",
+        "mw199_craft_sewing_tiered_thread_spool_rack.scad",
+        "mw199_tailor_scissors_rotary_cutter_safety_dock.scad"
+      ],
+      "path": "models/mw199-craft-sewing-desk-thread-spool-rack-scissors-and-cutter-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Ivory PLA+ / Pastel Sage PLA+ / Bambu PETG-HF / Matte Charcoal PLA"
+    },
+    {
+      "num": 200,
+      "code": "MW200",
+      "slug": "mw200-200th-edition-ultimate-gridfinity-5x4-creator-command-station-master-kit",
+      "title": "200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit (Double-Century Flagship)",
+      "category": "Gridfinity Ecosystem -> 200th Double-Century Commemorative Creator Command Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw200_gridfinity_2x2_macro_tools_sd_card_cable_master_bin.scad",
+        "mw200_gridfinity_3x2_camera_lens_ssd_battery_tower_bin.scad",
+        "mw200_gridfinity_5x2_creator_audio_streamdeck_command_dock.scad"
+      ],
+      "path": "models/mw200-200th-edition-ultimate-gridfinity-5x4-creator-command-station-master-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Obsidian Matte Black PETG-CF / Silk Antique Gold PLA+ Accent / Bambu PETG-HF / ASA"
     }
   ]
 }

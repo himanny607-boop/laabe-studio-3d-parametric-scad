@@ -1,20 +1,25 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-196%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-196-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-558%20.scad%20Files-10e898?style=for-the-badge)](#complete-196-set-parametric-scad-index)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-200%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-200-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-570%20.scad%20Files-10e898?style=for-the-badge)](#complete-200-set-parametric-scad-index)
+[![Double-Century Milestone](https://img.shields.io/badge/Milestone-200th%20Double--Century%20Flagship-d4af37?style=for-the-badge)](#featured-200-set-double-century-milestone-drops--200-sets--570-scad-sources-mw197mw200)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive containing all **196 Non-Exclusive model sets** (**558 individual `.scad` source files** — crossing **196 sets / 558 `.scad` sources**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive celebrating our historic **200-Set Double-Century Milestone** — containing all **200 Non-Exclusive model sets** (**570 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Pro Maker Drops — 196 Sets / 558 `.scad` Sources: Workbench Hex Bit/Caliper/Glue Suite, Bathroom Vanity Toothbrush/Razor Caddy & Mac Mini M4 / NVMe Vertical Tower (`MW194`–`MW196`)
+## Featured 200-Set Double-Century Milestone Drops — 200 Sets / 570 `.scad` Sources (`MW197`–`MW200`)
 
-Upgrading your workshop with a **magnetic 1/4-inch hex bit rail, 150mm digital caliper dock & CA glue station**, decluttering your bathroom vanity with an **electric toothbrush stand, safety razor tray & charger cable caddy**, or maximizing desk airflow with a **Mac Mini M4 / Mini-PC & dual external NVMe vertical tower**? This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Celebrating the **200-Set Double-Century Milestone** with our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit** (StreamDeck/audio command dock, camera lens/SSD/battery tower & macro tools/SD card bin), alongside **`MW197` Under-Desk Audio Interface & XLR/TRS Patch Cable Dock**, **`MW198` Travel Tech Pouch USB-C Dual Cable Winder & Stealth AirTag Kit**, and **`MW199` Craft & Sewing Tiered Thread Spool Rack, Scissors & Rotary Cutter Dock**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW200` (200th Flagship)** | [200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit (Dark-Gold Double-Century Flagship)](models/mw200-200th-edition-ultimate-gridfinity-5x4-creator-command-station-master-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$9.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW197`** | [Desktop Audio Interface Under-Desk Mount & XLR/TRS Patch Cable Dock Suite](models/mw197-desktop-audio-interface-underdesk-mount-and-xlr-cable-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW198`** | [Travel Tech Pouch USB-C Dual Cable Winder, Adapter Vault & Stealth AirTag Kit](models/mw198-travel-tech-pouch-cable-winder-usbc-vault-and-airtag-tag-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW199`** | [Craft & Sewing Desk Tiered Thread Spool Rack, Scissors & Rotary Cutter Dock Suite](models/mw199-craft-sewing-desk-thread-spool-rack-scissors-and-cutter-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW194`** | [Workbench Magnetic 1/4-Inch Hex Bit Rail, Digital Caliper Dock & CA Glue Station Suite](models/mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW195`** | [Bathroom Vanity Electric Toothbrush Stand, Safety Razor Tray & Charger Cable Caddy](models/mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW196`** | [Modular Desktop Mac Mini M4 / Mini-PC & Dual External NVMe SSD Vertical Airflow Tower](models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -107,7 +112,7 @@ done
 
 All **193** model sets (`MW01`–`MW193`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 196-Set Parametric `.scad` Index
+## Complete 200-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -307,6 +312,10 @@ All **193** model sets (`MW01`–`MW193`) in this repository are published by **
 | `MW194` | [Workbench Magnetic 1/4-Inch Hex Bit Rail, Digital Caliper Dock & CA Glue Station Suite](models/mw194-workbench-magnetic-hexbit-rail-caliper-dock-and-glue-holder-suite/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / PETG-CF / ASA |
 | `MW195` | [Bathroom Vanity Electric Toothbrush Stand, Safety Razor Tray & Charger Cable Caddy](models/mw195-bathroom-vanity-electric-toothbrush-razor-and-cable-minimalist-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PETG-HF / Matte Stone PLA+ / Bambu PETG-HF / ASA |
 | `MW196` | [Modular Desktop Mac Mini M4 / Mini-PC & Dual External NVMe SSD Vertical Airflow Tower](models/mw196-modular-desktop-minipc-macminim4-and-external-nvme-vertical-tower/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA |
+| `MW197` | [Desktop Audio Interface Under-Desk Mount & XLR/TRS Patch Cable Dock Suite](models/mw197-desktop-audio-interface-underdesk-mount-and-xlr-cable-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PETG-CF / Bambu PETG-HF / Matte Black PLA+ / ASA |
+| `MW198` | [Travel Tech Pouch USB-C Dual Cable Winder, Adapter Vault & Stealth AirTag Kit](models/mw198-travel-tech-pouch-cable-winder-usbc-vault-and-airtag-tag-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Bambu PETG-HF / Matte Black PLA+ / TPU-95A/PETG Hybrid / ASA |
+| `MW199` | [Craft & Sewing Desk Tiered Thread Spool Rack, Scissors & Rotary Cutter Dock Suite](models/mw199-craft-sewing-desk-thread-spool-rack-scissors-and-cutter-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Ivory PLA+ / Pastel Sage PLA+ / Bambu PETG-HF / Matte Charcoal PLA |
+| `MW200` | [200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit (Double-Century Flagship)](models/mw200-200th-edition-ultimate-gridfinity-5x4-creator-command-station-master-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Obsidian Matte Black PETG-CF / Silk Antique Gold PLA+ Accent / Bambu PETG-HF / ASA |
 
 ## License
 
