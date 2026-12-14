@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 283,
-  "totalScadFiles": 819,
+  "totalModelSets": 286,
+  "totalScadFiles": 828,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4504,6 +4504,54 @@
         "MW283_03_Digital_Coffee_Scale_Riser_Tray.scad"
       ],
       "path": "models/mw283-minimalist-pour-over-coffee-dripper-v60-paper-filter-and-digital-scale-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 284,
+      "code": "MW284",
+      "slug": "mw284-gridfinity-sewing-quilting-and-craft-bobbin-thread-spool-and-scissors-organizer-tray",
+      "title": "Gridfinity Sewing, Quilting & Craft Bobbin, Thread Spool & Scissors Organizer Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW284_01_Gridfinity_4x3_Thread_Spool_And_Bobbin_Tray.scad",
+        "MW284_02_Fabric_Scissors_And_Rotary_Cutter_Holster.scad",
+        "MW284_03_Magnetic_Pin_Cushion_And_Seam_Ripper_Dock.scad"
+      ],
+      "path": "models/mw284-gridfinity-sewing-quilting-and-craft-bobbin-thread-spool-and-scissors-organizer-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 285,
+      "code": "MW285",
+      "slug": "mw285-tesla-model-3-y-and-ev-center-console-sunglasses-keycard-and-magsafe-divider-tray",
+      "title": "Tesla Model 3/Y & EV Center Console Sunglasses, Keycard & MagSafe Divider Tray",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW285_01_EV_Center_Console_Main_Bridge_Tray.scad",
+        "MW285_02_Sunglasses_Microfiber_Cradle_And_Keycard_Slot.scad",
+        "MW285_03_MagSafe_Puck_And_USBC_Cable_Divider_Insert.scad"
+      ],
+      "path": "models/mw285-tesla-model-3-y-and-ev-center-console-sunglasses-keycard-and-magsafe-divider-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 286,
+      "code": "MW286",
+      "slug": "mw286-modular-home-office-desk-under-drawer-cable-net-clip-and-usbc-hub-cradle",
+      "title": "Modular Home Office Desk Under-Drawer Cable Net Clip & USB-C Hub Cradle",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW286_01_Under_Drawer_USBC_Hub_Suspension_Cradle.scad",
+        "MW286_02_Snap_Fit_Under_Desk_Cable_Net_Anchor_Clip.scad",
+        "MW286_03_Power_Brick_And_Surge_Strip_Rail_Mount.scad"
+      ],
+      "path": "models/mw286-modular-home-office-desk-under-drawer-cable-net-clip-and-usbc-hub-cradle",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
