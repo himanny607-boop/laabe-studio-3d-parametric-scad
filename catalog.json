@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 289,
-  "totalScadFiles": 837,
+  "totalModelSets": 292,
+  "totalScadFiles": 846,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4600,6 +4600,54 @@
         "MW289_03_Weighted_One_Hand_Pull_Dispenser_Top_Plate.scad"
       ],
       "path": "models/mw289-minimalist-nursery-desk-wet-wipe-tissue-box-and-lip-balm-side-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 290,
+      "code": "MW290",
+      "slug": "mw290-modular-gridfinity-soldering-iron-tip-caddy-and-electronics-repair-bench-organizer",
+      "title": "Modular Gridfinity Soldering Iron, Tip Caddy & Electronics Repair Bench Organizer (Zero-Support)",
+      "category": "Electronics & Workbench -> Gridfinity Soldering & Microcontroller Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW290_01_Gridfinity_Soldering_Station_And_Iron_Cradle_Base.scad",
+        "MW290_02_Magnetic_Soldering_Tip_And_Brass_Sponge_Caddy.scad",
+        "MW290_03_Solder_Spool_Flux_Syringe_And_Tweezers_Dock.scad"
+      ],
+      "path": "models/mw290-modular-gridfinity-soldering-iron-tip-caddy-and-electronics-repair-bench-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 291,
+      "code": "MW291",
+      "slug": "mw291-under-desk-mac-studio-mini-pc-and-dual-nvme-ssd-thermal-airflow-mount-system",
+      "title": "Under-Desk Mac Studio / Mini-PC & Dual NVMe SSD Thermal Airflow Mount System (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW291_01_Under_Desk_Mac_Studio_Ventilated_Chassis_Bracket.scad",
+        "MW291_02_Dual_NVMe_SSD_Enclosure_Thermal_Airflow_Cage.scad",
+        "MW291_03_Rear_Thunderbolt_And_Power_Cable_Strain_Channel.scad"
+      ],
+      "path": "models/mw291-under-desk-mac-studio-mini-pc-and-dual-nvme-ssd-thermal-airflow-mount-system",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 292,
+      "code": "MW292",
+      "slug": "mw292-stackable-camera-lens-filter-sd-cfexpress-card-and-pro-battery-vault-system",
+      "title": "Stackable Camera Lens Filter, SD/CFexpress Card & Pro Battery Vault System (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW292_01_Stackable_67mm_82mm_Lens_Filter_Threaded_Base_Tray.scad",
+        "MW292_02_Dual_SD_And_CFexpress_Type_B_Card_Organizer_Insert.scad",
+        "MW292_03_Pro_Camera_Battery_Vault_And_Locking_Top_Lid.scad"
+      ],
+      "path": "models/mw292-stackable-camera-lens-filter-sd-cfexpress-card-and-pro-battery-vault-system",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
