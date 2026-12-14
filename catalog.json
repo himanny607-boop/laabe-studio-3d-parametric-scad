@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 241,
-  "totalScadFiles": 693,
+  "totalModelSets": 244,
+  "totalScadFiles": 702,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3832,6 +3832,54 @@
         "MW241_03_Gridfinity_3x2_Precision_Screwdriver_And_Desk_Tool_Bin.scad"
       ],
       "path": "models/mw241-ikea-alex-drawer-gridfinity-cable-usbc-adapter-desk-tool-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 242,
+      "code": "MW242",
+      "slug": "mw242-macbook-pro-and-ipad-pro-vertical-dualslot-cooling-desk-stand-with-cable-channel",
+      "title": "MacBook Pro & iPad Pro Vertical Dual-Slot Cooling Desk Stand with Cable Channel",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW242_01_DualSlot_MacBook_iPad_Cooling_Base_And_Airflow_Tunnel.scad",
+        "MW242_02_Vertical_Spine_Ribbed_Side_Stabilizer_Wing_Pair.scad",
+        "MW242_03_Rear_MagSafe_And_Thunderbolt_Cable_Lock_Bridge.scad"
+      ],
+      "path": "models/mw242-macbook-pro-and-ipad-pro-vertical-dualslot-cooling-desk-stand-with-cable-channel",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 243,
+      "code": "MW243",
+      "slug": "mw243-gridfinity-electronics-soldering-and-arduino-esp32-workbench-station",
+      "title": "Gridfinity Electronics Soldering & Arduino/ESP32 Workbench Station (Bin + Iron Holder + Tip Rack)",
+      "category": "Electronics & Workbench -> Gridfinity Soldering & Microcontroller Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW243_01_Gridfinity_4x3_Arduino_ESP32_Breadboard_Project_Bin.scad",
+        "MW243_02_SupportFree_Pinecil_TS101_Soldering_Iron_VSlot_Stand.scad",
+        "MW243_03_Gridfinity_2x2_T12_TS100_12Tip_And_Solder_Spool_Rack.scad"
+      ],
+      "path": "models/mw243-gridfinity-electronics-soldering-and-arduino-esp32-workbench-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 244,
+      "code": "MW244",
+      "slug": "mw244-under-desk-headphone-and-xbox-ps5-dual-controller-clamping-hanger-pro",
+      "title": "Under-Desk Headphone & Xbox/PS5 Dual Controller Clamping Hanger Pro",
+      "category": "Gaming & Desk Accessories -> Under-Desk Headphone & Dual Controller Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW244_01_HeavyDuty_UnderDesk_C_Clamp_And_Thumbscrew_Frame.scad",
+        "MW244_02_Curved_Headphone_Cradle_With_Cable_Catch_Hook.scad",
+        "MW244_03_Dual_Xbox_PS5_Controller_Tiered_Ergonomic_Hanger_Arm.scad"
+      ],
+      "path": "models/mw244-under-desk-headphone-and-xbox-ps5-dual-controller-clamping-hanger-pro",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
