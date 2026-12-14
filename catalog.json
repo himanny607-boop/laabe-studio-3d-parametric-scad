@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 206,
-  "totalScadFiles": 588,
+  "totalModelSets": 209,
+  "totalScadFiles": 597,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3273,6 +3273,54 @@
       ],
       "path": "models/mw206-entryway-wallmount-keyrack-mailslot-sunglasses-and-airtag-dock",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PLA+ / Matte Charcoal PETG-HF / Walnut Wood-PLA / ASA"
+    },
+    {
+      "num": 207,
+      "code": "MW207",
+      "slug": "mw207-garage-pegboard-drillbit-index-tapemeasure-and-level-wall-bracket",
+      "title": "Garage Pegboard Drill-Bit Index, Tape Measure Holster & Spirit Level Wall Bracket Suite",
+      "category": "Workshop & Garage Organization -> Pegboard Tool Holders & Bit Indexes",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw207_pegboard_stepped_drill_bit_index.scad",
+        "mw207_spirit_level_twin_wall_bracket.scad",
+        "mw207_tape_measure_clip_holster.scad"
+      ],
+      "path": "models/mw207-garage-pegboard-drillbit-index-tapemeasure-and-level-wall-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PETG-HF / Safety Orange PLA+ / Carbon-Fiber PETG / ASA"
+    },
+    {
+      "num": 208,
+      "code": "MW208",
+      "slug": "mw208-undermonitor-audio-dac-headphone-splitter-and-streamdeck-dock",
+      "title": "Under-Monitor Audio DAC Bay, Headphone Splitter Hub & Stream Deck Ergonomic Dock",
+      "category": "Desk Setup & Creator Studio -> Under-Monitor Audio & Streamer Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw208_headphone_splitter_adapter_hub.scad",
+        "mw208_streamdeck_ergonomic_angle_dock.scad",
+        "mw208_undermonitor_audio_dac_bay.scad"
+      ],
+      "path": "models/mw208-undermonitor-audio-dac-headphone-splitter-and-streamdeck-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Space Grey PETG-HF / Matte Black ASA / Obsidian PLA-CF"
+    },
+    {
+      "num": 209,
+      "code": "MW209",
+      "slug": "mw209-modular-fridge-can-dispenser-condiment-risers-and-bagclip-rail",
+      "title": "Modular Fridge Can Dispenser Tray, 3-Tier Condiment Risers & Bag-Clip Rail Suite",
+      "category": "Kitchen & Refrigerator Organization -> Modular Fridge Can & Condiment Systems",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw209_fridge_bagclip_parking_rail.scad",
+        "mw209_fridge_gravity_can_dispenser_tray.scad",
+        "mw209_stadium_3tier_condiment_riser.scad"
+      ],
+      "path": "models/mw209-modular-fridge-can-dispenser-condiment-risers-and-bagclip-rail",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Food-Safe Clear PETG / Arctic White PETG-HF / Frost Mint PLA+ / Glacier Blue PETG"
     }
   ]
 }
