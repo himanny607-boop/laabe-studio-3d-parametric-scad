@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 209,
-  "totalScadFiles": 597,
+  "totalModelSets": 212,
+  "totalScadFiles": 606,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3321,6 +3321,54 @@
       ],
       "path": "models/mw209-modular-fridge-can-dispenser-condiment-risers-and-bagclip-rail",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Food-Safe Clear PETG / Arctic White PETG-HF / Frost Mint PLA+ / Glacier Blue PETG"
+    },
+    {
+      "num": 210,
+      "code": "MW210",
+      "slug": "mw210-camping-rv-modular-spice-jar-flashlight-and-carabiner-wall-caddy",
+      "title": "Camping & RV Modular Spice Jar Rack, Flashlight Holster & Carabiner Wall Caddy",
+      "category": "Outdoor, Camping & RV Organization -> Vanlife & Overland Wall Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw210_camping_flashlight_holster_dock.scad",
+        "mw210_carabiner_gear_loop_wall_caddy.scad",
+        "mw210_rv_modular_spice_jar_rack.scad"
+      ],
+      "path": "models/mw210-camping-rv-modular-spice-jar-flashlight-and-carabiner-wall-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Olive Drab PETG-HF / Matte Black ASA / Coyote Tan PLA+ / Carbon-Fiber PETG"
+    },
+    {
+      "num": 211,
+      "code": "MW211",
+      "slug": "mw211-gaming-desk-dual-headset-controller-and-underdesk-cable-comb-kit",
+      "title": "Gaming Desk Dual Headset Stand, Gamepad Controller Cradle & Under-Desk Cable Comb Kit",
+      "category": "Gaming Desk & Battlestation -> Headset, Controller & Cable Management",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw211_dual_headset_contour_desk_stand.scad",
+        "mw211_ergonomic_gamepad_controller_cradle.scad",
+        "mw211_underdesk_6channel_cable_comb.scad"
+      ],
+      "path": "models/mw211-gaming-desk-dual-headset-controller-and-underdesk-cable-comb-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black PLA-CF / Cyber Cyan PETG-HF / Stealth Grey PLA+ / Neon Violet PETG"
+    },
+    {
+      "num": 212,
+      "code": "MW212",
+      "slug": "mw212-sewing-craft-magnetic-bobbin-thread-spool-and-scissor-organizer-box",
+      "title": "Sewing & Craft Magnetic Bobbin Tray, Stepped Thread Spool Dock & Scissor Organizer Box",
+      "category": "Sewing, Quilting & Craft Studio -> Modular Bobbin, Thread & Shears Systems",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw212_fabric_scissor_seam_ripper_box.scad",
+        "mw212_magnetic_bobbin_well_tray.scad",
+        "mw212_stepped_thread_spool_peg_dock.scad"
+      ],
+      "path": "models/mw212-sewing-craft-magnetic-bobbin-thread-spool-and-scissor-organizer-box",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Warm Ivory PLA+ / Dusty Rose Matte PLA / Sage Green PETG-HF / Silk Champagne PLA"
     }
   ]
 }
