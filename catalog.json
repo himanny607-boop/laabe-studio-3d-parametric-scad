@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 200,
-  "totalScadFiles": 570,
+  "totalModelSets": 203,
+  "totalScadFiles": 579,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3177,6 +3177,54 @@
       ],
       "path": "models/mw200-200th-edition-ultimate-gridfinity-5x4-creator-command-station-master-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Obsidian Matte Black PETG-CF / Silk Antique Gold PLA+ Accent / Bambu PETG-HF / ASA"
+    },
+    {
+      "num": 201,
+      "code": "MW201",
+      "slug": "mw201-garage-bike-helmet-cycling-glasses-and-pump-wallmount-rack",
+      "title": "Garage Bike Helmet, Cycling Glasses & Pump Wall-Mount Rack Suite",
+      "category": "Garage & Sports Organization -> Cycling Gear & Bike Helmet Wall Racks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw201_bike_pump_barrel_clamp_and_co2_caddy.scad",
+        "mw201_cycling_glasses_computer_gloves_wall_dock.scad",
+        "mw201_garage_bike_helmet_wall_cradle_bracket.scad"
+      ],
+      "path": "models/mw201-garage-bike-helmet-cycling-glasses-and-pump-wallmount-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Carbon PETG-CF / Bambu PETG-HF / ASA (Garage Heat-Safe) / PLA+"
+    },
+    {
+      "num": 202,
+      "code": "MW202",
+      "slug": "mw202-homeoffice-foldflat-smartphone-tablet-magsafe-stand-and-pen-dock",
+      "title": "Home Office Fold-Flat Smartphone, Tablet MagSafe Stand & Pen Dock Suite",
+      "category": "Home Office & Desk Setup -> Smartphone Stands, Tablet Cradles & Pen Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw202_foldflat_magsafe_smartphone_stand_base.scad",
+        "mw202_foldflat_tablet_multiangle_support_cradle.scad",
+        "mw202_stylus_apple_pencil_and_pen_dock_tray.scad"
+      ],
+      "path": "models/mw202-homeoffice-foldflat-smartphone-tablet-magsafe-stand-and-pen-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Warm Stone Matte PLA / Bambu PETG-HF / Silk Titanium PLA"
+    },
+    {
+      "num": 203,
+      "code": "MW203",
+      "slug": "mw203-undercabinet-kitchen-foil-plasticwrap-and-trashbag-roll-dispenser",
+      "title": "Under-Cabinet Kitchen Foil, Plastic Wrap & Trash-Bag Roll Dispenser Suite",
+      "category": "Kitchen & Pantry Organization -> Under-Cabinet Wrap & Bag Dispensers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw203_undercabinet_foil_plasticwrap_twin_cradle.scad",
+        "mw203_undercabinet_mount_rail_and_clip_caddy.scad",
+        "mw203_undercabinet_trashbag_roll_dispenser_bay.scad"
+      ],
+      "path": "models/mw203-undercabinet-kitchen-foil-plasticwrap-and-trashbag-roll-dispenser",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Food-Safe Matte White PETG / Warm Ivory PLA+ / Sage Green Matte PLA / Bambu PETG-HF"
     }
   ]
 }
