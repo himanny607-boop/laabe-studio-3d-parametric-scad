@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 215,
-  "totalScadFiles": 615,
+  "totalModelSets": 218,
+  "totalScadFiles": 624,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3417,6 +3417,54 @@
       ],
       "path": "models/mw215-bathroom-vanity-electric-toothbrush-razor-and-skincare-riser-tray",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PETG-HF / Sage Mist PETG / Warm Limestone Matte PLA / Slate Blue PETG"
+    },
+    {
+      "num": 216,
+      "code": "MW216",
+      "slug": "mw216-guitar-music-studio-pick-tray-capo-hook-and-patchcable-wall-dock",
+      "title": "Guitar & Music Studio 5-Gauge Pick/Slide Tray, Capo Dock & 6-Slot Patch Cable Wall Rack",
+      "category": "Music & Recording Studio -> Guitar Accessories, Capo Mounts & Patch Cable Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw216_capo_tuner_wall_studio_dock.scad",
+        "mw216_guitar_pick_slide_tray_caddy.scad",
+        "mw216_patch_cable_comb_rack_dock.scad"
+      ],
+      "path": "models/mw216-guitar-music-studio-pick-tray-capo-hook-and-patchcable-wall-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Stealth Black PLA+ / Warm Mahogany Wood-Fill PLA / Amber Gold Silk PLA / Graphite PETG-HF"
+    },
+    {
+      "num": 217,
+      "code": "MW217",
+      "slug": "mw217-indoor-plant-selfwatering-mosspole-clip-and-seed-starter-tray-kit",
+      "title": "Indoor Plant Self-Watering Reservoir Saucer, Moss Pole Clip Caddy & 6-Cell Seed Starter Kit",
+      "category": "Home & Garden -> Indoor Plant Care, Self-Watering Saucers & Propagation Kits",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw217_moss_pole_stem_clip_caddy.scad",
+        "mw217_seed_starter_6cell_nursery_tray.scad",
+        "mw217_self_watering_reservoir_saucer.scad"
+      ],
+      "path": "models/mw217-indoor-plant-selfwatering-mosspole-clip-and-seed-starter-tray-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Terracotta Matte PLA / Sage Green PETG-HF / Matte Botanical Olive PETG / Warm Sandstone PLA+"
+    },
+    {
+      "num": 218,
+      "code": "MW218",
+      "slug": "mw218-car-center-console-coin-sunglasses-card-and-usbc-cable-organizer",
+      "title": "Car Center Console 4-Coin/Card Tray, Anti-Rattle Sunglasses Cradle & USB-C Cable Hub Dock",
+      "category": "Automotive & Travel -> Car Center Console, Sunglasses & USB-C Cable Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw218_car_console_coin_card_tray.scad",
+        "mw218_sunglasses_visor_console_cradle.scad",
+        "mw218_usbc_cable_route_hub_dock.scad"
+      ],
+      "path": "models/mw218-car-center-console-coin-sunglasses-card-and-usbc-cable-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black ASA (Heat-Resistant) / Carbon Fiber PETG-CF / Graphite ABS / Midnight Grey PETG-HF"
     }
   ]
 }
