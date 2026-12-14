@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 265,
-  "totalScadFiles": 765,
+  "totalModelSets": 268,
+  "totalScadFiles": 774,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4216,6 +4216,54 @@
         "MW265_03_Ziploc_Box_Slide_Rail_And_Cross_Brace.scad"
       ],
       "path": "models/mw265-under-cabinet-kitchen-foil-parchment-paper-and-ziploc-bag-dispenser-bracket-set",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 266,
+      "code": "MW266",
+      "slug": "mw266-gridfinity-soldering-flux-wick-tweezers-and-smd-component-carousel-tray",
+      "title": "Gridfinity Soldering Flux, Wick, Tweezers & SMD Component Carousel Tray (Zero-Support)",
+      "category": "Electronics & Workbench -> Gridfinity Soldering & Microcontroller Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW266_01_Gridfinity_4x2_Flux_And_Wick_Base_Block.scad",
+        "MW266_02_Precision_Tweezer_And_Solder_Spool_Riser_Insert.scad",
+        "MW266_03_SMD_8Pocket_Carousel_Lid_And_Divider_Ring.scad"
+      ],
+      "path": "models/mw266-gridfinity-soldering-flux-wick-tweezers-and-smd-component-carousel-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 267,
+      "code": "MW267",
+      "slug": "mw267-airpods-max-and-over-ear-studio-headphone-desk-arch-stand-with-usbc-cable-catch",
+      "title": "AirPods Max & Over-Ear Studio Headphone Desk Arch Stand with USB-C Cable Catch",
+      "category": "Gaming & Desk Accessories -> Under-Desk Headphone & Dual Controller Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW267_01_Weighted_Desk_Base_With_USBC_Routing_Channel.scad",
+        "MW267_02_Contoured_Headband_Arch_Tower_Twin_Post.scad",
+        "MW267_03_SnapIn_Silicone_Cradle_Saddle_And_Cable_Catch.scad"
+      ],
+      "path": "models/mw267-airpods-max-and-over-ear-studio-headphone-desk-arch-stand-with-usbc-cable-catch",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 268,
+      "code": "MW268",
+      "slug": "mw268-modular-coffee-bean-dosing-cup-wdt-needle-tool-and-portafilter-58mm-wall-holder",
+      "title": "Modular Coffee Bean Dosing Cup, WDT Needle Tool & Portafilter 58mm Wall Holder (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW268_01_Portafilter_58mm_Twin_Ear_Wall_Cradle.scad",
+        "MW268_02_WDT_Needle_Tool_Stand_And_Dosing_Cup_Sleeve.scad",
+        "MW268_03_Drip_Catch_Base_Tray_And_French_Cleat_Rail.scad"
+      ],
+      "path": "models/mw268-modular-coffee-bean-dosing-cup-wdt-needle-tool-and-portafilter-58mm-wall-holder",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
