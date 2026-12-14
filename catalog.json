@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 268,
-  "totalScadFiles": 774,
+  "totalModelSets": 271,
+  "totalScadFiles": 783,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4264,6 +4264,54 @@
         "MW268_03_Drip_Catch_Base_Tray_And_French_Cleat_Rail.scad"
       ],
       "path": "models/mw268-modular-coffee-bean-dosing-cup-wdt-needle-tool-and-portafilter-58mm-wall-holder",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 269,
+      "code": "MW269",
+      "slug": "mw269-modular-bathroom-toothbrush-electric-razor-and-skincare-bottle-countertop-caddy",
+      "title": "Modular Bathroom Toothbrush, Electric Razor & Skincare Bottle Countertop Caddy (Drain-Slot, Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW269_01_Toothbrush_And_Electric_Razor_Drain_Tower.scad",
+        "MW269_02_Skincare_Pump_Bottle_Tiered_Cradle.scad",
+        "MW269_03_Slotted_Drip_Tray_And_Dovetail_Base.scad"
+      ],
+      "path": "models/mw269-modular-bathroom-toothbrush-electric-razor-and-skincare-bottle-countertop-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 270,
+      "code": "MW270",
+      "slug": "mw270-gridfinity-usbc-hub-nvme-ssd-enclosure-and-sd-card-reader-creator-workstation-bin",
+      "title": "Gridfinity USB-C Hub, NVMe SSD Enclosure & SD Card Reader Creator Workstation Bin",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW270_01_Gridfinity_4x2_USBC_Hub_And_NVMe_Dock.scad",
+        "MW270_02_Gridfinity_2x2_SD_CFexpress_Card_Rack.scad",
+        "MW270_03_Gridfinity_Cable_Pass_And_Thunderbolt_Guide.scad"
+      ],
+      "path": "models/mw270-gridfinity-usbc-hub-nvme-ssd-enclosure-and-sd-card-reader-creator-workstation-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 271,
+      "code": "MW271",
+      "slug": "mw271-minimalist-desk-cable-spine-clip-power-strip-bracket-and-surge-protector-under-mount-kit",
+      "title": "Minimalist Desk Cable Spine Clip, Power Strip Bracket & Surge Protector Under-Mount Kit",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW271_01_Power_Strip_Slide_In_UnderDesk_Cradle.scad",
+        "MW271_02_Standing_Desk_Cable_Spine_Clip_Rail.scad",
+        "MW271_03_Brick_PSU_Retainer_And_Desk_Edge_Guide.scad"
+      ],
+      "path": "models/mw271-minimalist-desk-cable-spine-clip-power-strip-bracket-and-surge-protector-under-mount-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
