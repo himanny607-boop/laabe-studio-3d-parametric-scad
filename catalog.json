@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 277,
-  "totalScadFiles": 801,
+  "totalModelSets": 280,
+  "totalScadFiles": 810,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4408,6 +4408,54 @@
         "MW277_03_Interlocking_3_Tier_Angled_Spice_Jar_Drawer_Divider.scad"
       ],
       "path": "models/mw277-modular-kitchen-knife-block-insert-measuring-spoon-rack-and-spice-drawer-divider",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 278,
+      "code": "MW278",
+      "slug": "mw278-gridfinity-precision-watchmaker-eyeglass-repair-and-micro-screwdriver-organizer-bin",
+      "title": "Gridfinity Precision Watchmaker, Eyeglass Repair & Micro-Screwdriver Organizer Bin (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW278_01_Gridfinity_3x2_Watchmaker_Micro_Screwdriver_7_Slot_Cradle.scad",
+        "MW278_02_Precision_Eyeglass_Nosepad_And_Springbar_4_Bay_Tray.scad",
+        "MW278_03_Tweezers_Caseback_Opener_And_Movement_Cushion_Dock.scad"
+      ],
+      "path": "models/mw278-gridfinity-precision-watchmaker-eyeglass-repair-and-micro-screwdriver-organizer-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 279,
+      "code": "MW279",
+      "slug": "mw279-modular-under-shelf-wine-glass-espresso-mug-and-coffee-filter-wall-rack",
+      "title": "Modular Under-Shelf Wine Glass, Espresso Mug & Coffee Filter Wall Rack",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW279_01_Under_Shelf_Dual_Stemware_Wine_Glass_Slide_Rail.scad",
+        "MW279_02_Modular_Espresso_Demitasse_Mug_3_Hook_Wall_Bar.scad",
+        "MW279_03_V60_Aeropress_Paper_Coffee_Filter_U_Holder.scad"
+      ],
+      "path": "models/mw279-modular-under-shelf-wine-glass-espresso-mug-and-coffee-filter-wall-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 280,
+      "code": "MW280",
+      "slug": "mw280-280th-edition-desktop-studio-monitor-acoustic-isolation-wedge-and-dac-stand",
+      "title": "Desktop Studio Monitor Acoustic Isolation Wedge & DAC/Audio-Interface Stand (280th Edition)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW280_01_10_Degree_Studio_Monitor_Acoustic_Isolation_Wedge_Left.scad",
+        "MW280_02_10_Degree_Studio_Monitor_Acoustic_Isolation_Wedge_Right.scad",
+        "MW280_03_Desktop_DAC_Audio_Interface_Ventilated_Riser_Stand.scad"
+      ],
+      "path": "models/mw280-280th-edition-desktop-studio-monitor-acoustic-isolation-wedge-and-dac-stand",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
