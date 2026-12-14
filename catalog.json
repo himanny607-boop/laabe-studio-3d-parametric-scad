@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 247,
-  "totalScadFiles": 711,
+  "totalModelSets": 250,
+  "totalScadFiles": 720,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3928,6 +3928,54 @@
         "MW247_03_Expandable_Pantry_Locking_Spacer_Bar.scad"
       ],
       "path": "models/mw247-kitchen-spice-jar-and-pantry-magnetic-lid-organizer-tiered-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 248,
+      "code": "MW248",
+      "slug": "mw248-ipad-pro-and-wacom-drawing-tablet-ergonomic-5angle-collapsible-desk-stand",
+      "title": "iPad Pro & Wacom Drawing Tablet Ergonomic 5-Angle Collapsible Desk Stand (Zero-Support)",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW248_01_Ergonomic_5Angle_Collapsible_Main_Cradle.scad",
+        "MW248_02_Dual_Notched_Stepped_Support_Arm_Pair.scad",
+        "MW248_03_Apple_Pencil_And_Wacom_Stylus_Side_Dock.scad"
+      ],
+      "path": "models/mw248-ipad-pro-and-wacom-drawing-tablet-ergonomic-5angle-collapsible-desk-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 249,
+      "code": "MW249",
+      "slug": "mw249-gridfinity-metric-and-imperial-socket-wrench-precision-screwdriver-bit-organizer-pro",
+      "title": "Gridfinity Metric & Imperial Socket Wrench + Precision Screwdriver Bit Organizer Pro",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW249_01_Gridfinity_4x3_Metric_Imperial_Socket_Tray.scad",
+        "MW249_02_Gridfinity_3x2_Precision_4mm_And_1_4_Hex_Bit_Block.scad",
+        "MW249_03_Ratchet_Handle_And_Extension_Bar_Cradle_Module.scad"
+      ],
+      "path": "models/mw249-gridfinity-metric-and-imperial-socket-wrench-precision-screwdriver-bit-organizer-pro",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 250,
+      "code": "MW250",
+      "slug": "mw250-250th-edition-all-in-one-creator-command-center-dock-mac-mini-m4-magsafe-sd-ssd-pen",
+      "title": "250th Edition All-in-One Creator Command Center Dock (Mac Mini M4 + MagSafe + SD/SSD + Pen Vault)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW250_01_Mac_Mini_M4_Thermal_Airflow_Main_Dock_Chassis.scad",
+        "MW250_02_Angled_MagSafe_Stand_And_NVMe_SSD_Bay_Wing.scad",
+        "MW250_03_SD_MicroSD_CFexpress_And_Creator_Pen_Vault_Module.scad"
+      ],
+      "path": "models/mw250-250th-edition-all-in-one-creator-command-center-dock-mac-mini-m4-magsafe-sd-ssd-pen",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
