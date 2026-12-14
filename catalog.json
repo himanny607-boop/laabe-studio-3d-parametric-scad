@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 212,
-  "totalScadFiles": 606,
+  "totalModelSets": 215,
+  "totalScadFiles": 615,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3369,6 +3369,54 @@
       ],
       "path": "models/mw212-sewing-craft-magnetic-bobbin-thread-spool-and-scissor-organizer-box",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Warm Ivory PLA+ / Dusty Rose Matte PLA / Sage Green PETG-HF / Silk Champagne PLA"
+    },
+    {
+      "num": 213,
+      "code": "MW213",
+      "slug": "mw213-espresso-coffee-bar-portafilter-tamper-wdt-and-puckscreen-station",
+      "title": "Espresso Coffee Bar Portafilter Tamping Cradle, 58mm Tamper/WDT Dock & Puck Screen Station",
+      "category": "Kitchen, Coffee Bar & Espresso -> 58mm Portafilter, Tamper & WDT Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw213_portafilter_tamping_cradle_base.scad",
+        "mw213_puck_screen_dosing_ring_tray.scad",
+        "mw213_tamper_distributor_wdt_dock.scad"
+      ],
+      "path": "models/mw213-espresso-coffee-bar-portafilter-tamper-wdt-and-puckscreen-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Walnut Wood-Fill PLA / Matte Espresso Brown PLA+ / Matte Charcoal PETG-HF / Matte Cream PLA"
+    },
+    {
+      "num": 214,
+      "code": "MW214",
+      "slug": "mw214-photography-camera-lens-cap-sdcard-and-battery-charger-desk-dock",
+      "title": "Photography Camera Battery Charger Dock, SD/CFexpress Card Vault & Lens Cap Filter Stand",
+      "category": "Photography & Creator Studio -> Camera Battery, Memory Card & Filter Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw214_camera_battery_charger_desk_dock.scad",
+        "mw214_lens_cap_filter_rear_cap_stand.scad",
+        "mw214_sd_cfexpress_memory_card_vault.scad"
+      ],
+      "path": "models/mw214-photography-camera-lens-cap-sdcard-and-battery-charger-desk-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Stealth Black PLA+ / Graphite PETG-HF / Leica Red Accent PLA / Titanium Grey ABS"
+    },
+    {
+      "num": 215,
+      "code": "MW215",
+      "slug": "mw215-bathroom-vanity-electric-toothbrush-razor-and-skincare-riser-tray",
+      "title": "Bathroom Vanity Electric Toothbrush Caddy, Safety Razor Dock & Fluted Skincare Riser Tray",
+      "category": "Home & Bathroom Vanity -> Electric Toothbrush, Razor & Skincare Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw215_electric_toothbrush_head_caddy.scad",
+        "mw215_safety_razor_shave_brush_dock.scad",
+        "mw215_skincare_serum_bottle_riser_tray.scad"
+      ],
+      "path": "models/mw215-bathroom-vanity-electric-toothbrush-razor-and-skincare-riser-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PETG-HF / Sage Mist PETG / Warm Limestone Matte PLA / Slate Blue PETG"
     }
   ]
 }

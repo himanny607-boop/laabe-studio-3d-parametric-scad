@@ -1,21 +1,24 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-212%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-212-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-606%20.scad%20Files-10e898?style=for-the-badge)](#complete-212-set-parametric-scad-index)
-[![600+ SCAD Milestone](https://img.shields.io/badge/Milestone-212%20Sets%20%2F%20606%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--212-sets--606-scad-sources-mw210mw212--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-215%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-215-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-615%20.scad%20Files-10e898?style=for-the-badge)](#complete-215-set-parametric-scad-index)
+[![600+ SCAD Milestone](https://img.shields.io/badge/Milestone-215%20Sets%20%2F%20615%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--215-sets--615-scad-sources-mw213mw215--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **212 Non-Exclusive model sets** (**606 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **215 Non-Exclusive model sets** (**615 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 212 Sets / 606 `.scad` Sources (`MW210`–`MW212` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 215 Sets / 615 `.scad` Sources (`MW213`–`MW215` + `MW200` Flagship)
 
-Smashing past the historic **600+ `.scad` Source Milestone** in **Wave-84** with **`MW210` Camping & RV Modular Spice Jar Rack, Flashlight Holster & Carabiner Wall Caddy**, **`MW211` Gaming Desk Dual Headset Stand, Gamepad Controller Cradle & Under-Desk Cable Comb Kit**, and **`MW212` Sewing & Craft Magnetic Bobbin Tray, Stepped Thread Spool Dock & Scissor Organizer Box**, alongside **`MW201`–`MW209`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Expanding beyond our historic **600+ `.scad` Source Milestone** in **Wave-85** (**215 Sets / 615 `.scad` Sources**) with **`MW213` Espresso Coffee Bar Portafilter Tamping Cradle, 58mm Tamper/WDT Dock & Puck Screen Station**, **`MW214` Photography Camera Battery Charger Dock, SD/CFexpress Card Vault & Lens Cap Filter Stand**, and **`MW215` Bathroom Vanity Electric Toothbrush Caddy, Safety Razor Dock & Fluted Skincare Riser Tray**, alongside **`MW201`–`MW212`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW213`** | [Espresso Coffee Bar Portafilter Tamping Cradle, 58mm Tamper/WDT Dock & Puck Screen Station](models/mw213-espresso-coffee-bar-portafilter-tamper-wdt-and-puckscreen-station/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW214`** | [Photography Camera Battery Charger Dock, SD/CFexpress Card Vault & Lens Cap Filter Stand](models/mw214-photography-camera-lens-cap-sdcard-and-battery-charger-desk-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW215`** | [Bathroom Vanity Electric Toothbrush Caddy, Safety Razor Dock & Fluted Skincare Riser Tray](models/mw215-bathroom-vanity-electric-toothbrush-razor-and-skincare-riser-tray/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW210`** | [Camping & RV Modular Spice Jar Rack, Flashlight Holster & Carabiner Wall Caddy](models/mw210-camping-rv-modular-spice-jar-flashlight-and-carabiner-wall-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW211`** | [Gaming Desk Dual Headset Stand, Gamepad Controller Cradle & Under-Desk Cable Comb Kit](models/mw211-gaming-desk-dual-headset-controller-and-underdesk-cable-comb-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW212`** | [Sewing & Craft Magnetic Bobbin Tray, Stepped Thread Spool Dock & Scissor Organizer Box](models/mw212-sewing-craft-magnetic-bobbin-thread-spool-and-scissor-organizer-box/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
@@ -124,7 +127,7 @@ done
 
 All **212** model sets (`MW01`–`MW212`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 212-Set Parametric `.scad` Index
+## Complete 215-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -340,6 +343,9 @@ All **212** model sets (`MW01`–`MW212`) in this repository are published by **
 | `MW210` | [Camping & RV Modular Spice Jar Rack, Flashlight Holster & Carabiner Wall Caddy](models/mw210-camping-rv-modular-spice-jar-flashlight-and-carabiner-wall-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Olive Drab PETG-HF / Matte Black ASA / Coyote Tan PLA+ / Carbon-Fiber PETG |
 | `MW211` | [Gaming Desk Dual Headset Stand, Gamepad Controller Cradle & Under-Desk Cable Comb Kit](models/mw211-gaming-desk-dual-headset-controller-and-underdesk-cable-comb-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black PLA-CF / Cyber Cyan PETG-HF / Stealth Grey PLA+ / Neon Violet PETG |
 | `MW212` | [Sewing & Craft Magnetic Bobbin Tray, Stepped Thread Spool Dock & Scissor Organizer Box](models/mw212-sewing-craft-magnetic-bobbin-thread-spool-and-scissor-organizer-box/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Warm Ivory PLA+ / Dusty Rose Matte PLA / Sage Green PETG-HF / Silk Champagne PLA |
+| `MW213` | [Espresso Coffee Bar Portafilter Tamping Cradle, 58mm Tamper/WDT Dock & Puck Screen Station](models/mw213-espresso-coffee-bar-portafilter-tamper-wdt-and-puckscreen-station/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Walnut Wood-Fill PLA / Matte Espresso Brown PLA+ / Matte Charcoal PETG-HF / Matte Cream PLA |
+| `MW214` | [Photography Camera Battery Charger Dock, SD/CFexpress Card Vault & Lens Cap Filter Stand](models/mw214-photography-camera-lens-cap-sdcard-and-battery-charger-desk-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Stealth Black PLA+ / Graphite PETG-HF / Leica Red Accent PLA / Titanium Grey ABS |
+| `MW215` | [Bathroom Vanity Electric Toothbrush Caddy, Safety Razor Dock & Fluted Skincare Riser Tray](models/mw215-bathroom-vanity-electric-toothbrush-razor-and-skincare-riser-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PETG-HF / Sage Mist PETG / Warm Limestone Matte PLA / Slate Blue PETG |
 
 ## License
 
