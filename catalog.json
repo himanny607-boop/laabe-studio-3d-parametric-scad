@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 229,
-  "totalScadFiles": 657,
+  "totalModelSets": 232,
+  "totalScadFiles": 666,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3641,6 +3641,54 @@
       ],
       "path": "models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | ASA (UV-Resistant) / PETG / PLA+"
+    },
+    {
+      "num": 230,
+      "code": "MW230",
+      "slug": "mw230-230th-edition-3d-printer-nozzle-hexkey-tweezers-and-buildplate-dock",
+      "title": "230th Edition 3D Printer Nozzle, Hex-Key, Tweezers & Dual PEI Build-Plate Dock",
+      "category": "3D Printing Accessories -> Maker Workbench Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW230_01_Nozzle_Matrix_And_Hotend_Spares_Tray.scad",
+        "MW230_02_HexKey_Tweezers_And_FlushCutter_Dock.scad",
+        "MW230_03_Dual_PEI_BuildPlate_And_GlueStick_Stand.scad"
+      ],
+      "path": "models/mw230-230th-edition-3d-printer-nozzle-hexkey-tweezers-and-buildplate-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 231,
+      "code": "MW231",
+      "slug": "mw231-home-gym-resistance-band-wall-hook-jumprope-and-bottle-rack",
+      "title": "Home Gym Resistance-Band 4-Prong Wall Hook, Jump-Rope Cradle & Shaker Bottle Rack",
+      "category": "Home Gym & Fitness -> Wall Storage Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW231_01_Resistance_Band_4Prong_Wall_Mount_Hook.scad",
+        "MW231_02_Speed_JumpRope_Handle_And_Coil_Cradle.scad",
+        "MW231_03_Gym_Shaker_Bottle_And_Towel_Rack.scad"
+      ],
+      "path": "models/mw231-home-gym-resistance-band-wall-hook-jumprope-and-bottle-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (High Toughness) / PLA+ / ABS"
+    },
+    {
+      "num": 232,
+      "code": "MW232",
+      "slug": "mw232-music-vinyl-record-nowplaying-stand-stylus-brush-and-45rpm-adapter",
+      "title": "Music Vinyl Record Now-Playing LP Stand, Carbon Stylus Brush Dock & 45RPM Adapter Tray",
+      "category": "Music & Audio -> Vinyl Turntable Listening Corner",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW232_01_Vinyl_LP_NowPlaying_Angled_Display_Stand.scad",
+        "MW232_02_Carbon_Brush_And_Stylus_Gel_Cleaner_Dock.scad",
+        "MW232_03_Dual_45RPM_Spindle_Adapter_And_Level_Tray.scad"
+      ],
+      "path": "models/mw232-music-vinyl-record-nowplaying-stand-stylus-brush-and-45rpm-adapter",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / Wood-Fill PLA / PETG"
     }
   ]
 }

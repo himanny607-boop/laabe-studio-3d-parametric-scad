@@ -1,21 +1,24 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-229%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-229-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-657%20.scad%20Files-10e898?style=for-the-badge)](#complete-229-set-parametric-scad-index)
-[![229 Sets / 657 SCAD Milestone](https://img.shields.io/badge/Milestone-229%20Sets%20%2F%20657%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--229-sets--657-scad-sources-mw227mw229--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-232%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-232-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-666%20.scad%20Files-10e898?style=for-the-badge)](#complete-232-set-parametric-scad-index)
+[![232 Sets / 666 SCAD Milestone](https://img.shields.io/badge/Milestone-232%20Sets%20%2F%20666%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--232-sets--666-scad-sources-mw230mw232--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **229 Non-Exclusive model sets** (**657 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **232 Non-Exclusive model sets** (**666 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 229 Sets / 657 `.scad` Sources (`MW227`–`MW229` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 232 Sets / 666 `.scad` Sources (`MW230`–`MW232` + `MW200` Flagship)
 
-Shipping **Wave-90** (**229 Sets / 657 `.scad` Sources**) with **`MW227` Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit**, **`MW228` Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin**, and **`MW229` Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock**, alongside **`MW201`–`MW226`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Shipping **Wave-91** (**232 Sets / 666 `.scad` Sources**) with **`MW230` 230th Edition 3D Printer Nozzle, Hex-Key, Tweezers & Dual PEI Build-Plate Dock**, **`MW231` Home Gym Resistance-Band 4-Prong Wall Hook, Jump-Rope Cradle & Shaker Bottle Rack**, and **`MW232` Music Vinyl Record Now-Playing LP Stand, Carbon Stylus Brush Dock & 45RPM Adapter Tray**, alongside **`MW201`–`MW229`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW232`** | [Music Vinyl Record Now-Playing LP Stand, Carbon Stylus Brush Dock & 45RPM Adapter Tray](models/mw232-music-vinyl-record-nowplaying-stand-stylus-brush-and-45rpm-adapter/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW231`** | [Home Gym Resistance-Band 4-Prong Wall Hook, Jump-Rope Cradle & Shaker Bottle Rack](models/mw231-home-gym-resistance-band-wall-hook-jumprope-and-bottle-rack/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW230`** | [230th Edition 3D Printer Nozzle, Hex-Key, Tweezers & Dual PEI Build-Plate Dock](models/mw230-230th-edition-3d-printer-nozzle-hexkey-tweezers-and-buildplate-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW229`** | [Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock](models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW228`** | [Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin](models/mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW227`** | [Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit](models/mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
@@ -139,9 +142,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **229** model sets (`MW01`–`MW229`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **232** model sets (`MW01`–`MW232`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 229-Set Parametric `.scad` Index
+## Complete 232-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -374,6 +377,9 @@ All **229** model sets (`MW01`–`MW229`) in this repository are published by **
 | `MW227` | [Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit](models/mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte PLA / PLA+ / PETG |
 | `MW228` | [Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin](models/mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Moisture-Resistant) / PLA+ / ASA |
 | `MW229` | [Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock](models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / ASA (UV-Resistant) / PETG / PLA+ |
+| `MW230` | [230th Edition 3D Printer Nozzle, Hex-Key, Tweezers & Dual PEI Build-Plate Dock](models/mw230-230th-edition-3d-printer-nozzle-hexkey-tweezers-and-buildplate-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
+| `MW231` | [Home Gym Resistance-Band 4-Prong Wall Hook, Jump-Rope Cradle & Shaker Bottle Rack](models/mw231-home-gym-resistance-band-wall-hook-jumprope-and-bottle-rack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (High Toughness) / PLA+ / ABS |
+| `MW232` | [Music Vinyl Record Now-Playing LP Stand, Carbon Stylus Brush Dock & 45RPM Adapter Tray](models/mw232-music-vinyl-record-nowplaying-stand-stylus-brush-and-45rpm-adapter/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte PLA / Wood-Fill PLA / PETG |
 
 ## License
 
