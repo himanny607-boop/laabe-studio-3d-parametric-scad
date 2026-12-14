@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 307,
-  "totalScadFiles": 891,
+  "totalModelSets": 310,
+  "totalScadFiles": 900,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4888,6 +4888,54 @@
         "MW307_03_MagSafe_And_Transit_Card_Vertical_Pocket_Dock.scad"
       ],
       "path": "models/mw307-minimalist-entryway-key-hook-wallet-and-magsafe-transit-card-wall-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 308,
+      "code": "MW308",
+      "slug": "mw308-modular-gridfinity-watchmaker-screwdriver-springbar-and-lugtool-tray",
+      "title": "Modular Gridfinity Watchmaker Screwdriver, Spring-Bar & Lug-Tool Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW308_01_Gridfinity_2x3_Watchmaker_Precision_Screwdriver_Carousel_Base.scad",
+        "MW308_02_Spring_Bar_Fork_And_Pin_Pusher_Channel_Tray.scad",
+        "MW308_03_Watch_Case_Back_Opener_And_Lug_Tool_Bench_Cradle.scad"
+      ],
+      "path": "models/mw308-modular-gridfinity-watchmaker-screwdriver-springbar-and-lugtool-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 309,
+      "code": "MW309",
+      "slug": "mw309-under-cabinet-coffee-portafilter-wdt-needle-and-puckscreen-espresso-dock",
+      "title": "Under-Cabinet Coffee Portafilter, WDT Needle & Puck-Screen Espresso Dock (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW309_01_Under_Cabinet_58mm_Portafilter_Slide_Rail_Bracket.scad",
+        "MW309_02_WDT_Nine_Needle_Distributor_Magnetic_Stand_Sleeve.scad",
+        "MW309_03_Dual_Puck_Screen_And_Dosing_Funnel_Drain_Rack.scad"
+      ],
+      "path": "models/mw309-under-cabinet-coffee-portafilter-wdt-needle-and-puckscreen-espresso-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 310,
+      "code": "MW310",
+      "slug": "mw310-900scad-milestone-modular-homelab-10inch-minirack-raspberry-pi-switch-and-ssd-cage-kit",
+      "title": "Modular Home-Lab 10-Inch Mini-Rack Raspberry Pi, Switch & SSD Cage Kit (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW310_01_10Inch_MiniRack_1U_Dual_Raspberry_Pi_5_Ventilated_Faceplate_Tray.scad",
+        "MW310_02_10Inch_MiniRack_8Port_Managed_Switch_Snap_Cradle_Shelf.scad",
+        "MW310_03_Quad_2_5Inch_NVMe_SATA_SSD_HotSwap_Rail_Cage_Module.scad"
+      ],
+      "path": "models/mw310-900scad-milestone-modular-homelab-10inch-minirack-raspberry-pi-switch-and-ssd-cage-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
