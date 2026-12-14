@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 250,
-  "totalScadFiles": 720,
+  "totalModelSets": 253,
+  "totalScadFiles": 729,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3976,6 +3976,54 @@
         "MW250_03_SD_MicroSD_CFexpress_And_Creator_Pen_Vault_Module.scad"
       ],
       "path": "models/mw250-250th-edition-all-in-one-creator-command-center-dock-mac-mini-m4-magsafe-sd-ssd-pen",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 251,
+      "code": "MW251",
+      "slug": "mw251-bambu-lab-ams-lite-spool-desiccant-core-and-hygrometer-silica-dry-pod-kit",
+      "title": "Bambu Lab AMS Lite Spool Desiccant Core & Hygrometer Silica Dry-Pod Kit (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW251_01_AMS_Lite_Spool_Desiccant_Core_Cylinder.scad",
+        "MW251_02_Rectangular_Hygrometer_Front_Pod.scad",
+        "MW251_03_Silica_Funnel_Pour_Tray_And_Twist_Cap.scad"
+      ],
+      "path": "models/mw251-bambu-lab-ams-lite-spool-desiccant-core-and-hygrometer-silica-dry-pod-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 252,
+      "code": "MW252",
+      "slug": "mw252-under-monitor-soundbar-and-mac-studio-mini-m4-ventilation-riser-shelf",
+      "title": "Under-Monitor Soundbar & Mac Studio / Mini M4 Ventilation Riser Shelf (Modular)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW252_01_Mac_Studio_Mini_M4_Vented_Center_Bridge.scad",
+        "MW252_02_Under_Monitor_Soundbar_Modular_Wing.scad",
+        "MW252_03_Rear_Cable_Channel_And_MagSafe_Anchor_Bar.scad"
+      ],
+      "path": "models/mw252-under-monitor-soundbar-and-mac-studio-mini-m4-ventilation-riser-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 253,
+      "code": "MW253",
+      "slug": "mw253-board-game-card-deck-box-token-tray-and-dice-tower-magnetic-travel-kit",
+      "title": "Board Game Card Deck Box, Token Tray & Dice Tower Magnetic Travel Kit (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW253_01_Sleeved_100_Card_Deck_Box_Vault.scad",
+        "MW253_02_Four_Zone_Token_And_Counter_Tray.scad",
+        "MW253_03_Travel_Dice_Tower_And_Catch_Tray.scad"
+      ],
+      "path": "models/mw253-board-game-card-deck-box-token-tray-and-dice-tower-magnetic-travel-kit",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
