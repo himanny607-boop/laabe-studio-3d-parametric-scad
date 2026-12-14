@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 271,
-  "totalScadFiles": 783,
+  "totalModelSets": 274,
+  "totalScadFiles": 792,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4312,6 +4312,54 @@
         "MW271_03_Brick_PSU_Retainer_And_Desk_Edge_Guide.scad"
       ],
       "path": "models/mw271-minimalist-desk-cable-spine-clip-power-strip-bracket-and-surge-protector-under-mount-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 272,
+      "code": "MW272",
+      "slug": "mw272-gridfinity-battery-vault-aa-aaa-9v-18650-and-cr2032-coin-cell-tester-bin",
+      "title": "Gridfinity Battery Vault (AA, AAA, 9V, 18650 & CR2032 Coin Cell Tester Bin, Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW272_01_Gridfinity_2x3_AA_AAA_18650_Battery_Vault_Bin.scad",
+        "MW272_02_Gridfinity_1x2_9V_And_CR2032_Coin_Cell_Tray.scad",
+        "MW272_03_Gridfinity_1x1_Coin_Cell_Tester_Probe_Cradle.scad"
+      ],
+      "path": "models/mw272-gridfinity-battery-vault-aa-aaa-9v-18650-and-cr2032-coin-cell-tester-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 273,
+      "code": "MW273",
+      "slug": "mw273-ikea-skadis-pegboard-modular-game-controller-vr-headset-and-charging-cable-hooks",
+      "title": "IKEA Skadis Pegboard Modular Game Controller, VR Headset & Charging Cable Hooks",
+      "category": "Gaming & Desk Accessories -> Under-Desk Headphone & Dual Controller Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW273_01_Skadis_Dual_Prong_Game_Controller_Cradle.scad",
+        "MW273_02_Skadis_VR_Headset_Wide_Arch_Bracket.scad",
+        "MW273_03_Skadis_USBC_Charging_Cable_Comb_Hooks.scad"
+      ],
+      "path": "models/mw273-ikea-skadis-pegboard-modular-game-controller-vr-headset-and-charging-cable-hooks",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 274,
+      "code": "MW274",
+      "slug": "mw274-minimalist-desktop-business-card-sticky-note-and-magsafe-charging-dock-stand",
+      "title": "Minimalist Desktop Business Card, Sticky Note & MagSafe Charging Dock Stand",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW274_01_Minimalist_Business_Card_And_Pen_Slot_Dock.scad",
+        "MW274_02_3x3_Sticky_Note_Dispenser_Tray_Base.scad",
+        "MW274_03_MagSafe_56mm_Puck_60Deg_Desk_Dock.scad"
+      ],
+      "path": "models/mw274-minimalist-desktop-business-card-sticky-note-and-magsafe-charging-dock-stand",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
