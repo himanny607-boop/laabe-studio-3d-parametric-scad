@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 310,
-  "totalScadFiles": 900,
+  "totalModelSets": 313,
+  "totalScadFiles": 909,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4936,6 +4936,54 @@
         "MW310_03_Quad_2_5Inch_NVMe_SATA_SSD_HotSwap_Rail_Cage_Module.scad"
       ],
       "path": "models/mw310-900scad-milestone-modular-homelab-10inch-minirack-raspberry-pi-switch-and-ssd-cage-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 311,
+      "code": "MW311",
+      "slug": "mw311-modular-gridfinity-hair-clipper-guards-beard-trimmer-and-grooming-bathroom-organizer",
+      "title": "Modular Gridfinity Hair-Clipper Guards, Beard Trimmer & Grooming Bathroom Organizer",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW311_01_Gridfinity_4x2_Beard_Trimmer_And_Clipper_Body_Cradle_Dock.scad",
+        "MW311_02_Gridfinity_8Slot_Clipper_Guard_Comb_Rack_Stepped_Organizer.scad",
+        "MW311_03_Bathroom_Vanity_Razor_Brush_And_Scissors_Drain_Tray_Module.scad"
+      ],
+      "path": "models/mw311-modular-gridfinity-hair-clipper-guards-beard-trimmer-and-grooming-bathroom-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 312,
+      "code": "MW312",
+      "slug": "mw312-snap-fit-car-center-console-coin-sunglass-usbc-cable-and-toll-pass-caddy",
+      "title": "Snap-Fit Car Center-Console Coin, Sunglass, USB-C Cable & Toll-Pass Caddy",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW312_01_Car_Console_Quarter_Dime_Nickel_Coin_And_Toll_Pass_Tray.scad",
+        "MW312_02_Console_Snap_Fit_Sunglass_Arm_And_KeyFob_Channel_Cradle.scad",
+        "MW312_03_Dual_USBC_Cable_Retention_Clip_And_Adapter_Console_Bridge.scad"
+      ],
+      "path": "models/mw312-snap-fit-car-center-console-coin-sunglass-usbc-cable-and-toll-pass-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 313,
+      "code": "MW313",
+      "slug": "mw313-stackable-workshop-hex-key-torx-bit-and-precision-socket-rail-dock",
+      "title": "Stackable Workshop Hex-Key, Torx Bit & Precision Socket Rail Dock",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW313_01_Stackable_Metric_SAE_Hex_Key_L_Wrench_Stepped_Bench_Block.scad",
+        "MW313_02_24Bit_Torx_Hex_QuarterInch_Driver_Organizer_Rail_Tray.scad",
+        "MW313_03_Precision_1_4_And_3_8_Socket_Stackable_Locking_Dock_Base.scad"
+      ],
+      "path": "models/mw313-stackable-workshop-hex-key-torx-bit-and-precision-socket-rail-dock",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
