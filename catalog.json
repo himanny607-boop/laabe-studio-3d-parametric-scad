@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 304,
-  "totalScadFiles": 882,
+  "totalModelSets": 307,
+  "totalScadFiles": 891,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4840,6 +4840,54 @@
         "MW304_03_Triple_Scoop_Hex_Token_And_Meeple_Divider.scad"
       ],
       "path": "models/mw304-stackable-board-game-card-deck-dice-and-token-modular-tabletop-vault",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 305,
+      "code": "MW305",
+      "slug": "mw305-modular-gridfinity-paint-brush-miniature-painting-and-hobby-dropper-bottle-rack",
+      "title": "Modular Gridfinity Paint Brush, Miniature Painting & Hobby Dropper Bottle Rack (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW305_01_Gridfinity_3x2_Dropper_Bottle_Tiered_Rack.scad",
+        "MW305_02_Angled_Miniature_Paint_Brush_Rest_And_Water_Cup_Cradle.scad",
+        "MW305_03_Miniature_Painting_Drybrush_Palette_And_Sprue_Clipper_Tray.scad"
+      ],
+      "path": "models/mw305-modular-gridfinity-paint-brush-miniature-painting-and-hobby-dropper-bottle-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 306,
+      "code": "MW306",
+      "slug": "mw306-under-desk-dual-laptop-vertical-dock-power-brick-cradle-and-cable-tray",
+      "title": "Under-Desk Dual Laptop Vertical Dock, Power-Brick Cradle & Cable Tray (Zero-Support)",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW306_01_Under_Desk_Dual_Laptop_Vertical_Slot_Bracket.scad",
+        "MW306_02_Vented_GaN_Power_Brick_Under_Desk_Cradle.scad",
+        "MW306_03_Modular_J_Channel_Cable_Routing_Tray.scad"
+      ],
+      "path": "models/mw306-under-desk-dual-laptop-vertical-dock-power-brick-cradle-and-cable-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 307,
+      "code": "MW307",
+      "slug": "mw307-minimalist-entryway-key-hook-wallet-and-magsafe-transit-card-wall-shelf",
+      "title": "Minimalist Entryway Key-Hook, Wallet & MagSafe Transit-Card Wall Shelf (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW307_01_Minimalist_Entryway_Wallet_And_Sunglasses_Ledge_Shelf.scad",
+        "MW307_02_Four_Prong_Chamfered_Key_Hook_Rail_Module.scad",
+        "MW307_03_MagSafe_And_Transit_Card_Vertical_Pocket_Dock.scad"
+      ],
+      "path": "models/mw307-minimalist-entryway-key-hook-wallet-and-magsafe-transit-card-wall-shelf",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
