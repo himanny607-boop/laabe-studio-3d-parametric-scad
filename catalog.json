@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 259,
-  "totalScadFiles": 747,
+  "totalModelSets": 262,
+  "totalScadFiles": 756,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4120,6 +4120,54 @@
         "MW259_03_Nozzle_Wrench_PTFE_Cutter_And_Hex_Lid.scad"
       ],
       "path": "models/mw259-bambu-lab-filament-swatch-library-box-caliper-and-deburring-tool-maker-case",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 260,
+      "code": "MW260",
+      "slug": "mw260-gridfinity-cordless-drill-bit-hex-driver-and-magnetic-screw-bowl-garage-tray",
+      "title": "Gridfinity Cordless Drill Bit, Hex Driver & Magnetic Screw Bowl Garage Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW260_01_Gridfinity_3x2_Drill_Bit_Rack_Base.scad",
+        "MW260_02_Stepped_Hex_Driver_And_Socket_Insert.scad",
+        "MW260_03_Magnetic_Screw_Bowl_And_Fastener_Tray.scad"
+      ],
+      "path": "models/mw260-gridfinity-cordless-drill-bit-hex-driver-and-magnetic-screw-bowl-garage-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 261,
+      "code": "MW261",
+      "slug": "mw261-dual-monitor-desk-clamp-webcam-key-light-and-podcast-mic-cable-routing-mount",
+      "title": "Dual-Monitor Desk Clamp Webcam, Key-Light & Podcast Mic Cable Routing Mount",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW261_01_Heavy_Duty_Desk_Clamp_C_Frame.scad",
+        "MW261_02_Webcam_And_KeyLight_Riser_Collar.scad",
+        "MW261_03_XLR_USBC_Cable_Routing_Raceway_Clip.scad"
+      ],
+      "path": "models/mw261-dual-monitor-desk-clamp-webcam-key-light-and-podcast-mic-cable-routing-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 262,
+      "code": "MW262",
+      "slug": "mw262-minimalist-entryway-key-airtag-sunglasses-and-wallet-catch-all-wall-shelf",
+      "title": "Minimalist Entryway Key, AirTag, Sunglasses & Wallet Catch-All Wall Shelf (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW262_01_Entryway_CatchAll_Main_Wall_Shelf.scad",
+        "MW262_02_Sunglasses_And_AirTag_Velvet_Insert.scad",
+        "MW262_03_Key_Hook_Rail_And_Wallet_Divider.scad"
+      ],
+      "path": "models/mw262-minimalist-entryway-key-airtag-sunglasses-and-wallet-catch-all-wall-shelf",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
