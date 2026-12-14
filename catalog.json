@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 301,
-  "totalScadFiles": 873,
+  "totalModelSets": 304,
+  "totalScadFiles": 882,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4792,6 +4792,54 @@
         "MW301_03_Hex_Bit_Rail_And_Magnetic_Fastener_Shelf.scad"
       ],
       "path": "models/mw301-snap-fit-garage-pegboard-cordless-drill-battery-and-bit-rail-heavy-duty-holder",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 302,
+      "code": "MW302",
+      "slug": "mw302-modular-gridfinity-hobby-knife-scalpel-blade-and-craft-tweezers-safety-tray",
+      "title": "Modular Gridfinity Hobby Knife, Scalpel Blade & Craft Tweezers Safety Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW302_01_Gridfinity_2x4_Knife_And_Scalpel_Safety_Base.scad",
+        "MW302_02_Magnetic_Used_Blade_Disposal_Vault_Block.scad",
+        "MW302_03_Angled_Craft_Tweezers_And_Pick_Rack.scad"
+      ],
+      "path": "models/mw302-modular-gridfinity-hobby-knife-scalpel-blade-and-craft-tweezers-safety-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 303,
+      "code": "MW303",
+      "slug": "mw303-vertical-magsafe-iphone-apple-watch-and-airpods-minimalist-nightstand-dock",
+      "title": "Vertical MagSafe iPhone, Apple Watch & AirPods Minimalist Nightstand Dock (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW303_01_Weighted_MagSafe_Phone_Cradle_Chassis.scad",
+        "MW303_02_Apple_Watch_Puck_Cantilever_Dock_Wing.scad",
+        "MW303_03_AirPods_Recessed_Charging_Tray_And_Cable_Channel.scad"
+      ],
+      "path": "models/mw303-vertical-magsafe-iphone-apple-watch-and-airpods-minimalist-nightstand-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 304,
+      "code": "MW304",
+      "slug": "mw304-stackable-board-game-card-deck-dice-and-token-modular-tabletop-vault",
+      "title": "Stackable Board-Game Card Deck, Dice & Token Modular Tabletop Vault (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW304_01_Dual_Sleeved_Card_Deck_Tray_With_Thumb_Notch.scad",
+        "MW304_02_Polyhedral_Dice_Trough_And_Roller_Rim_Module.scad",
+        "MW304_03_Triple_Scoop_Hex_Token_And_Meeple_Divider.scad"
+      ],
+      "path": "models/mw304-stackable-board-game-card-deck-dice-and-token-modular-tabletop-vault",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
