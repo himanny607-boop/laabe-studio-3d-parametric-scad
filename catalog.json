@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 256,
-  "totalScadFiles": 738,
+  "totalModelSets": 259,
+  "totalScadFiles": 747,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4072,6 +4072,54 @@
         "MW256_03_Lead_Refill_Ink_Cartridge_Nib_Tray.scad"
       ],
       "path": "models/mw256-gridfinity-mechanical-pencil-fountain-pen-and-studio-stylus-tiered-display-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 257,
+      "code": "MW257",
+      "slug": "mw257-centennial-100th-edition-modular-magsafe-and-apple-watch-ultra-nightstand-valet-tray",
+      "title": "Centennial 100th Edition Modular MagSafe & Apple Watch Ultra Nightstand Valet Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW257_01_MagSafe_And_Watch_Ultra_Base_Dock.scad",
+        "MW257_02_Nightstand_Valet_Catchall_Tray.scad",
+        "MW257_03_AirPods_And_USBC_Cable_Channel_Bridge.scad"
+      ],
+      "path": "models/mw257-centennial-100th-edition-modular-magsafe-and-apple-watch-ultra-nightstand-valet-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 258,
+      "code": "MW258",
+      "slug": "mw258-home-gym-dumbbell-resistance-band-and-kettlebell-wall-accessory-peg-organizer",
+      "title": "Home Gym Dumbbell, Resistance Band & Kettlebell Wall Accessory Peg Organizer (Heavy-Duty)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW258_01_Heavy_Duty_Wall_Anchor_Rail_Base.scad",
+        "MW258_02_Resistance_Band_And_Jump_Rope_Hook_Bracket.scad",
+        "MW258_03_Kettlebell_Chalk_And_Collar_Clamp_Cradle.scad"
+      ],
+      "path": "models/mw258-home-gym-dumbbell-resistance-band-and-kettlebell-wall-accessory-peg-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 259,
+      "code": "MW259",
+      "slug": "mw259-bambu-lab-filament-swatch-library-box-caliper-and-deburring-tool-maker-case",
+      "title": "Bambu Lab Filament Swatch Library Box, Caliper & Deburring Tool Maker Case (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW259_01_Filament_Swatch_Library_Tray_Base.scad",
+        "MW259_02_Digital_Caliper_And_Deburring_Tool_Insert.scad",
+        "MW259_03_Nozzle_Wrench_PTFE_Cutter_And_Hex_Lid.scad"
+      ],
+      "path": "models/mw259-bambu-lab-filament-swatch-library-box-caliper-and-deburring-tool-maker-case",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]

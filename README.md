@@ -1,21 +1,24 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-241%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-256-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-693%20.scad%20Files-10e898?style=for-the-badge)](#complete-256-set-parametric-scad-index)
-[![241 Sets / 693 SCAD Milestone](https://img.shields.io/badge/Milestone-241%20Sets%20%2F%20693%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--256-sets--738-scad-sources-mw254mw256--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-241%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-259-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-693%20.scad%20Files-10e898?style=for-the-badge)](#complete-259-set-parametric-scad-index)
+[![241 Sets / 693 SCAD Milestone](https://img.shields.io/badge/Milestone-241%20Sets%20%2F%20693%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--259-sets--747-scad-sources-mw257mw259--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **256 Non-Exclusive model sets** (**738 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **259 Non-Exclusive model sets** (**747 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 256 Sets / 738 `.scad` Sources (`MW254`–`MW256` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 259 Sets / 747 `.scad` Sources (`MW257`–`MW259` + `MW200` Flagship)
 
-Shipping **Wave-99** (**256 Sets / 738 `.scad` Sources**) with Tier-1 Top-Search Kits **`MW239` Steam Deck OLED & Switch 2 Dual-Slot Cooling Dock Stand + 8-Game Cartridge Vault (Zero-Support)**, **`MW240` Creator Desk Vlogging Rig: DJI Osmo Pocket 3, SD Card & Battery Magnetic Dock**, and **`MW241` IKEA Alex Drawer Gridfinity Modular Cable, USB-C Adapter & Desk Tool Organizer Kit**, alongside **`MW201`–`MW238`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Shipping **Wave-100** (**259 Sets / 747 `.scad` Sources**) with Tier-1 Top-Search Kits **`MW239` Steam Deck OLED & Switch 2 Dual-Slot Cooling Dock Stand + 8-Game Cartridge Vault (Zero-Support)**, **`MW240` Creator Desk Vlogging Rig: DJI Osmo Pocket 3, SD Card & Battery Magnetic Dock**, and **`MW241` IKEA Alex Drawer Gridfinity Modular Cable, USB-C Adapter & Desk Tool Organizer Kit**, alongside **`MW201`–`MW238`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW259`** | [Bambu Lab Filament Swatch Library Box, Caliper & Deburring Tool Maker Case (Zero-Support)](models/mw259-bambu-lab-filament-swatch-library-box-caliper-and-deburring-tool-maker-case/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$6.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW258`** | [Home Gym Dumbbell, Resistance Band & Kettlebell Wall Accessory Peg Organizer (Heavy-Duty)](models/mw258-home-gym-dumbbell-resistance-band-and-kettlebell-wall-accessory-peg-organizer/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$8.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW257`** | [Centennial 100th Edition Modular MagSafe & Apple Watch Ultra Nightstand Valet Tray (Zero-Support)](models/mw257-centennial-100th-edition-modular-magsafe-and-apple-watch-ultra-nightstand-valet-tray/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$7.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW256`** | [Gridfinity Mechanical Pencil, Fountain Pen & Studio Stylus Tiered Display Caddy](models/mw256-gridfinity-mechanical-pencil-fountain-pen-and-studio-stylus-tiered-display-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$6.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW255`** | [Modular Wall-Mounted Bike Helmet, Gloves & Cycling Computer Garage Rack (Zero-Support)](models/mw255-modular-wall-mounted-bike-helmet-gloves-and-cycling-computer-garage-rack/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$8.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW254`** | [Sony A7/ZV-E10 & Canon R5 Camera Lens Cap, Battery & CFexpress Card Desk Dock (Zero-Support)](models/mw254-sony-a7-zve10-and-canon-r5-camera-lens-cap-battery-and-cfexpress-card-desk-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$7.99`) →**](https://cults3d.com/@laabestudio) |
@@ -166,9 +169,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **256** model sets (`MW01`–`MW256`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **259** model sets (`MW01`–`MW259`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 256-Set Parametric `.scad` Index
+## Complete 259-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -428,6 +431,9 @@ All **256** model sets (`MW01`–`MW256`) in this repository are published by **
 | `MW254` | [Sony A7/ZV-E10 & Canon R5 Camera Lens Cap, Battery & CFexpress Card Desk Dock (Zero-Support)](models/mw254-sony-a7-zve10-and-canon-r5-camera-lens-cap-battery-and-cfexpress-card-desk-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
 | `MW255` | [Modular Wall-Mounted Bike Helmet, Gloves & Cycling Computer Garage Rack (Zero-Support)](models/mw255-modular-wall-mounted-bike-helmet-gloves-and-cycling-computer-garage-rack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
 | `MW256` | [Gridfinity Mechanical Pencil, Fountain Pen & Studio Stylus Tiered Display Caddy](models/mw256-gridfinity-mechanical-pencil-fountain-pen-and-studio-stylus-tiered-display-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
+| `MW257` | [Centennial 100th Edition Modular MagSafe & Apple Watch Ultra Nightstand Valet Tray (Zero-Support)](models/mw257-centennial-100th-edition-modular-magsafe-and-apple-watch-ultra-nightstand-valet-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
+| `MW258` | [Home Gym Dumbbell, Resistance Band & Kettlebell Wall Accessory Peg Organizer (Heavy-Duty)](models/mw258-home-gym-dumbbell-resistance-band-and-kettlebell-wall-accessory-peg-organizer/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
+| `MW259` | [Bambu Lab Filament Swatch Library Box, Caliper & Deburring Tool Maker Case (Zero-Support)](models/mw259-bambu-lab-filament-swatch-library-box-caliper-and-deburring-tool-maker-case/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / PETG / ABS/ASA |
 
 ## License
 
