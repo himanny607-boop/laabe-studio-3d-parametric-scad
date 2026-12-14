@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 286,
-  "totalScadFiles": 828,
+  "totalModelSets": 289,
+  "totalScadFiles": 837,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4552,6 +4552,54 @@
         "MW286_03_Power_Brick_And_Surge_Strip_Rail_Mount.scad"
       ],
       "path": "models/mw286-modular-home-office-desk-under-drawer-cable-net-clip-and-usbc-hub-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 287,
+      "code": "MW287",
+      "slug": "mw287-gridfinity-gopro-action-camera-mounts-microsd-and-spare-battery-adventure-box",
+      "title": "Gridfinity GoPro, Action Camera Mounts, MicroSD & Spare Battery Adventure Box (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW287_01_Gridfinity_GoPro_Hero_And_Thumb_Screw_Base_Bin.scad",
+        "MW287_02_MicroSD_And_Enduro_Battery_Slide_Insert.scad",
+        "MW287_03_Action_Cam_Quick_Release_Buckle_Lid_Tray.scad"
+      ],
+      "path": "models/mw287-gridfinity-gopro-action-camera-mounts-microsd-and-spare-battery-adventure-box",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 288,
+      "code": "MW288",
+      "slug": "mw288-under-desk-sliding-laptop-tray-and-vertical-macbook-air-pro-cooling-bracket",
+      "title": "Under-Desk Sliding Laptop Tray & Vertical MacBook Air/Pro Cooling Bracket",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW288_01_Under_Desk_Sliding_Laptop_Rail_Channel.scad",
+        "MW288_02_Vertical_MacBook_Air_Pro_Cooling_Cradle.scad",
+        "MW288_03_MagSafe_And_Thunderbolt_Rear_Cable_Stop.scad"
+      ],
+      "path": "models/mw288-under-desk-sliding-laptop-tray-and-vertical-macbook-air-pro-cooling-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 289,
+      "code": "MW289",
+      "slug": "mw289-minimalist-nursery-desk-wet-wipe-tissue-box-and-lip-balm-side-caddy",
+      "title": "Minimalist Nursery / Desk Wet-Wipe, Tissue Box & Lip-Balm Side Caddy (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW289_01_Minimalist_Wet_Wipe_And_Tissue_Main_Housing.scad",
+        "MW289_02_Clip_On_Lip_Balm_And_Cream_Tube_Side_Caddy.scad",
+        "MW289_03_Weighted_One_Hand_Pull_Dispenser_Top_Plate.scad"
+      ],
+      "path": "models/mw289-minimalist-nursery-desk-wet-wipe-tissue-box-and-lip-balm-side-caddy",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
