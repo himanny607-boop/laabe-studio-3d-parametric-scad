@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 262,
-  "totalScadFiles": 756,
+  "totalModelSets": 265,
+  "totalScadFiles": 765,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4168,6 +4168,54 @@
         "MW262_03_Key_Hook_Rail_And_Wallet_Divider.scad"
       ],
       "path": "models/mw262-minimalist-entryway-key-airtag-sunglasses-and-wallet-catch-all-wall-shelf",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 263,
+      "code": "MW263",
+      "slug": "mw263-car-center-console-magsafe-phone-mount-sunglasses-clip-and-coin-tray-organizer",
+      "title": "Car Center Console MagSafe Phone Mount, Sunglasses Clip & Coin Tray Organizer (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW263_01_Center_Console_Tray_And_Coin_Base.scad",
+        "MW263_02_MagSafe_Puck_Angled_Arm_Tower.scad",
+        "MW263_03_Dual_Sunglasses_Clip_And_Card_Divider.scad"
+      ],
+      "path": "models/mw263-car-center-console-magsafe-phone-mount-sunglasses-clip-and-coin-tray-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 264,
+      "code": "MW264",
+      "slug": "mw264-modular-hobby-paint-bottle-citadel-vallejo-and-brush-tiered-stadium-rack",
+      "title": "Modular Hobby Paint Bottle (Citadel/Vallejo) & Brush Tiered Stadium Rack (Snap-Fit)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW264_01_3Tier_Stadium_Paint_Step_Chassis.scad",
+        "MW264_02_Brush_And_Hobby_Knife_Snap_Rail.scad",
+        "MW264_03_Interlocking_Dovetail_Side_Wing_Spacer.scad"
+      ],
+      "path": "models/mw264-modular-hobby-paint-bottle-citadel-vallejo-and-brush-tiered-stadium-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 265,
+      "code": "MW265",
+      "slug": "mw265-under-cabinet-kitchen-foil-parchment-paper-and-ziploc-bag-dispenser-bracket-set",
+      "title": "Under-Cabinet Kitchen Foil, Parchment Paper & Ziploc Bag Dispenser Bracket Set (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW265_01_Under_Cabinet_Roll_Cradle_Left_Bracket.scad",
+        "MW265_02_Under_Cabinet_Roll_Cradle_Right_Bracket.scad",
+        "MW265_03_Ziploc_Box_Slide_Rail_And_Cross_Brace.scad"
+      ],
+      "path": "models/mw265-under-cabinet-kitchen-foil-parchment-paper-and-ziploc-bag-dispenser-bracket-set",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
