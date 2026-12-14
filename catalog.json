@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 223,
-  "totalScadFiles": 639,
+  "totalModelSets": 226,
+  "totalScadFiles": 648,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3545,6 +3545,54 @@
       ],
       "path": "models/mw223-travel-luggage-tech-cable-adapter-sim-pin-and-airtag-case",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Travel Impact) / PLA+ / ABS"
+    },
+    {
+      "num": 224,
+      "code": "MW224",
+      "slug": "mw224-kitchen-drawer-modular-knife-block-spice-rail-and-utensil-divider",
+      "title": "Kitchen Drawer Modular Knife Block, Spice Rail & Utensil Divider",
+      "category": "Home & Kitchen -> Drawer Organizers, Knife & Spice Storage",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW224_01_InDrawer_Stepped_Chef_Knife_Block.scad",
+        "MW224_02_Angled_Spice_Jar_Display_Rail.scad",
+        "MW224_03_Modular_Flatware_Utensil_Divider_Tray.scad"
+      ],
+      "path": "models/mw224-kitchen-drawer-modular-knife-block-spice-rail-and-utensil-divider",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Food-Safe Wipeable & Heat Resistant) / PLA+ / ABS / ASA"
+    },
+    {
+      "num": 225,
+      "code": "MW225",
+      "slug": "mw225-pet-care-raised-bowl-clip-leash-wall-hook-and-treat-scoop-kit",
+      "title": "Pet Care Raised Bowl Clip, Leash Wall Hook & Treat Scoop Kit",
+      "category": "Pets & Animals -> Dog & Cat Care, Feeding & Entryway Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW225_01_Raised_Pet_Bowl_AntiSlip_Cradle_Clip.scad",
+        "MW225_02_Entryway_Leash_Collar_And_WasteBag_Wall_Dock.scad",
+        "MW225_03_Portion_Control_Pet_Treat_Scoop_And_Bag_Clip.scad"
+      ],
+      "path": "models/mw225-pet-care-raised-bowl-clip-leash-wall-hook-and-treat-scoop-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Washable & Chew-Tough Recommended) / PLA+ / TPU Feet Optional"
+    },
+    {
+      "num": 226,
+      "code": "MW226",
+      "slug": "mw226-hobby-miniatures-paint-bottle-tier-brush-rack-and-parts-sorter-tray",
+      "title": "Hobby Miniatures Paint Bottle Tier, Brush Rack & Parts Sorter Tray",
+      "category": "Art & Hobby -> Miniature Painting & Scale Model Workbench Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW226_01_2Tier_Dropper_Paint_Bottle_Stadium_Rack.scad",
+        "MW226_02_Miniature_Detail_Brush_And_Tool_Cradle.scad",
+        "MW226_03_Sprue_Bits_Magnet_And_Decal_Parts_Sorter.scad"
+      ],
+      "path": "models/mw226-hobby-miniatures-paint-bottle-tier-brush-rack-and-parts-sorter-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA (High-Contrast Bench Look) / PETG / ABS"
     }
   ]
 }
