@@ -1,21 +1,23 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-218%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-218-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-624%20.scad%20Files-10e898?style=for-the-badge)](#complete-218-set-parametric-scad-index)
-[![600+ SCAD Milestone](https://img.shields.io/badge/Milestone-218%20Sets%20%2F%20624%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--218-sets--624-scad-sources-mw216mw218--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-220%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-220-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-630%20.scad%20Files-10e898?style=for-the-badge)](#complete-220-set-parametric-scad-index)
+[![220 Sets / 630 SCAD Milestone](https://img.shields.io/badge/Milestone-220%20Sets%20%2F%20630%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--220-sets--630-scad-sources-mw219mw220--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **218 Non-Exclusive model sets** (**624 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **220 Non-Exclusive model sets** (**630 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 218 Sets / 624 `.scad` Sources (`MW216`–`MW218` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 220 Sets / 630 `.scad` Sources (`MW219`–`MW220` + `MW200` Flagship)
 
-Expanding beyond our historic **600+ `.scad` Source Milestone** in **Wave-86** (**218 Sets / 624 `.scad` Sources**) with **`MW216` Guitar & Music Studio 5-Gauge Pick/Slide Tray, Capo Dock & 6-Slot Patch Cable Wall Rack**, **`MW217` Indoor Plant Self-Watering Reservoir Saucer, Moss Pole Clip Caddy & 6-Cell Seed Starter Kit**, and **`MW218` Car Center Console 4-Coin/Card Tray, Anti-Rattle Sunglasses Cradle & USB-C Cable Hub Dock**, alongside **`MW201`–`MW215`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Celebrating our **220-Set / 630 `.scad` Source Milestone** in **Wave-87** (**220 Sets / 630 `.scad` Sources**) with **`MW219` Cycling Bike Helmet Wall Hook, Multi-Tool & Tube Repair Caddy** and our milestone flagship **`MW220` 220th Edition Modular Smart-Home Router, Modem & UPS Wall Shelf Kit**, alongside **`MW201`–`MW218`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW220`** | [220th Edition Modular Smart-Home Router, Modem & UPS Wall Shelf Kit](models/mw220-220th-edition-modular-smarthome-router-modem-and-ups-wall-shelf-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW219`** | [Cycling Bike Helmet Wall Hook, Multi-Tool & Tube Repair Caddy](models/mw219-cycling-bike-helmet-wall-hook-multitool-and-tube-repair-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW216`** | [Guitar & Music Studio 5-Gauge Pick/Slide Tray, Capo Dock & 6-Slot Patch Cable Wall Rack](models/mw216-guitar-music-studio-pick-tray-capo-hook-and-patchcable-wall-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW217`** | [Indoor Plant Self-Watering Reservoir Saucer, Moss Pole Clip Caddy & 6-Cell Seed Starter Kit](models/mw217-indoor-plant-selfwatering-mosspole-clip-and-seed-starter-tray-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW218`** | [Car Center Console 4-Coin/Card Tray, Anti-Rattle Sunglasses Cradle & USB-C Cable Hub Dock](models/mw218-car-center-console-coin-sunglasses-card-and-usbc-cable-organizer/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -128,9 +130,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **218** model sets (`MW01`–`MW218`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **220** model sets (`MW01`–`MW220`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 218-Set Parametric `.scad` Index
+## Complete 220-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -352,6 +354,8 @@ All **218** model sets (`MW01`–`MW218`) in this repository are published by **
 | `MW216` | [Guitar & Music Studio 5-Gauge Pick/Slide Tray, Capo Dock & 6-Slot Patch Cable Wall Rack](models/mw216-guitar-music-studio-pick-tray-capo-hook-and-patchcable-wall-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Stealth Black PLA+ / Warm Mahogany Wood-Fill PLA / Amber Gold Silk PLA / Graphite PETG-HF |
 | `MW217` | [Indoor Plant Self-Watering Reservoir Saucer, Moss Pole Clip Caddy & 6-Cell Seed Starter Kit](models/mw217-indoor-plant-selfwatering-mosspole-clip-and-seed-starter-tray-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Terracotta Matte PLA / Sage Green PETG-HF / Matte Botanical Olive PETG / Warm Sandstone PLA+ |
 | `MW218` | [Car Center Console 4-Coin/Card Tray, Anti-Rattle Sunglasses Cradle & USB-C Cable Hub Dock](models/mw218-car-center-console-coin-sunglasses-card-and-usbc-cable-organizer/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Black ASA (Heat-Resistant) / Carbon Fiber PETG-CF / Graphite ABS / Midnight Grey PETG-HF |
+| `MW219` | [Cycling Bike Helmet Wall Hook, Multi-Tool & Tube Repair Caddy](models/mw219-cycling-bike-helmet-wall-hook-multitool-and-tube-repair-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Recommended for Garage Load) / PLA+ / ASA |
+| `MW220` | [220th Edition Modular Smart-Home Router, Modem & UPS Wall Shelf Kit](models/mw220-220th-edition-modular-smarthome-router-modem-and-ups-wall-shelf-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Recommended for Warm Networking Gear) / ABS / ASA / PLA+ |
 
 ## License
 

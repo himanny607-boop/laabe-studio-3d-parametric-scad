@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 218,
-  "totalScadFiles": 624,
+  "totalModelSets": 220,
+  "totalScadFiles": 630,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3465,6 +3465,38 @@
       ],
       "path": "models/mw218-car-center-console-coin-sunglasses-card-and-usbc-cable-organizer",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Black ASA (Heat-Resistant) / Carbon Fiber PETG-CF / Graphite ABS / Midnight Grey PETG-HF"
+    },
+    {
+      "num": 219,
+      "code": "MW219",
+      "slug": "mw219-cycling-bike-helmet-wall-hook-multitool-and-tube-repair-caddy",
+      "title": "Cycling Bike Helmet Wall Hook, Multi-Tool & Tube Repair Caddy",
+      "category": "Sports & Outdoors -> Cycling, Bike Helmet Wall Hooks & Garage Repair Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW219_01_Helmet_Arch_Wall_Hook_Mount.scad",
+        "MW219_02_MultiTool_CO2_And_Lever_Caddy.scad",
+        "MW219_03_Spare_Tube_Patch_And_Valve_Tray.scad"
+      ],
+      "path": "models/mw219-cycling-bike-helmet-wall-hook-multitool-and-tube-repair-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Garage Load) / PLA+ / ASA"
+    },
+    {
+      "num": 220,
+      "code": "MW220",
+      "slug": "mw220-220th-edition-modular-smarthome-router-modem-and-ups-wall-shelf-kit",
+      "title": "220th Edition Modular Smart-Home Router, Modem & UPS Wall Shelf Kit",
+      "category": "Household & Smart Home -> Wi-Fi 7 Router Shelves, Modem Wall Mounts & Mini UPS Cradles",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW220_01_Router_Modem_Ventilated_Wall_Shelf.scad",
+        "MW220_02_Mini_UPS_Power_Brick_Cradle.scad",
+        "MW220_03_Ethernet_Fiber_Patch_Cable_Spine.scad"
+      ],
+      "path": "models/mw220-220th-edition-modular-smarthome-router-modem-and-ups-wall-shelf-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Recommended for Warm Networking Gear) / ABS / ASA / PLA+"
     }
   ]
 }
