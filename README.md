@@ -1,21 +1,24 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-226%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-226-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-648%20.scad%20Files-10e898?style=for-the-badge)](#complete-226-set-parametric-scad-index)
-[![226 Sets / 648 SCAD Milestone](https://img.shields.io/badge/Milestone-226%20Sets%20%2F%20648%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--226-sets--648-scad-sources-mw224mw226--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-229%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-229-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-657%20.scad%20Files-10e898?style=for-the-badge)](#complete-229-set-parametric-scad-index)
+[![229 Sets / 657 SCAD Milestone](https://img.shields.io/badge/Milestone-229%20Sets%20%2F%20657%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--229-sets--657-scad-sources-mw227mw229--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **226 Non-Exclusive model sets** (**648 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — crossing our historic **600+ `.scad` Source Milestone** — containing all **229 Non-Exclusive model sets** (**657 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 226 Sets / 648 `.scad` Sources (`MW224`–`MW226` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 229 Sets / 657 `.scad` Sources (`MW227`–`MW229` + `MW200` Flagship)
 
-Shipping **Wave-89** (**226 Sets / 648 `.scad` Sources**) with **`MW224` Kitchen Drawer Modular Knife Block, Spice Rail & Utensil Divider**, **`MW225` Pet Care Raised Bowl Clip, Leash Wall Hook & Treat Scoop Kit**, and **`MW226` Hobby Miniatures Paint Bottle Tier, Brush Rack & Parts Sorter Tray**, alongside **`MW201`–`MW223`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Shipping **Wave-90** (**229 Sets / 657 `.scad` Sources**) with **`MW227` Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit**, **`MW228` Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin**, and **`MW229` Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock**, alongside **`MW201`–`MW226`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW229`** | [Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock](models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW228`** | [Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin](models/mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW227`** | [Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit](models/mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW226`** | [Hobby Miniatures Paint Bottle Tier, Brush Rack & Parts Sorter Tray](models/mw226-hobby-miniatures-paint-bottle-tier-brush-rack-and-parts-sorter-tray/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW225`** | [Pet Care Raised Bowl Clip, Leash Wall Hook & Treat Scoop Kit](models/mw225-pet-care-raised-bowl-clip-leash-wall-hook-and-treat-scoop-kit/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW224`** | [Kitchen Drawer Modular Knife Block, Spice Rail & Utensil Divider](models/mw224-kitchen-drawer-modular-knife-block-spice-rail-and-utensil-divider/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -136,9 +139,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **226** model sets (`MW01`–`MW226`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **229** model sets (`MW01`–`MW229`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 226-Set Parametric `.scad` Index
+## Complete 229-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -368,6 +371,9 @@ All **226** model sets (`MW01`–`MW226`) in this repository are published by **
 | `MW224` | [Kitchen Drawer Modular Knife Block, Spice Rail & Utensil Divider](models/mw224-kitchen-drawer-modular-knife-block-spice-rail-and-utensil-divider/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Food-Safe Wipeable & Heat Resistant) / PLA+ / ABS / ASA |
 | `MW225` | [Pet Care Raised Bowl Clip, Leash Wall Hook & Treat Scoop Kit](models/mw225-pet-care-raised-bowl-clip-leash-wall-hook-and-treat-scoop-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Washable & Chew-Tough Recommended) / PLA+ / TPU Feet Optional |
 | `MW226` | [Hobby Miniatures Paint Bottle Tier, Brush Rack & Parts Sorter Tray](models/mw226-hobby-miniatures-paint-bottle-tier-brush-rack-and-parts-sorter-tray/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PLA+ / Matte PLA (High-Contrast Bench Look) / PETG / ABS |
+| `MW227` | [Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit](models/mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte PLA / PLA+ / PETG |
+| `MW228` | [Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin](models/mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin/) | 3 | 0.20mm / 20% Gyroid / Support-Free / PETG (Moisture-Resistant) / PLA+ / ASA |
+| `MW229` | [Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock](models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / ASA (UV-Resistant) / PETG / PLA+ |
 
 ## License
 

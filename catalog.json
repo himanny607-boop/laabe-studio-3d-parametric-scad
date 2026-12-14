@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 226,
-  "totalScadFiles": 648,
+  "totalModelSets": 229,
+  "totalScadFiles": 657,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3593,6 +3593,54 @@
       ],
       "path": "models/mw226-hobby-miniatures-paint-bottle-tier-brush-rack-and-parts-sorter-tray",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / Matte PLA (High-Contrast Bench Look) / PETG / ABS"
+    },
+    {
+      "num": 227,
+      "code": "MW227",
+      "slug": "mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit",
+      "title": "Home Office Webcam & Ring-Light Monitor Mount + Mic Boom Cable Clip Kit",
+      "category": "Home Office -> Streaming & Creator Desk Accessories",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW227_01_Monitor_Top_Webcam_And_RingLight_Cradle.scad",
+        "MW227_02_Mic_Boom_Arm_Snap_Cable_Clip_Rail.scad",
+        "MW227_03_Desk_Edge_Stream_Dock_And_Cap_Tray.scad"
+      ],
+      "path": "models/mw227-homeoffice-webcam-ringlight-mount-and-mic-boom-cable-clip-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PLA+ / PETG"
+    },
+    {
+      "num": 228,
+      "code": "MW228",
+      "slug": "mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin",
+      "title": "Laundry Room Detergent Drip Cup Catcher, Dryer-Sheet Dispenser & Lint Bin",
+      "category": "Household -> Laundry Room Organization & Utility",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW228_01_Detergent_Spout_Drip_Cup_Catcher_Tray.scad",
+        "MW228_02_Dryer_Sheet_Dispenser_Box_Open_Slot.scad",
+        "MW228_03_Compact_Magnetic_Lint_And_Pod_Catch_Bin.scad"
+      ],
+      "path": "models/mw228-laundry-room-detergent-cup-catcher-dryersheet-box-and-lint-bin",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Moisture-Resistant) / PLA+ / ASA"
+    },
+    {
+      "num": 229,
+      "code": "MW229",
+      "slug": "mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock",
+      "title": "Outdoor Garden Hose & Nozzle Hook, 6-Slot Seed Packet File & Pruner Dock",
+      "category": "Outdoor & Garden -> Shed Tool Organization",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW229_01_HeavyDuty_Garden_Hose_And_Nozzle_Wall_Hook.scad",
+        "MW229_02_Seed_Packet_6Slot_Index_File_Box.scad",
+        "MW229_03_Bypass_Pruner_Shears_And_Twine_Dock.scad"
+      ],
+      "path": "models/mw229-outdoor-garden-hose-nozzle-hook-seed-packet-file-and-pruner-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | ASA (UV-Resistant) / PETG / PLA+"
     }
   ]
 }
