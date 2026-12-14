@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 253,
-  "totalScadFiles": 729,
+  "totalModelSets": 256,
+  "totalScadFiles": 738,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4024,6 +4024,54 @@
         "MW253_03_Travel_Dice_Tower_And_Catch_Tray.scad"
       ],
       "path": "models/mw253-board-game-card-deck-box-token-tray-and-dice-tower-magnetic-travel-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 254,
+      "code": "MW254",
+      "slug": "mw254-sony-a7-zve10-and-canon-r5-camera-lens-cap-battery-and-cfexpress-card-desk-dock",
+      "title": "Sony A7/ZV-E10 & Canon R5 Camera Lens Cap, Battery & CFexpress Card Desk Dock (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW254_01_Camera_Body_And_Lens_Cap_Bay.scad",
+        "MW254_02_NPFZ100_LPE6NH_Dual_Battery_Dock.scad",
+        "MW254_03_CFexpress_TypeAB_And_SD_Card_Vault.scad"
+      ],
+      "path": "models/mw254-sony-a7-zve10-and-canon-r5-camera-lens-cap-battery-and-cfexpress-card-desk-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 255,
+      "code": "MW255",
+      "slug": "mw255-modular-wall-mounted-bike-helmet-gloves-and-cycling-computer-garage-rack",
+      "title": "Modular Wall-Mounted Bike Helmet, Gloves & Cycling Computer Garage Rack (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW255_01_Helmet_Cradle_Wall_Bracket_Base.scad",
+        "MW255_02_Cycling_Gloves_And_Glasses_Vent_Tray.scad",
+        "MW255_03_Garmin_Wahoo_Computer_And_Key_Dock.scad"
+      ],
+      "path": "models/mw255-modular-wall-mounted-bike-helmet-gloves-and-cycling-computer-garage-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 256,
+      "code": "MW256",
+      "slug": "mw256-gridfinity-mechanical-pencil-fountain-pen-and-studio-stylus-tiered-display-caddy",
+      "title": "Gridfinity Mechanical Pencil, Fountain Pen & Studio Stylus Tiered Display Caddy",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW256_01_Gridfinity_3x2_Tiered_Pen_Stand_Base.scad",
+        "MW256_02_Fountain_Pen_And_Stylus_Step_Block.scad",
+        "MW256_03_Lead_Refill_Ink_Cartridge_Nib_Tray.scad"
+      ],
+      "path": "models/mw256-gridfinity-mechanical-pencil-fountain-pen-and-studio-stylus-tiered-display-caddy",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
