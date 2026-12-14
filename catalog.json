@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 274,
-  "totalScadFiles": 792,
+  "totalModelSets": 277,
+  "totalScadFiles": 801,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4360,6 +4360,54 @@
         "MW274_03_MagSafe_56mm_Puck_60Deg_Desk_Dock.scad"
       ],
       "path": "models/mw274-minimalist-desktop-business-card-sticky-note-and-magsafe-charging-dock-stand",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 275,
+      "code": "MW275",
+      "slug": "mw275-gridfinity-soldering-station-multimeter-probe-and-breadboard-prototyping-dock",
+      "title": "Gridfinity Soldering Station, Multimeter Probe & Breadboard Prototyping Dock (Zero-Support)",
+      "category": "Electronics & Workbench -> Gridfinity Soldering & Microcontroller Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW275_01_Gridfinity_Pinecil_TS101_Soldering_Iron_And_Brass_Wool_Cradle.scad",
+        "MW275_02_Gridfinity_Multimeter_Lead_And_Banana_Probe_Organizer_Block.scad",
+        "MW275_03_830_Point_Breadboard_And_Jumper_Wire_Prototyping_Dock.scad"
+      ],
+      "path": "models/mw275-gridfinity-soldering-station-multimeter-probe-and-breadboard-prototyping-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 276,
+      "code": "MW276",
+      "slug": "mw276-apple-tv-4k-mini-pc-and-fiber-router-ventilated-behind-tv-wall-mount-bracket",
+      "title": "Apple TV 4K, Mini PC & Fiber Router Ventilated Behind-TV Wall Mount Bracket",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW276_01_Apple_TV_4K_Gen3_Ventilated_Slide_In_VESA_Wall_Cradle.scad",
+        "MW276_02_Mac_Mini_NUC_125mm_Low_Profile_Airflow_Bracket.scad",
+        "MW276_03_Fiber_ONT_Router_And_Brick_PSU_Cable_Strain_Relief_Mount.scad"
+      ],
+      "path": "models/mw276-apple-tv-4k-mini-pc-and-fiber-router-ventilated-behind-tv-wall-mount-bracket",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 277,
+      "code": "MW277",
+      "slug": "mw277-modular-kitchen-knife-block-insert-measuring-spoon-rack-and-spice-drawer-divider",
+      "title": "Modular Kitchen Knife Block Insert, Measuring Spoon Rack & Spice Drawer Divider",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW277_01_In_Drawer_7_Slot_Chef_And_Paring_Knife_Organizer_Block.scad",
+        "MW277_02_Stepped_Magnetic_Measuring_Spoon_And_Cup_Drawer_Rack.scad",
+        "MW277_03_Interlocking_3_Tier_Angled_Spice_Jar_Drawer_Divider.scad"
+      ],
+      "path": "models/mw277-modular-kitchen-knife-block-insert-measuring-spoon-rack-and-spice-drawer-divider",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
