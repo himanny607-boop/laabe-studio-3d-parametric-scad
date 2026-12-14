@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 235,
-  "totalScadFiles": 675,
+  "totalModelSets": 238,
+  "totalScadFiles": 684,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3737,6 +3737,54 @@
       ],
       "path": "models/mw235-ikea-skadis-pegboard-pro-creator-ssd-sdcard-and-calipers-holders",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PETG / PLA+"
+    },
+    {
+      "num": 236,
+      "code": "MW236",
+      "slug": "mw236-gridfinity-modular-mechanical-keyboard-switch-keycap-desk-organizer-pro",
+      "title": "Gridfinity Modular Mechanical Keyboard Switch, Keycap & Desk Tool Organizer Pro",
+      "category": "Desk Organization -> Gridfinity Modular System & Mechanical Keyboards",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW236_01_Gridfinity_3x2_MX_Switch_Tester_And_Lubing_Tray.scad",
+        "MW236_02_Gridfinity_3x2_Keycap_Puller_And_Stabilizer_Bin.scad",
+        "MW236_03_Gridfinity_4x2_Desk_HexDriver_Tweezers_Tool_Dock.scad"
+      ],
+      "path": "models/mw236-gridfinity-modular-mechanical-keyboard-switch-keycap-desk-organizer-pro",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 237,
+      "code": "MW237",
+      "slug": "mw237-apple-magsafe-3in1-bedside-charging-stand-zero-support",
+      "title": "Apple MagSafe 3-in-1 Bedside Charging Stand (iPhone + Watch + AirPods Zero-Support)",
+      "category": "Gadgets & Tech Accessories -> Apple MagSafe & Bedside Charging Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW237_01_MagSafe_15W_Angled_iPhone_Nightstand_Tower.scad",
+        "MW237_02_Apple_Watch_FastCharge_Puck_Cantilever_Arm.scad",
+        "MW237_03_AirPods_Wireless_Tray_And_Cable_Channel_Base.scad"
+      ],
+      "path": "models/mw237-apple-magsafe-3in1-bedside-charging-stand-zero-support",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 238,
+      "code": "MW238",
+      "slug": "mw238-minimalist-espresso-nespresso-vertuo-coffee-bar-pod-tamper-station",
+      "title": "Minimalist Espresso & Nespresso Vertuo Coffee Bar Pod + Tamper Station",
+      "category": "Kitchen & Home Bar -> Espresso & Nespresso Vertuo Coffee Accessories",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW238_01_Nespresso_Vertuo_12Pod_Gravity_Dispenser_Tray.scad",
+        "MW238_02_58mm_Espresso_Tamper_Distributor_And_PuckScreen_Dock.scad",
+        "MW238_03_Bottomless_Portafilter_Rest_And_WDT_Tool_Cradle.scad"
+      ],
+      "path": "models/mw238-minimalist-espresso-nespresso-vertuo-coffee-bar-pod-tamper-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
 }
