@@ -1,21 +1,24 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Model Sets](https://img.shields.io/badge/Model%20Sets-203%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-203-set-parametric-scad-index)
-[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-579%20.scad%20Files-10e898?style=for-the-badge)](#complete-203-set-parametric-scad-index)
-[![Double-Century Milestone](https://img.shields.io/badge/Milestone-203%20Sets%20%2F%20579%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--203-sets--579-scad-sources-mw201mw203--mw200-flagship)
+[![Model Sets](https://img.shields.io/badge/Model%20Sets-206%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-206-set-parametric-scad-index)
+[![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-588%20.scad%20Files-10e898?style=for-the-badge)](#complete-206-set-parametric-scad-index)
+[![Double-Century Milestone](https://img.shields.io/badge/Milestone-206%20Sets%20%2F%20588%20.scad-d4af37?style=for-the-badge)](#featured-2027-maker-drops--206-sets--588-scad-sources-mw204mw206--mw200-flagship)
 [![Cults3D Paid 3MF & Commercial Packs](https://img.shields.io/badge/Cults3D-.3MF%20%26%20Print--Farm%20License-ff4b7d?style=for-the-badge)](https://cults3d.com/@laabestudio)
 
-An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — containing all **203 Non-Exclusive model sets** (**579 individual `.scad` source files**!) engineered by **Laabe Studio**.
+An ultra-lightweight, **100% plain-text parametric OpenSCAD (`.scad`)** open-source 3D hardware model archive beyond our historic **200-Set Double-Century Milestone** — containing all **206 Non-Exclusive model sets** (**588 individual `.scad` source files**!) engineered by **Laabe Studio**.
 
 No bloated binary STL/3MF/ZIP archives — customize dimensions, clearances, wall thicknesses, or Gridfinity units directly in OpenSCAD, or grab our **slicer-ready, 100% support-free Bambu Studio `.3MF` plates, watertight STL sets & Commercial Print-Farm Resale Licenses** directly on **[Cults3D (`@laabestudio`)](https://cults3d.com/@laabestudio)**.
 
-## Featured 2027 Maker Drops — 203 Sets / 579 `.scad` Sources (`MW201`–`MW203` + `MW200` Flagship)
+## Featured 2027 Maker Drops — 206 Sets / 588 `.scad` Sources (`MW204`–`MW206` + `MW200` Flagship)
 
-Expanding past 200 sets with **`MW201` Garage Bike Helmet, Cycling Glasses & Pump Wall-Mount Rack**, **`MW202` Home Office Fold-Flat Smartphone/Tablet MagSafe Stand & Pen Dock**, and **`MW203` Under-Cabinet Kitchen Foil, Plastic Wrap & Trash-Bag Roll Dispenser**, alongside our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
+Celebrating the **Wave-82 75th Diamond Milestone** with **`MW204` Living Room TV Remote, Game Controller & Sofa-Arm Organizer Caddy**, **`MW205` Maker Soldering TS101/Pinecil, Brass Wool & Heat-Set Insert Station**, and **`MW206` Entryway Wall-Mount Key Rack, Mail Slot, Sunglasses & AirTag Dock**, alongside **`MW201`–`MW203`** and our Dark-Gold Flagship **`MW200` 200th Edition Ultimate Gridfinity 5x4 Creator Command Station Master Kit**! This open-source repository provides the **parametric `.scad` base scripts** for customization — get the **ready-to-slice, watertight, 100% support-free Bambu Studio `.3MF` plates, blueprints & Commercial Print-Farm License Certificate PDF** on our official **Cults3D** storefront (**https://cults3d.com/@laabestudio**):
 
 | Featured Drop | Open-Source `.scad` Directory | Paid Slicer-Ready `.3MF` & Commercial License Pack (Cults3D) |
 | :--- | :--- | :--- |
+| **`MW204`** | [Living Room TV Remote, Game Controller & Sofa-Arm Organizer Caddy Suite](models/mw204-livingroom-tv-remote-gamecontroller-and-sofaarm-organizer-caddy/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
+| **`MW205`** | [Maker Soldering TS101/Pinecil, Brass Wool & Heat-Set Insert Station Suite](models/mw205-maker-soldering-ts101-pinecil-brasswool-and-heatset-insert-station/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
+| **`MW206`** | [Entryway Wall-Mount Key Rack, Mail Slot, Sunglasses & AirTag Dock Suite](models/mw206-entryway-wallmount-keyrack-mailslot-sunglasses-and-airtag-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW201`** | [Garage Bike Helmet, Cycling Glasses & Pump Wall-Mount Rack Suite](models/mw201-garage-bike-helmet-cycling-glasses-and-pump-wallmount-rack/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.99`) →**](https://cults3d.com/@laabestudio) |
 | **`MW202`** | [Home Office Fold-Flat Smartphone, Tablet MagSafe Stand & Pen Dock Suite](models/mw202-homeoffice-foldflat-smartphone-tablet-magsafe-stand-and-pen-dock/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$4.49`) →**](https://cults3d.com/@laabestudio) |
 | **`MW203`** | [Under-Cabinet Kitchen Foil, Plastic Wrap & Trash-Bag Roll Dispenser Suite](models/mw203-undercabinet-kitchen-foil-plasticwrap-and-trashbag-roll-dispenser/) | [**Get Support-Free `.3MF` + Watertight STL Pack on Cults3D (`$5.49`) →**](https://cults3d.com/@laabestudio) |
@@ -81,7 +84,7 @@ Building a homelab or engineering workstation? Explore **Laabe Studio's** flagsh
 - **Printables 3D Model Profile (Pre-Rendered STL/3MF Ready to Slice):** https://www.printables.com/@LaabeStudio_5824288/models
 - **Official Brand Portal (316 Free Tools & 141 Live Stripe Checkouts):** https://laabe-studio.pages.dev/
 - **GitHub Pages Site Mirror (316 Free Browser Tools Hub):** https://himanny607-boop.github.io/laabe-studio-site/tools/
-- **Cyber-Noir Detective Arcade (71 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **Cyber-Noir Detective Arcade (75 Offline HTML5 Games & Previewers):** https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ## Recommended Baseline Print Profile
 
@@ -113,9 +116,9 @@ done
 
 ## Non-Exclusive Open-Source License Notice
 
-All **193** model sets (`MW01`–`MW193`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
+All **206** model sets (`MW01`–`MW206`) in this repository are published by **Laabe Studio** under **Non-Exclusive** distribution terms (MIT License for the `.scad` source scripts). You are free to inspect, customize parameters, print for personal or workshop use, and build derivatives with attribution. For ready-to-slice Bambu Studio `.3MF` plates and official **Commercial Print-Farm Physical Resale License Certificates** (`MW163`), visit **https://cults3d.com/@laabestudio**.
 
-## Complete 203-Set Parametric `.scad` Index
+## Complete 206-Set Parametric `.scad` Index
 
 | ID | Model Set (OpenSCAD Source Directory) | `.scad` Files | Print Parameters Summary |
 | :--- | :--- | :---: | :--- |
@@ -322,6 +325,10 @@ All **193** model sets (`MW01`–`MW193`) in this repository are published by **
 | `MW201` | [Garage Bike Helmet, Cycling Glasses & Pump Wall-Mount Rack Suite](models/mw201-garage-bike-helmet-cycling-glasses-and-pump-wallmount-rack/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Carbon PETG-CF / Bambu PETG-HF / ASA (Garage Heat-Safe) / PLA+ |
 | `MW202` | [Home Office Fold-Flat Smartphone, Tablet MagSafe Stand & Pen Dock Suite](models/mw202-homeoffice-foldflat-smartphone-tablet-magsafe-stand-and-pen-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Warm Stone Matte PLA / Bambu PETG-HF / Silk Titanium PLA |
 | `MW203` | [Under-Cabinet Kitchen Foil, Plastic Wrap & Trash-Bag Roll Dispenser Suite](models/mw203-undercabinet-kitchen-foil-plasticwrap-and-trashbag-roll-dispenser/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Food-Safe Matte White PETG / Warm Ivory PLA+ / Sage Green Matte PLA / Bambu PETG-HF |
+
+| `MW204` | [Living Room TV Remote, Game Controller & Sofa-Arm Organizer Caddy Suite](models/mw204-livingroom-tv-remote-gamecontroller-and-sofaarm-organizer-caddy/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte Charcoal PLA+ / Bambu PETG-HF / Wood-Fill Matte PLA / ASA |
+| `MW205` | [Maker Soldering TS101/Pinecil, Brass Wool & Heat-Set Insert Station Suite](models/mw205-maker-soldering-ts101-pinecil-brasswool-and-heatset-insert-station/) | 3 | 0.20mm / 20% Gyroid / Support-Free / High-Temp ASA (Heat-Safe) / Matte Carbon PETG-CF / Bambu PETG-HF / ABS |
+| `MW206` | [Entryway Wall-Mount Key Rack, Mail Slot, Sunglasses & AirTag Dock Suite](models/mw206-entryway-wallmount-keyrack-mailslot-sunglasses-and-airtag-dock/) | 3 | 0.20mm / 20% Gyroid / Support-Free / Matte White PLA+ / Matte Charcoal PETG-HF / Walnut Wood-PLA / ASA |
 
 ## License
 

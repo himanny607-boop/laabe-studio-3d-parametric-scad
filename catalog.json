@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 203,
-  "totalScadFiles": 579,
+  "totalModelSets": 206,
+  "totalScadFiles": 588,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3225,6 +3225,54 @@
       ],
       "path": "models/mw203-undercabinet-kitchen-foil-plasticwrap-and-trashbag-roll-dispenser",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Food-Safe Matte White PETG / Warm Ivory PLA+ / Sage Green Matte PLA / Bambu PETG-HF"
+    },
+    {
+      "num": 204,
+      "code": "MW204",
+      "slug": "mw204-livingroom-tv-remote-gamecontroller-and-sofaarm-organizer-caddy",
+      "title": "Living Room TV Remote, Game Controller & Sofa-Arm Organizer Caddy Suite",
+      "category": "Home & Living Room Organization -> Sofa Armrest & Media Remote Caddies",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw204_dual_game_controller_ergonomic_cradle.scad",
+        "mw204_livingroom_multi_remote_tiered_caddy.scad",
+        "mw204_sofa_arm_coaster_phone_snack_tray.scad"
+      ],
+      "path": "models/mw204-livingroom-tv-remote-gamecontroller-and-sofaarm-organizer-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte Charcoal PLA+ / Bambu PETG-HF / Wood-Fill Matte PLA / ASA"
+    },
+    {
+      "num": 205,
+      "code": "MW205",
+      "slug": "mw205-maker-soldering-ts101-pinecil-brasswool-and-heatset-insert-station",
+      "title": "Maker Soldering TS101/Pinecil, Brass Wool & Heat-Set Insert Station Suite",
+      "category": "Workshop & Maker Tools -> Electronics Soldering & Heat-Set Insert Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw205_brass_wool_cleaner_and_flux_syringe_cup.scad",
+        "mw205_heatset_insert_m2_m6_and_solder_spool_tray.scad",
+        "mw205_ts101_pinecil_iron_dock_and_tip_rack.scad"
+      ],
+      "path": "models/mw205-maker-soldering-ts101-pinecil-brasswool-and-heatset-insert-station",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | High-Temp ASA (Heat-Safe) / Matte Carbon PETG-CF / Bambu PETG-HF / ABS"
+    },
+    {
+      "num": 206,
+      "code": "MW206",
+      "slug": "mw206-entryway-wallmount-keyrack-mailslot-sunglasses-and-airtag-dock",
+      "title": "Entryway Wall-Mount Key Rack, Mail Slot, Sunglasses & AirTag Dock Suite",
+      "category": "Home & Entryway Organization -> Wall-Mount Key, Mail & EDC Docks",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "mw206_airtag_and_car_keyfob_catchall_dock.scad",
+        "mw206_entryway_wall_mail_slot_and_key_rail.scad",
+        "mw206_sunglasses_nosebridge_and_wallet_shelf.scad"
+      ],
+      "path": "models/mw206-entryway-wallmount-keyrack-mailslot-sunglasses-and-airtag-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte White PLA+ / Matte Charcoal PETG-HF / Walnut Wood-PLA / ASA"
     }
   ]
 }
