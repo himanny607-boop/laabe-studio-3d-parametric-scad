@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 244,
-  "totalScadFiles": 702,
+  "totalModelSets": 247,
+  "totalScadFiles": 711,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3880,6 +3880,54 @@
         "MW244_03_Dual_Xbox_PS5_Controller_Tiered_Ergonomic_Hanger_Arm.scad"
       ],
       "path": "models/mw244-under-desk-headphone-and-xbox-ps5-dual-controller-clamping-hanger-pro",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 245,
+      "code": "MW245",
+      "slug": "mw245-bambu-lab-a1-mini-p1s-modular-toolhead-nozzle-and-build-plate-side-rack",
+      "title": "Bambu Lab A1 Mini & P1S Modular Toolhead, Nozzle & Build-Plate Side Rack (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW245_01_Bambu_SideMount_Toolhead_Main_Frame.scad",
+        "MW245_02_6Slot_Hotend_Nozzle_And_Sock_Caddy.scad",
+        "MW245_03_Dual_Build_Plate_Vertical_Side_Rack.scad"
+      ],
+      "path": "models/mw245-bambu-lab-a1-mini-p1s-modular-toolhead-nozzle-and-build-plate-side-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 246,
+      "code": "MW246",
+      "slug": "mw246-elgato-stream-deck-plus-audio-interface-angled-desk-riser-with-cable-management",
+      "title": "Elgato Stream Deck + Audio Interface Angled Desk Riser with Cable Management",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW246_01_StreamDeck_28Deg_Angled_Ergonomic_Riser.scad",
+        "MW246_02_Audio_Interface_UnderDeck_Bridge_Cradle.scad",
+        "MW246_03_Rear_USBC_XLR_Cable_Spine_Organizer.scad"
+      ],
+      "path": "models/mw246-elgato-stream-deck-plus-audio-interface-angled-desk-riser-with-cable-management",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 247,
+      "code": "MW247",
+      "slug": "mw247-kitchen-spice-jar-and-pantry-magnetic-lid-organizer-tiered-rack",
+      "title": "Kitchen Spice Jar & Pantry Magnetic Lid Organizer Tiered Rack (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW247_01_3Tier_Stepped_Spice_Jar_Stadium_Riser.scad",
+        "MW247_02_Magnetic_Lid_And_Spoon_Side_Rail.scad",
+        "MW247_03_Expandable_Pantry_Locking_Spacer_Bar.scad"
+      ],
+      "path": "models/mw247-kitchen-spice-jar-and-pantry-magnetic-lid-organizer-tiered-rack",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
