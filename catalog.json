@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 295,
-  "totalScadFiles": 855,
+  "totalModelSets": 298,
+  "totalScadFiles": 864,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4696,6 +4696,54 @@
         "MW295_03_MagSafe_Wallet_And_Coin_Pocket_Divider_Insert.scad"
       ],
       "path": "models/mw295-interlocking-watch-sunglasses-and-everyday-carry-valet-tray-organizer-set",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 296,
+      "code": "MW296",
+      "slug": "mw296-modular-gridfinity-mechanical-keyboard-switch-keycap-and-lube-station-tray",
+      "title": "Modular Gridfinity Mechanical Keyboard Switch, Keycap & Lube Station Tray (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW296_01_Gridfinity_Switch_Puller_And_Stem_Lube_Block.scad",
+        "MW296_02_Keycap_Sorting_Row_And_Stabilizer_Tray.scad",
+        "MW296_03_Krytox_Brush_Tweezers_And_Spring_Bin_Module.scad"
+      ],
+      "path": "models/mw296-modular-gridfinity-mechanical-keyboard-switch-keycap-and-lube-station-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 297,
+      "code": "MW297",
+      "slug": "mw297-under-shelf-kitchen-spice-jar-espresso-tamper-and-pour-over-coffee-caddy",
+      "title": "Under-Shelf Kitchen Spice Jar, Espresso Tamper & Pour-Over Coffee Caddy (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW297_01_Under_Shelf_Slide_Rail_Spice_Jar_Bracket.scad",
+        "MW297_02_Espresso_58mm_Tamper_And_WDT_Dosing_Dock.scad",
+        "MW297_03_Pour_Over_V60_Filter_And_Scale_Caddy_Tray.scad"
+      ],
+      "path": "models/mw297-under-shelf-kitchen-spice-jar-espresso-tamper-and-pour-over-coffee-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 298,
+      "code": "MW298",
+      "slug": "mw298-compact-travel-tech-cable-gan-charger-and-airtag-magnetic-organizer-box",
+      "title": "Compact Travel Tech Cable, GaN Charger & AirTag Magnetic Organizer Box (Zero-Support)",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW298_01_GaN_Charger_Brick_And_Foldable_Plug_Bay.scad",
+        "MW298_02_Braided_USB_C_Cable_Spool_And_SD_Slot_Tray.scad",
+        "MW298_03_AirTag_Recess_And_Magnetic_Snap_Lid_Frame.scad"
+      ],
+      "path": "models/mw298-compact-travel-tech-cable-gan-charger-and-airtag-magnetic-organizer-box",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
