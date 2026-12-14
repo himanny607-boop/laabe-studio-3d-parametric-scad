@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 232,
-  "totalScadFiles": 666,
+  "totalModelSets": 235,
+  "totalScadFiles": 675,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -3689,6 +3689,54 @@
       ],
       "path": "models/mw232-music-vinyl-record-nowplaying-stand-stylus-brush-and-45rpm-adapter",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / Wood-Fill PLA / PETG"
+    },
+    {
+      "num": 233,
+      "code": "MW233",
+      "slug": "mw233-bambulab-a1-p1s-x1c-magnetic-poop-chute-bin-and-hotend-rack-kit",
+      "title": "Bambu Lab A1 / P1S / X1C Magnetic Poop Chute, Purge Bin & Hotend Rack Kit",
+      "category": "3D Printing Accessories -> Bambu Lab Printer Upgrades",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW233_01_BambuLab_Magnetic_Poop_Chute_Ramp_Deflector.scad",
+        "MW233_02_High_Capacity_Filament_Purge_Poop_Bin.scad",
+        "MW233_03_A1_P1S_X1C_Hotend_And_SiliconeSock_Rack.scad"
+      ],
+      "path": "models/mw233-bambulab-a1-p1s-x1c-magnetic-poop-chute-bin-and-hotend-rack-kit",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 234,
+      "code": "MW234",
+      "slug": "mw234-macmini-m4-underdesk-ventilated-mount-and-magsafe-cable-dock",
+      "title": "Mac mini M4 Under-Desk Ventilated Mount, Power-Button Notch & MagSafe Cable Dock",
+      "category": "Desk & Tech Organization -> Apple Mac mini M4 Accessories",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW234_01_MacMini_M4_Ventilated_UnderDesk_Cradle_Left.scad",
+        "MW234_02_MacMini_M4_Ventilated_UnderDesk_Cradle_Right.scad",
+        "MW234_03_MagSafe_Puck_And_Thunderbolt4_Cable_Dock.scad"
+      ],
+      "path": "models/mw234-macmini-m4-underdesk-ventilated-mount-and-magsafe-cable-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PETG (Heat Resistant) / PLA+ / Matte Black ASA"
+    },
+    {
+      "num": 235,
+      "code": "MW235",
+      "slug": "mw235-ikea-skadis-pegboard-pro-creator-ssd-sdcard-and-calipers-holders",
+      "title": "IKEA Skadis Pegboard Pro Creator Dual NVMe SSD, SD/CFexpress & Calipers Holders",
+      "category": "Wall Storage & Pegboards -> IKEA Skadis Creator Studio",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW235_01_Skadis_Dual_Portable_SSD_Holster_Dock.scad",
+        "MW235_02_Skadis_SD_MicroSD_CFexpress_Card_Tray.scad",
+        "MW235_03_Skadis_Digital_Calipers_And_HexDriver_Holder.scad"
+      ],
+      "path": "models/mw235-ikea-skadis-pegboard-pro-creator-ssd-sdcard-and-calipers-holders",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | Matte PLA / PETG / PLA+"
     }
   ]
 }
