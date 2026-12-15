@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 313,
-  "totalScadFiles": 909,
+  "totalModelSets": 316,
+  "totalScadFiles": 918,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -4984,6 +4984,54 @@
         "MW313_03_Precision_1_4_And_3_8_Socket_Stackable_Locking_Dock_Base.scad"
       ],
       "path": "models/mw313-stackable-workshop-hex-key-torx-bit-and-precision-socket-rail-dock",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 314,
+      "code": "MW314",
+      "slug": "mw314-modular-gridfinity-soldering-flux-syringe-desoldering-wick-and-tweezers-caddy",
+      "title": "Modular Gridfinity Soldering Flux Syringe, Desoldering Wick & Tweezers Caddy",
+      "category": "Electronics & Workbench -> Gridfinity Soldering & Microcontroller Stations",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW314_01_Gridfinity_3x2_Flux_Syringe_Plunger_Rack_Block.scad",
+        "MW314_02_Desoldering_Wick_Spool_And_Rosin_Tin_Modular_Tray.scad",
+        "MW314_03_Precision_ESD_Tweezers_And_Tip_Cleaner_Stand_Base.scad"
+      ],
+      "path": "models/mw314-modular-gridfinity-soldering-flux-syringe-desoldering-wick-and-tweezers-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 315,
+      "code": "MW315",
+      "slug": "mw315-underdesk-dualmonitor-cable-raceway-usb-hub-clip-and-powerstrip-cradle",
+      "title": "Under-Desk Dual-Monitor Cable Raceway, USB-Hub Clip & Power-Strip Cradle",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW315_01_UnderDesk_Snap_Cover_Dual_Monitor_Cable_Raceway_Channel.scad",
+        "MW315_02_Modular_USB_C_Hub_And_KVM_UnderDesk_Locking_Clip.scad",
+        "MW315_03_Heavy_Duty_6Outlet_Power_Strip_Slide_In_Cradle.scad"
+      ],
+      "path": "models/mw315-underdesk-dualmonitor-cable-raceway-usb-hub-clip-and-powerstrip-cradle",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 316,
+      "code": "MW316",
+      "slug": "mw316-stackable-pantry-teabag-coffeepod-and-sugarpacket-modular-dispenser-tower",
+      "title": "Stackable Pantry Tea-Bag, Coffee-Pod & Sugar-Packet Modular Dispenser Tower",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW316_01_Stackable_Tea_Bag_Gravity_Feed_Dispenser_Bin.scad",
+        "MW316_02_KCup_And_Espresso_Pod_Interlocking_Drawer_Tray.scad",
+        "MW316_03_Sugar_Packet_And_Stirrer_Top_Docking_Caddy.scad"
+      ],
+      "path": "models/mw316-stackable-pantry-teabag-coffeepod-and-sugarpacket-modular-dispenser-tower",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
