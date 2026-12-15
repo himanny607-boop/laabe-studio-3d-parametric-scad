@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 322,
-  "totalScadFiles": 936,
+  "totalModelSets": 325,
+  "totalScadFiles": 945,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -5128,6 +5128,54 @@
         "MW322_03_Detachable_Key_Hook_And_Coupon_Pocket_Caddy.scad"
       ],
       "path": "models/mw322-minimalist-magnetic-fridge-pen-notepad-grocery-clip-and-key-organizer",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 323,
+      "code": "MW323",
+      "slug": "mw323-modular-gridfinity-3d-printing-caliper-deburring-tool-and-glue-stick-maintenance-caddy",
+      "title": "Modular Gridfinity 3D-Printing Caliper, Deburring Tool & Glue-Stick Maintenance Caddy",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW323_01_Gridfinity_4x2_Digital_Caliper_Cradle_Base.scad",
+        "MW323_02_Deburring_Tool_Nozzle_Pick_And_Brass_Brush_Rack.scad",
+        "MW323_03_Glue_Stick_IPA_Bottle_And_Flush_Cutter_Side_Caddy.scad"
+      ],
+      "path": "models/mw323-modular-gridfinity-3d-printing-caliper-deburring-tool-and-glue-stick-maintenance-caddy",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 324,
+      "code": "MW324",
+      "slug": "mw324-desktop-dual-smartphone-live-stream-gimbal-ring-light-clip-and-mic-stand-mount",
+      "title": "Desktop Dual-Smartphone Live-Stream Gimbal, Ring-Light Clip & Mic Stand Mount",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW324_01_Weighted_Desktop_Dual_Smartphone_Gimbal_Base_Dock.scad",
+        "MW324_02_Spring_Loaded_Ring_Light_Clip_And_Cold_Shoe_Bracket.scad",
+        "MW324_03_Threaded_Boom_Mic_Stand_Cable_Routing_Mount.scad"
+      ],
+      "path": "models/mw324-desktop-dual-smartphone-live-stream-gimbal-ring-light-clip-and-mic-stand-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 325,
+      "code": "MW325",
+      "slug": "mw325-stackable-pantry-spice-packet-bouillon-cube-and-baking-measure-drawer-tray",
+      "title": "Stackable Pantry Spice-Packet, Bouillon Cube & Baking-Measure Drawer Tray",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW325_01_Stackable_Pantry_Spice_Packet_Divided_Base_Tray.scad",
+        "MW325_02_Bouillon_Cube_And_Stock_Pod_Dispenser_Insert.scad",
+        "MW325_03_Magnetic_Baking_Spoon_And_Measure_Clip_Lid_Rack.scad"
+      ],
+      "path": "models/mw325-stackable-pantry-spice-packet-bouillon-cube-and-baking-measure-drawer-tray",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
