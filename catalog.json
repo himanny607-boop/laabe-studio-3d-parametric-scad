@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 319,
-  "totalScadFiles": 927,
+  "totalModelSets": 322,
+  "totalScadFiles": 936,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -5080,6 +5080,54 @@
         "MW319_03_Magnetic_Needle_Case_And_Scissors_Top_Caddy.scad"
       ],
       "path": "models/mw319-stackable-craft-sewing-bobbin-needle-case-and-thread-spool-organizer-rack",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 320,
+      "code": "MW320",
+      "slug": "mw320-modular-gridfinity-drone-lipo-battery-propeller-and-hex-driver-field-tray",
+      "title": "Modular Gridfinity Drone LiPo Battery, Propeller & Hex-Driver Field Tray",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW320_01_Gridfinity_4x3_Drone_LiPo_Battery_Base_Tray.scad",
+        "MW320_02_Propeller_Guard_And_Spare_Blade_Slot_Insert.scad",
+        "MW320_03_Hex_Driver_And_XT60_Connector_Field_Caddy.scad"
+      ],
+      "path": "models/mw320-modular-gridfinity-drone-lipo-battery-propeller-and-hex-driver-field-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 321,
+      "code": "MW321",
+      "slug": "mw321-under-desk-podcast-audio-interface-xlr-cable-hook-and-studio-headphone-mount",
+      "title": "Under-Desk Podcast Audio Interface, XLR Cable Hook & Studio Headphone Mount",
+      "category": "Gaming & Desk Accessories -> Under-Desk Headphone & Dual Controller Clamps",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW321_01_Under_Desk_Podcast_Audio_Interface_Cradle_Bracket.scad",
+        "MW321_02_Dual_XLR_Cable_Retention_Hook_Rail.scad",
+        "MW321_03_Curved_Studio_Headphone_Clamp_Mount.scad"
+      ],
+      "path": "models/mw321-under-desk-podcast-audio-interface-xlr-cable-hook-and-studio-headphone-mount",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 322,
+      "code": "MW322",
+      "slug": "mw322-minimalist-magnetic-fridge-pen-notepad-grocery-clip-and-key-organizer",
+      "title": "Minimalist Magnetic Fridge Pen, Notepad, Grocery-Clip & Key Organizer",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW322_01_Magnetic_Fridge_Notepad_And_Grocery_Clip_Body.scad",
+        "MW322_02_Triple_Marker_Pen_And_Highlighter_Sleeve_Tray.scad",
+        "MW322_03_Detachable_Key_Hook_And_Coupon_Pocket_Caddy.scad"
+      ],
+      "path": "models/mw322-minimalist-magnetic-fridge-pen-notepad-grocery-clip-and-key-organizer",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
