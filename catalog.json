@@ -2,8 +2,8 @@
   "brand": "Laabe Studio",
   "project": "Parametric OpenSCAD 3D Hardware Model Index",
   "licenseExclusivity": "Non-Exclusive",
-  "totalModelSets": 316,
-  "totalScadFiles": 918,
+  "totalModelSets": 319,
+  "totalScadFiles": 927,
   "officialPortal": "https://laabe-studio.pages.dev/",
   "githubMirrorPortal": "https://himanny607-boop.github.io/laabe-studio-site/",
   "cyberNoirArcade": "https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/",
@@ -5032,6 +5032,54 @@
         "MW316_03_Sugar_Packet_And_Stirrer_Top_Docking_Caddy.scad"
       ],
       "path": "models/mw316-stackable-pantry-teabag-coffeepod-and-sugarpacket-modular-dispenser-tower",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 317,
+      "code": "MW317",
+      "slug": "mw317-modular-gridfinity-bike-multi-tool-allen-key-and-co2-cartridge-repair-tray",
+      "title": "Modular Gridfinity Bike Multi-Tool, Allen Key & CO2 Cartridge Repair Tray",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW317_01_Gridfinity_4x3_Bike_MultiTool_And_ChainBreaker_Base.scad",
+        "MW317_02_Hex_Allen_Key_And_Torx_Step_Rack_Insert.scad",
+        "MW317_03_CO2_16g_Cartridge_And_Tire_Lever_Snap_Cradle.scad"
+      ],
+      "path": "models/mw317-modular-gridfinity-bike-multi-tool-allen-key-and-co2-cartridge-repair-tray",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 318,
+      "code": "MW318",
+      "slug": "mw318-desktop-vertical-ipad-tablet-stand-apple-pencil-dock-and-usbc-charging-slot",
+      "title": "Desktop Vertical iPad/Tablet Stand, Apple Pencil Dock & USB-C Charging Slot",
+      "category": "Desk Organization -> MacBook, iPad & Vertical Cooling Desk Stands",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW318_01_Weighted_Vertical_Tablet_Dual_Slot_Base.scad",
+        "MW318_02_Apple_Pencil_Magnetic_Top_Dock_Cradle.scad",
+        "MW318_03_USBC_PassThrough_Cable_Channel_Anchor.scad"
+      ],
+      "path": "models/mw318-desktop-vertical-ipad-tablet-stand-apple-pencil-dock-and-usbc-charging-slot",
+      "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
+    },
+    {
+      "num": 319,
+      "code": "MW319",
+      "slug": "mw319-stackable-craft-sewing-bobbin-needle-case-and-thread-spool-organizer-rack",
+      "title": "Stackable Craft Sewing Bobbin, Needle Case & Thread Spool Organizer Rack",
+      "category": "Desk Organization -> Parametric 3D Hardware & Modular Organizers",
+      "licenseExclusivity": "Non-Exclusive",
+      "scadCount": 3,
+      "scadFiles": [
+        "MW319_01_Stackable_Sewing_Thread_Spool_Base_Rack.scad",
+        "MW319_02_25_Slot_Class15_Bobbin_Retention_Tray.scad",
+        "MW319_03_Magnetic_Needle_Case_And_Scissors_Top_Caddy.scad"
+      ],
+      "path": "models/mw319-stackable-craft-sewing-bobbin-needle-case-and-thread-spool-organizer-rack",
       "printSummary": "0.20mm | 20% Gyroid | Support-Free | PLA+ / PETG / ABS/ASA"
     }
   ]
