@@ -1,5 +1,13 @@
 # Laabe Studio — Parametric OpenSCAD (`.scad`) 3D Hardware Model Index
 
+<!-- LAABE_GH_CONVERSION_BANNER_V1 -->
+> **🎁 Limited-Time Launch Event (30% OFF) & 772 Free Browser Tools by Laabe Studio**
+> - 🛠️ **772 Zero-Login Local Calculators** (1099/S-Corp Tax, AI FinOps, SaaS Pricing, Cashflow): **[Try Free Online →](https://himanny607-boop.github.io/laabe-studio-site/tools/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🛍️ **30% OFF Editable Excel / Google Sheets & Printable Business Kits** (Instant Download on Etsy): **[Shop 30% OFF →](https://www.etsy.com/shop/LaabeStudio?coupon=NEWYEAR2027&utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🚀 **1,770+ Pro Toolkits & Commercial Bundles** (20% OFF with code `NEWYEAR2027`): **[Browse Whop Store →](https://whop.com/laabe-studio/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 📬 **Weekly Engineering & Solopreneur Briefings**: **[Subscribe on Substack →](https://laabestudio.substack.com/)**
+
+
 [![Official Laabe Studio Portal](https://img.shields.io/badge/Laabe%20Studio-Official%20Portal-f5b942?style=for-the-badge)](https://laabe-studio.pages.dev/)
 [![Model Sets](https://img.shields.io/badge/Model%20Sets-241%20Non--Exclusive-00c6e0?style=for-the-badge)](#complete-325-set-parametric-scad-index)
 [![OpenSCAD Sources](https://img.shields.io/badge/OpenSCAD%20Sources-693%20.scad%20Files-10e898?style=for-the-badge)](#complete-325-set-parametric-scad-index)
